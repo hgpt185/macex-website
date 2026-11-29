@@ -1,0 +1,90 @@
+{
+  "slug": "show-hidden-files-mac",
+  "title": "Show Hidden Files on Mac in Finder",
+  "description": "Reveal hidden files in Finder with a quick shortcut, open your user Library directly, and learn what showing hidden items does—and does not do on your Mac.",
+  "date": "2026-11-29",
+  "category": "Finder tips",
+  "art": "search",
+  "intro": "Looking for a .env file, a shell configuration file, or your Mac’s Library folder? Finder hides some items by default, so they can be easy to miss even when they are on your Mac. You do not need a Terminal command for a quick inspection: open the right Finder location and use the hidden-files shortcut.",
+  "takeaways": [
+    "Open the folder you want to inspect in Finder, then press Shift-Command-Period (⇧⌘.). Press it again to return to the normal view.",
+    "To open your personal Library folder without revealing every hidden item, choose Go > Go to Folder and enter ~/Library.",
+    "Showing a hidden item changes Finder’s view; it does not rename the item, change permissions, or make it safe to delete.",
+    "Names that begin with a period, such as .zshrc, are hidden by default in macOS."
+  ],
+  "sections": [
+    {
+      "heading": "Show hidden files with the Finder shortcut",
+      "paragraphs": [
+        "Open a Finder window and go to the folder where you expect the item to be. Click inside that window so Finder is the active app, then press Shift-Command-Period (⇧⌘.). On a Mac keyboard, the final key is the period or full-stop key. Hidden items should appear in the folder.",
+        "Press the same shortcut again when you have finished. It toggles Finder’s hidden-item display; it does not permanently unhide a file or change its name. You can use it for a quick look at dotfiles such as .env, .gitignore or .zshrc, or to inspect folders that macOS normally keeps out of view.",
+        "If nothing changes, do not start by changing Finder preferences in Terminal. First make sure a Finder window is active, use the period key rather than the comma, and check a folder that is likely to contain hidden items. A normal folder may simply have nothing hidden inside it."
+      ]
+    },
+    {
+      "heading": "Open the Library folder without showing everything",
+      "paragraphs": [
+        "A common reason to reveal hidden items is to reach your personal Library folder. It contains settings and support files for your macOS user account, but Finder normally keeps it out of the Home folder view.",
+        "You can open it directly without turning on hidden files everywhere. In Finder, choose Go > Go to Folder, type ~/Library, and press Return. The tilde means your home folder, so this path opens the Library belonging to the account you are signed in to.",
+        "There is another Finder route: open the Go menu and hold the Option key. Library appears in the menu while Option is held. Choose it to open the same personal Library folder. Apple documents both the Go to Folder path method and the Option-key Library shortcut in its Mac user guide.",
+        "These routes are useful when you need one known location. They do not make every hidden item visible in every folder. If you want to inspect dotfiles inside Library, use the Finder shortcut after opening it."
+      ]
+    },
+    {
+      "heading": "What makes a file hidden on a Mac?",
+      "paragraphs": [
+        "One familiar convention is a filename that starts with a period. Files such as .zshrc, .gitignore and .DS_Store are examples. macOS treats names with a leading period as hidden in Finder by default. The files are still stored in their folders; Finder simply leaves them out of the ordinary view.",
+        "Not every file that is absent from a Finder window is hidden. It may be in a different folder, on a disconnected drive, in an online-only cloud location, or outside the folder you are viewing. A file can also be present but inaccessible because your account does not have permission to open it. Showing hidden items does not fix those separate problems.",
+        "Also, hidden is not the same as private or encrypted. Anyone who knows the Finder shortcut can reveal ordinary hidden files. Do not use a leading period or Finder’s visibility toggle to protect passwords, financial documents or other sensitive information."
+      ]
+    },
+    {
+      "heading": "If the file still does not appear",
+      "paragraphs": [
+        "Check the path before assuming the file is missing. If a guide tells you to open ~/Library/Application Support, enter that exact path in Go > Go to Folder. A path beginning with a tilde starts in your user account; a path beginning with a slash starts from the top level of the startup disk. Those paths can lead to different Library folders.",
+        "If you are comfortable with Terminal, you can list the contents of a folder, including dotfiles, without changing anything. For example, ls -la ~/Library lists the items in your personal Library folder. The -a option includes names that Finder normally hides, and the command is read-only. Replace the path with the folder you are checking. Do not add sudo or run a delete command just because an item looks unfamiliar.",
+        "If a file appears in Terminal but not Finder, check that you are looking at the same path and that Finder has refreshed the window. If the item is on a network share or external drive, the drive or server may have its own file-visibility rules. For an access-denied message, treat it as a permissions issue rather than trying to unhide the file."
+      ]
+    },
+    {
+      "heading": "Do not leave hidden items visible by accident",
+      "paragraphs": [
+        "Once you have found the file you needed, press Shift-Command-Period again to return Finder to its usual view. This keeps dotfiles and other hidden items from cluttering folders during everyday work and reduces the chance of selecting one by mistake.",
+        "Be especially cautious inside Library, application support folders and locations used by macOS. Some files are preferences, databases, caches or app-managed state. Their names may not explain what they do. Do not delete or rename an unfamiliar item just because it became visible. If an app’s support instructions ask you to change one file, follow that app’s exact instructions and make a backup first.",
+        "If your goal is to find a document you misplaced, showing hidden files is usually not the first step. Start with the folder where you last saved it, Finder search, or a search by file type and date. Hidden-file visibility is most useful when you already know the path or filename you need to inspect."
+      ]
+    },
+    {
+      "heading": "Browse hidden items in MacEx",
+      "paragraphs": [
+        "MacEx also has a Show Hidden Files control in its folder-browser toolbar, and its folder browser remembers that choice. It can be handy when you are already browsing a folder in MacEx and want to inspect its hidden items without switching back to Finder.",
+        "This is a folder-browsing control, not a way to expose every protected location on the Mac or bypass macOS permissions. MacEx works with the folders you open and the access macOS grants to your account. See the MacEx file-management guide for its folder browser, path bar, list view and other file operations."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Go directly to a specific folder on Mac",
+      "url": "https://support.apple.com/en-in/guide/mac-help/mchlp1236/27/mac/27"
+    },
+    {
+      "title": "Apple Support: If hidden files appear on Windows computers",
+      "url": "https://support.apple.com/en-mz/guide/mac-help/mchle8f650b4/mac"
+    },
+    {
+      "title": "Apple Support Community: Save Terminal Commands as a PDF",
+      "url": "https://discussions.apple.com/docs/DOC-250008564"
+    },
+    {
+      "title": "Mac keyboard shortcuts",
+      "url": "https://support.apple.com/en-lb/102650"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File management in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "Browse folders, show hidden files, and use the path bar and Split View."
+    }
+  ]
+}
