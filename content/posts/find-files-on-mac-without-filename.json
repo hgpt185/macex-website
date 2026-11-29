@@ -1,7 +1,7 @@
 {
   "slug": "find-files-on-mac-without-filename",
-  "title": "How to find a file on your Mac when you forgot its name",
-  "description": "Turn the clues you remember into a useful search: file type, approximate date, likely location, and content. A practical workflow for Finder and MacEx.",
+  "title": "How to Search for a Document on Mac Without Its Name",
+  "description": "Search for a document on your Mac when you forgot its name: use file type, date, folder and words inside it in Finder, then try the same clues in MacEx.",
   "date": "2026-11-14",
   "category": "Search tips",
   "art": "search",
@@ -57,10 +57,22 @@
     }
   ],
   "sources": [
-    {"title": "Apple: Narrow your search results in Finder", "url": "https://support.apple.com/en-ph/guide/mac-help/mh15155/mac"},
-    {"title": "Apple: Ways to quickly see items in the Finder", "url": "https://support.apple.com/guide/mac-help/mh11493/mac"},
-    {"title": "MacEx: Search in plain words", "url": "https://macex.app/docs/#search"},
-    {"title": "MacEx: Smart Downloads", "url": "https://macex.app/docs/#tidy"}
+    {
+      "title": "Apple: Narrow your search results in Finder",
+      "url": "https://support.apple.com/en-ph/guide/mac-help/mh15155/mac"
+    },
+    {
+      "title": "Apple: Ways to quickly see items in the Finder",
+      "url": "https://support.apple.com/guide/mac-help/mh11493/mac"
+    },
+    {
+      "title": "MacEx: Search in plain words",
+      "url": "https://macex.app/docs/#search"
+    },
+    {
+      "title": "MacEx: Smart Downloads",
+      "url": "https://macex.app/docs/#tidy"
+    }
   ],
   "related_pages": [
     {
@@ -73,5 +85,6 @@
       "url": "https://macex.app/compare/finder/",
       "note": "what Finder does well, and where MacEx helps"
     }
-  ]
+  ],
+  "updated": "2026-11-29"
 }

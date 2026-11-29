@@ -1,12 +1,13 @@
 {
   "slug": "icloud-drive-file-downloaded-on-mac",
-  "title": "Is Your iCloud Drive File Actually on Your Mac?",
-  "description": "A file can appear in Finder without being stored locally. Check iCloud Drive status and use Download Now, Keep Downloaded and Remove Download safely first.",
+  "title": "What Does Keep Downloaded Mean on Mac? iCloud Drive Status",
+  "description": "Keep Downloaded tells macOS to hold a local copy of an iCloud Drive file. Learn what In iCloud and Downloaded mean, and how to free space without deleting.",
   "date": "2026-11-19",
   "category": "Mac storage",
   "art": "folders",
-  "intro": "A file can appear in Finder even when its contents are not stored on your Mac. In iCloud Drive, the status tells you what is really available: “In iCloud” means online-only, while “Downloaded” means you can open it without an internet connection. Here is how to check, keep important files offline and free local space without deleting the cloud copy.",
+  "intro": "A file can appear in Finder even when its contents are not stored on your Mac. In iCloud Drive, the status tells you what is really available: “In iCloud” means online-only, while “Downloaded” means you can open it without an internet connection. Here is how to check, keep important files offline and free local space without deleting the cloud copy. In short, Keep Downloaded is the Finder command that tells macOS to hold a full copy of a file on this Mac, even when it needs to free up space.",
   "takeaways": [
+    "Keep Downloaded pins a local copy of an iCloud Drive file so macOS does not remove it to save space.",
     "A filename in iCloud Drive does not guarantee that the full file is stored on your Mac.",
     "Use Finder’s iCloud Status column to distinguish online-only files, downloaded files and items still syncing.",
     "Remove Download frees the local copy; Delete removes the item from iCloud Drive and your other synced devices."
@@ -111,5 +112,6 @@
       "url": "https://macex.app/blog/system-data-vs-purgeable-space-mac/",
       "note": "Understand why macOS storage figures can differ."
     }
-  ]
+  ],
+  "updated": "2026-11-29"
 }

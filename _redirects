@@ -10,3 +10,15 @@
 /mac-file-naming-system/ /blog/mac-file-naming-system/ 301
 /system-data-vs-purgeable-space-mac /blog/system-data-vs-purgeable-space-mac/ 301
 /system-data-vs-purgeable-space-mac/ /blog/system-data-vs-purgeable-space-mac/ 301
+
+# Feature pages requested without the /features/ prefix (crawlers guessing URLs, Nov 2026).
+/automation /features/automation/ 301
+/automation/ /features/automation/ 301
+/file-search /features/file-search/ 301
+/file-search/ /features/file-search/ 301
+/file-management /features/file-management/ 301
+/file-management/ /features/file-management/ 301
+/storage-management /features/storage-management/ 301
+/storage-management/ /features/storage-management/ 301
+/remote-access /features/remote-access/ 301
+/remote-access/ /features/remote-access/ 301

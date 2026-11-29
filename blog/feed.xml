@@ -39,18 +39,18 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Is Your iCloud Drive File Actually on Your Mac?</title>
+      <title>What Does Keep Downloaded Mean on Mac? iCloud Drive Status</title>
       <link>https://macex.app/blog/icloud-drive-file-downloaded-on-mac/</link>
       <guid>https://macex.app/blog/icloud-drive-file-downloaded-on-mac/</guid>
-      <description>A file can appear in Finder without being stored locally. Check iCloud Drive status and use Download Now, Keep Downloaded and Remove Download safely first.</description>
+      <description>Keep Downloaded tells macOS to hold a local copy of an iCloud Drive file. Learn what In iCloud and Downloaded mean, and how to free space without deleting.</description>
       <category>Mac storage</category>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Why Downloads Don’t Show in Finder Recents on Mac</title>
+      <title>Recents Not Showing Downloads on Mac? Why, and the Fix</title>
       <link>https://macex.app/blog/why-downloads-dont-show-in-finder-recents/</link>
       <guid>https://macex.app/blog/why-downloads-dont-show-in-finder-recents/</guid>
-      <description>Downloaded a file but can’t see it in Finder Recents? Learn what Recents shows, how to sort Downloads by Date Added, and save a recent-files view on Mac.</description>
+      <description>Downloads missing from Finder Recents, or Finder only showing Recents? See why, find the file by Date Added and choose what new Finder windows open.</description>
       <category>Mac file search</category>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -119,10 +119,10 @@
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>How to find a file on your Mac when you forgot its name</title>
+      <title>How to Search for a Document on Mac Without Its Name</title>
       <link>https://macex.app/blog/find-files-on-mac-without-filename/</link>
       <guid>https://macex.app/blog/find-files-on-mac-without-filename/</guid>
-      <description>Turn the clues you remember into a useful search: file type, approximate date, likely location, and content. A practical workflow for Finder and MacEx.</description>
+      <description>Search for a document on your Mac when you forgot its name: use file type, date, folder and words inside it in Finder, then try the same clues in MacEx.</description>
       <category>Search tips</category>
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
     </item>
