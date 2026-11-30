@@ -1,0 +1,109 @@
+{
+  "slug": "move-files-mac-cut-paste",
+  "title": "How to Cut and Paste Files on a Mac",
+  "description": "Move files on Mac with Command-C and Option-Command-V. Learn Finder’s cut-and-paste equivalent, how dragging behaves, and how to avoid accidental copies.",
+  "date": "2026-11-30",
+  "category": "File management",
+  "art": "folders",
+  "intro": "On a Mac, moving a file in Finder is not quite the same as cutting text in a document. Select the item, press Command-C, open the destination folder, then press Option-Command-V. Finder moves the item instead of leaving a second copy behind. This is the built-in equivalent of cut and paste for files and folders.",
+  "takeaways": [
+    "To move a file in Finder, press Command-C, open the destination, then press Option-Command-V.",
+    "Command-C followed by Command-V makes a copy and leaves the original where it is.",
+    "When dragging to another volume, hold Command to move instead of copy; Option-Command while dragging creates an alias.",
+    "Before moving to an external or network drive, check that it is writable and has enough free space."
+  ],
+  "sections": [
+    {
+      "heading": "The quick way to move files in Finder",
+      "paragraphs": [
+        "Open Finder and select the file or folder you want to move. To select several separate items, hold Command while clicking them. To select a continuous range in a list, click the first item, hold Shift, and click the last.",
+        "Press Command-C. Then open the folder where the items should go. Press Option-Command-V. Finder moves the selected items from their original location into the current folder. The original items should no longer remain in the source folder once the move finishes.",
+        "The order matters. Command-C followed by Command-V pastes a copy. Command-C followed by Option-Command-V moves the item. If you remember only one shortcut for moving files on a Mac, remember the second combination.",
+        "You do not have to open a second Finder window. You can copy the selection, navigate to the destination in the same window, and use Option-Command-V there. If you prefer two windows, keep the source and destination visible so you can check both locations before and after the move."
+      ]
+    },
+    {
+      "heading": "Why Command-X is confusing in Finder",
+      "paragraphs": [
+        "Many people arrive from Windows expecting to select a file, press Command-X, open another folder, and press Command-V. That is not the normal Finder workflow for moving files. Command-X is widely used to cut selected text, and Apple lists it among the general cut, copy, and paste shortcuts. But Apple also notes that shortcuts can behave differently between apps, and its Finder-specific shortcut list gives Option-Command-V as the command that moves files from the Clipboard to the current location.",
+        "Apple's copy-and-paste guide also explains that some items, including files and folders, may not offer a Cut command. For Finder file management, use the Finder-specific move shortcut rather than assuming the text-editing Cut command will remove a file from its folder.",
+        "There is a useful safety difference: after Command-C, the original file is still in its original folder. It is moved only when you complete the paste with Option-Command-V. You can change folders before that step without first removing the original from its home."
+      ]
+    },
+    {
+      "heading": "Copy, move, and make an alias are different actions",
+      "paragraphs": [
+        "Copy means there will be another file at the destination and the original stays where it is. Use Command-C and Command-V when you want a second copy, such as a backup or a working copy.",
+        "Move means the item changes location. Use Command-C and Option-Command-V in the destination. The file is not duplicated as a separate second copy in the original folder.",
+        "An alias is a pointer to the original item, not another full copy of its contents. Apple documents Option-Command while dragging as the way to make an alias. If your goal is to relocate the actual file, do not choose the alias action by mistake.",
+        "These distinctions matter when you are organizing large folders. A copy can use additional storage, while a move changes where the item lives. An alias can make an item appear in another folder without relocating the original."
+      ]
+    },
+    {
+      "heading": "Move files by dragging between disks",
+      "paragraphs": [
+        "Dragging is convenient when both folders are visible, but the modifier keys matter when the destination is on another volume, such as an external drive. Apple's Finder shortcut guide says that holding Command while dragging to another volume moves the item instead of copying it. Holding Option while dragging copies the item. Holding Option-Command while dragging creates an alias.",
+        "If you are unsure which action Finder will perform, use the keyboard method instead: Command-C in the source folder, open the destination, then Option-Command-V. Read any confirmation or conflict dialog before continuing.",
+        "For a large transfer, wait for Finder's progress indicator to finish before ejecting or unplugging the destination drive. Do not disconnect a drive while files are still being written."
+      ]
+    },
+    {
+      "heading": "When a move to an external drive does not work",
+      "paragraphs": [
+        "First check the destination volume. Apple says external drives formatted as APFS, Mac OS Extended, or exFAT can be used for moving files. NTFS drives are read-only on Mac, so Finder cannot write files to them without additional software or a different format. Do not reformat a drive just to fix one transfer unless you have backed up everything on it; formatting erases its contents.",
+        "Also check that the destination has enough free space and that you have permission to write to it. A network folder may be connected but still be read-only for your account. If the source item is open in another app or shows a lock icon, close it or review its locked state before trying again.",
+        "If dragging opens the file instead of moving it, Apple suggests trying lighter pressure on the trackpad. Force Touch can interpret a firm press as a different action from a normal drag."
+      ]
+    },
+    {
+      "heading": "Handle same-name files carefully",
+      "paragraphs": [
+        "If the destination already contains an item with the same name, stop and read Finder's choices. Compare the two files before replacing anything. If you are not certain which version is correct, cancel the operation and rename one copy with a date or project label before trying again.",
+        "Moving a file is different from merging two folders with the same name. Finder has separate rules for its Merge option, and it does not appear for every folder conflict. If your goal is to combine folder contents, follow a dedicated, backup-first process rather than treating a normal move as a merge."
+      ]
+    },
+    {
+      "heading": "A two-pane option for frequent folder transfers",
+      "paragraphs": [
+        "If you regularly move items between two folders, a two-pane file browser can make the source and destination easier to see at the same time. MacEx has a Split View with one folder in each pane: select items on one side and press F5 to copy or F6 to move them to the other pane. It does not replace an existing item. When a name conflict occurs, it offers Keep Both or Skip.",
+        "That is an alternative workflow inside MacEx, not a change to Finder's keyboard shortcuts. If you only need to move one file occasionally, Finder's Command-C and Option-Command-V sequence is already built in."
+      ]
+    },
+    {
+      "heading": "A simple rule to remember",
+      "paragraphs": [
+        "For Finder files and folders, think of Command-C as choosing the item and the final paste shortcut as choosing what happens next. Use Command-V to make a copy. Use Option-Command-V to move it. When dragging to another volume, use Command to move and Option to copy. Check the destination and any conflict message before you finish, especially when the files are important."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Mac keyboard shortcuts",
+      "url": "https://support.apple.com/en-us/102650"
+    },
+    {
+      "title": "Apple Support: How to copy and paste on Mac",
+      "url": "https://support.apple.com/en-us/102553"
+    },
+    {
+      "title": "Apple Support: If you can’t move or copy an item on Mac",
+      "url": "https://support.apple.com/en-us/guide/mac-help/mchlp1770/mac"
+    },
+    {
+      "title": "MacEx: File management and Split View",
+      "url": "https://macex.app/features/file-management/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File management in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "see how Split View uses F5 to copy and F6 to move between panes"
+    },
+    {
+      "title": "Merge folders on Mac without losing files",
+      "url": "https://macex.app/blog/merge-folders-mac-without-losing-files/",
+      "note": "a separate, safer workflow when combining same-named folders"
+    }
+  ]
+}
