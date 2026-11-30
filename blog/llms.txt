@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [How to Cut and Paste Files on a Mac](https://macex.app/blog/move-files-mac-cut-paste/): Move files on Mac with Command-C and Option-Command-V. Learn Finder’s cut-and-paste equivalent, how dragging behaves, and how to avoid accidental copies.
 - [Show Hidden Files on Mac in Finder](https://macex.app/blog/show-hidden-files-mac/): Reveal hidden files in Finder with a quick shortcut, open your user Library directly, and learn what showing hidden items does—and does not do on your Mac.
 - [Where Did This File Come From on Mac?](https://macex.app/blog/where-file-downloaded-from-mac/): Find a file’s source on Mac with Finder’s “Where from” field. Check missing details, Safari’s download list, and the difference between origin and safety.
 - [Merge Folders on Mac Without Losing Files](https://macex.app/blog/merge-folders-mac-without-losing-files/): Finder can merge two same-named folders, but only in specific cases. Learn the Option-drag method, when Merge disappears, and safer ways to combine files.
