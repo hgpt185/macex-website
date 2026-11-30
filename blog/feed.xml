@@ -7,10 +7,10 @@
     <language>en</language>
     <atom:link href="https://macex.app/blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>How to Cut and Paste Files on a Mac</title>
-      <link>https://macex.app/blog/move-files-mac-cut-paste/</link>
-      <guid>https://macex.app/blog/move-files-mac-cut-paste/</guid>
-      <description>Move files on Mac with Command-C and Option-Command-V. Learn Finder’s cut-and-paste equivalent, how dragging behaves, and how to avoid accidental copies.</description>
+      <title>Move Files to an External Drive on Mac</title>
+      <link>https://macex.app/blog/move-files-to-external-drive-mac/</link>
+      <guid>https://macex.app/blog/move-files-to-external-drive-mac/</guid>
+      <description>Finder may copy files to an external drive instead of moving them. Learn the Command-drag shortcut, check drive formats, and verify the transfer safely.</description>
       <category>File management</category>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
