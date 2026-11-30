@@ -22,3 +22,6 @@
 /storage-management/ /features/storage-management/ 301
 /remote-access /features/remote-access/ 301
 /remote-access/ /features/remote-access/ 301
+# Preserve the provisional cut-and-paste URL while keeping the distinct external-drive guide canonical.
+/blog/move-files-mac-cut-paste /blog/move-files-to-external-drive-mac/ 301
+/blog/move-files-mac-cut-paste/ /blog/move-files-to-external-drive-mac/ 301
