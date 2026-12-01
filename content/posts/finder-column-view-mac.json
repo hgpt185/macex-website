@@ -1,0 +1,106 @@
+{
+  "slug": "finder-column-view-mac",
+  "title": "How to Use Column View in Finder on Mac",
+  "description": "Learn Finder’s Column view on Mac: navigate nested folders, preview files, show the full path, and set individual folders to reopen in columns with ease.",
+  "date": "2026-12-01",
+  "category": "Finder tips",
+  "art": "folders",
+  "intro": "Finder’s Column view is useful when you need to follow a folder hierarchy without opening a pile of windows. Instead of replacing one folder with another, it keeps each level visible in its own column, so you can see how you reached a file and what sits beside it. Here’s how to switch it on, navigate, show the full path, and keep a folder opening this way.",
+  "takeaways": [
+    "Press Command-3 in Finder to switch the current window to Column view.",
+    "Select a folder to see its contents in the next column; select a file to see its preview and details in the preview column.",
+    "Turn on View > Show Path Bar to see the selected item’s location and copy a folder path.",
+    "Use View > Show View Options to set a particular folder to open in Column view; Finder does not offer Use as Defaults for this view.",
+    "Switch to List view when you need sortable columns such as Size, Date Modified, or Kind."
+  ],
+  "sections": [
+    {
+      "heading": "Switch Finder to Column view",
+      "paragraphs": [
+        "Open a Finder window and go to the folder you want to browse. Press Command-3 (⌘3), or choose View > as Columns from the menu bar. Finder changes the current window to Column view. If the view buttons are visible in the toolbar, you can also choose the Column view button there.",
+        "Column view is one of Finder’s four standard views: Icon, List, Column, and Gallery. The shortcut for each is Command-1, Command-2, Command-3, and Command-4 respectively. If you are used to List view, remember that Column view is a different layout, not just a list with extra information columns."
+      ]
+    },
+    {
+      "heading": "Move through folders without losing your place",
+      "paragraphs": [
+        "In Column view, each folder level appears in its own vertical column. Click a folder in the current column and Finder shows that folder’s contents in the column to its right. Continue selecting folders to move deeper. The earlier columns stay visible, so you can see the parent folders and change direction without repeatedly opening and closing windows.",
+        "When you select a file rather than a folder, Finder uses the rightmost preview column to show a thumbnail and details when it can. This makes Column view handy for checking which file you are about to open, especially when filenames are similar or a folder contains a mix of documents and images.",
+        "To go back up the hierarchy, select a parent folder in one of the columns to its left. You can also use Command-Up Arrow to open the folder that contains the current folder. Command-Down Arrow opens the selected item. Apple’s shortcut reference says plain Left Arrow and Right Arrow folder navigation applies only in List view, so do not assume those keys behave the same way in Column view."
+      ]
+    },
+    {
+      "heading": "Show the full folder path",
+      "paragraphs": [
+        "The columns show the hierarchy visually, but a long path can still be hard to read at a glance. Turn on Finder’s Path Bar by choosing View > Show Path Bar, or press Option-Command-P. The path appears along the bottom of the Finder window and shows the nested folders that contain the selected file or folder.",
+        "The Path Bar is interactive. Click a folder in it to show that folder’s subfolders in the Finder window. To copy a folder’s full pathname, Control-click its name in the Path Bar and choose Copy “folder” as Pathname. This is useful when you need to paste a location into an app’s Go to Folder dialog or a support message."
+      ]
+    },
+    {
+      "heading": "Make one folder open in Column view",
+      "paragraphs": [
+        "If you use Column view for a particular project or archive, you can tell Finder to reopen that folder in the same layout. Open the folder, switch to Column view, then choose View > Show View Options or press Command-J. Look for the Always open in option and select it. That setting applies to the folder you are customizing.",
+        "If you also want its subfolders to use Column view as you browse, select Browse in as well. These are separate choices: Always open in controls how the selected folder opens, while Browse in controls the view used for its subfolders. If a subfolder keeps opening differently, select that subfolder, open View Options, and deselect its Always open in and Browse in checkboxes so it can follow the parent folder’s view.",
+        "There is one important limitation: Apple says Use as Defaults is not available for Column view. You cannot use that button to make every folder on your Mac adopt Column view globally. Set the view on the folders where it genuinely helps instead of trying to force it everywhere."
+      ]
+    },
+    {
+      "heading": "Give filenames and previews more room",
+      "paragraphs": [
+        "If a filename is cut off, drag the divider between columns to give the current column more width. A wider Finder window also gives the hierarchy and preview column more room. When you are browsing a deep folder tree, you may need to scroll horizontally to bring later columns into view.",
+        "For a closer look at a selected file, press Space to open Quick Look. Quick Look is useful when the preview column is too small or when you want to inspect a document or image without opening its usual app. Press Space again to close it and return to the folder."
+      ]
+    },
+    {
+      "heading": "When List view is the better choice",
+      "paragraphs": [
+        "Column view is strongest when the question is “Which folder is this inside?” It keeps the path and neighbouring folders visible. It is less useful when you want to compare lots of files by a property such as size, kind, or modification date.",
+        "For that job, press Command-2 to switch to List view. You can show or hide columns by Control-clicking a column heading, then sort by a heading such as Size or Date Modified. If you want folder totals in that list, see our guide to showing folder sizes in Finder. Use Column view for navigation and List view for comparing file details; switching between them is often faster than trying to make one layout do everything."
+      ]
+    },
+    {
+      "heading": "Fix common Column view frustrations",
+      "paragraphs": [
+        "If Finder seems to forget Column view, first check the folder’s View Options. The folder may not have Always open in selected, or a subfolder may have its own setting. Also remember that Finder does not provide a global Use as Defaults button for Column view, so a folder opened from another location may use a different layout.",
+        "If the columns are missing, make sure the Finder window is active and press Command-3. You can also choose View > as Columns from the menu bar. If the toolbar is too narrow to show all four view buttons, Finder may place them in a pop-up menu instead.",
+        "If you cannot see the full location, turn on the Path Bar. If you cannot read a long filename, widen its column or use Quick Look. And if your actual task is sorting a folder by size or date, switch to List view rather than hunting for a Column view setting that is not designed for that job."
+      ]
+    },
+    {
+      "heading": "How Column view fits alongside MacEx",
+      "paragraphs": [
+        "Finder’s Column view remains useful for following nested folders, and MacEx does not try to reproduce that exact layout. MacEx’s folder browser offers Grid and List views, plus Split View for working with two folders side by side. If you want a two-pane workflow for copying or moving files between folders, see the MacEx file-management guide. If you rely on Column view itself, keep Finder for that task."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Change how folders are displayed in the Finder on Mac",
+      "url": "https://support.apple.com/guide/mac-help/mchldaafb302/mac"
+    },
+    {
+      "title": "Apple Support: Mac keyboard shortcuts",
+      "url": "https://support.apple.com/en-in/102650"
+    },
+    {
+      "title": "Apple Support: Get file, folder and disk information on Mac",
+      "url": "https://support.apple.com/en-in/guide/mac-help/mchlp1774/27/mac/27"
+    },
+    {
+      "title": "r/MacOS: Is it possible to force Finder to always use Column view by default?",
+      "url": "https://www.reddit.com/r/MacOS/comments/1t4cwx6/is_it_possible_to_force_finder_to_always_use/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "MacEx file management",
+      "url": "https://macex.app/features/file-management/",
+      "note": "See MacEx’s Grid, List and two-folder Split View, plus its file-operation limits."
+    },
+    {
+      "title": "Show folder sizes in Finder on Mac",
+      "url": "https://macex.app/blog/show-folder-sizes-in-finder-mac/",
+      "note": "Use Finder List view when you need to compare folder sizes."
+    }
+  ]
+}
