@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [How to Use Column View in Finder on Mac](https://macex.app/blog/finder-column-view-mac/): Learn Finder’s Column view on Mac: navigate nested folders, preview files, show the full path, and set individual folders to reopen in columns with ease.
 - [Move Files to an External Drive on Mac](https://macex.app/blog/move-files-to-external-drive-mac/): Finder may copy files to an external drive instead of moving them. Learn the Command-drag shortcut, check drive formats, and verify the transfer safely.
 - [Show Hidden Files on Mac in Finder](https://macex.app/blog/show-hidden-files-mac/): Reveal hidden files in Finder with a quick shortcut, open your user Library directly, and learn what showing hidden items does—and does not do on your Mac.
 - [Where Did This File Come From on Mac?](https://macex.app/blog/where-file-downloaded-from-mac/): Find a file’s source on Mac with Finder’s “Where from” field. Check missing details, Safari’s download list, and the difference between origin and safety.
