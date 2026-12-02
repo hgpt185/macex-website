@@ -1,0 +1,106 @@
+{
+  "slug": "finder-tabs-mac",
+  "title": "Use Finder Tabs on Mac: Open, Switch and Merge Windows",
+  "description": "Learn Finder tab settings and shortcuts: open folders, switch between them, combine windows, and move files safely without losing track of them on Mac.",
+  "date": "2026-12-02",
+  "category": "Finder tips",
+  "art": "folders",
+  "intro": "If your Mac desktop is covered in Finder windows, tabs can keep several folder locations together in one window. The useful part is not just opening another tab. You can decide how folders open, gather windows you already have, move between locations with the keyboard, and separate a tab again when you need more room.",
+  "takeaways": [
+    "Use File > New Tab or the Add (+) button in Finder to open another tab.",
+    "Command-double-click a folder to open it in a new tab or window, depending on your Finder settings.",
+    "Set Finder > Settings > General > Open folders in tabs instead of new windows if you prefer tabs for folder navigation.",
+    "Use Control-Tab and Control-Shift-Tab to move between tabs, and View > Show All Tabs to scan them at once.",
+    "Choose Window > Merge All Windows to gather separate Finder windows into one tabbed window.",
+    "If dragging files onto another tab feels unreliable, use Command-C and Option-Command-V to move them."
+  ],
+  "sections": [
+    {
+      "heading": "Open a new Finder tab",
+      "paragraphs": [
+        "Open a Finder window and choose File > New Tab. You can also click the Add (+) button at the right side of the tab bar. The new tab gives you another folder location without replacing the one you are already viewing. For example, keep Downloads in one tab and a project folder in another.",
+        "If the tab bar is hidden, choose View > Show Tab Bar or press Shift-Command-T. The bar can be hidden when a window has only one tab, so the plus button may not be visible until you show it. Finder's Command-T shortcut has a special single-tab behavior in Apple's shortcut reference: it can show or hide the tab bar. If you only want to reveal the bar, use View > Show Tab Bar rather than guessing which tab action the shortcut will perform."
+      ]
+    },
+    {
+      "heading": "Open a specific folder in a new tab",
+      "paragraphs": [
+        "To open a folder without losing the folder you are looking at, hold Command while double-clicking the destination folder. Finder opens it in a new tab or a new window according to your current settings. This is handy when you are browsing a deep folder hierarchy and want to keep the parent location available.",
+        "You can also use the Finder menu to create a blank tab first, then navigate to the destination in that tab. This is often easier when the folder is in the sidebar, on an external drive, or somewhere you can reach with Go > Go to Folder. A tab is just another view of a location; it does not make a copy of the folder or change where the files are stored."
+      ]
+    },
+    {
+      "heading": "Choose whether folders open in tabs or windows",
+      "paragraphs": [
+        "If double-clicking folders keeps creating separate windows, open Finder, choose Finder > Settings, then click General. Turn on Open folders in tabs instead of new windows. With that option selected, opening folders follows the tab preference instead of creating a new window each time.",
+        "Apple also documents a broader setting in System Settings > Desktop & Dock > Windows called Prefer tabs when opening documents. Its choices are Never, Always, and In Full Screen. The wording and available controls can vary with the macOS version, so check Finder's General setting when your specific folder-opening behavior is the problem. To open one folder in a separate tab or window regardless of your usual browsing flow, hold Command while double-clicking it and follow the behavior Finder presents."
+      ]
+    },
+    {
+      "heading": "Switch between tabs and find the one you need",
+      "paragraphs": [
+        "Click a tab to bring its folder forward. If you prefer the keyboard, press Control-Tab to move to the next tab and Control-Shift-Tab to move to the previous one. These shortcuts are useful when you keep a small working set of locations open and do not want to reach for the pointer every time.",
+        "When the tab names are crowded or several folders have similar names, choose View > Show All Tabs. Finder shows an overview of the open tabs; select the one you want, then return to the normal view when you are done. If you cannot see every tab in the tab bar, scroll through the bar rather than assuming the missing folder has closed.",
+        "To change the order, drag a tab left or right along the tab bar. Put the folders you use most often near the beginning, or group related locations together. The order only changes how the tabs are arranged; it does not move or rename the folders themselves."
+      ]
+    },
+    {
+      "heading": "Combine separate Finder windows into tabs",
+      "paragraphs": [
+        "If you already opened several Finder windows, you do not need to close them and start again. Activate one of the Finder windows, open the Window menu, and choose Merge All Windows. Finder gathers the compatible open windows into a single tabbed window, which can make a busy desktop easier to manage.",
+        "The reverse is just as simple. Drag a tab out of the tab bar to turn it into a separate Finder window. You can also select the tab and use Window > Move Tab to New Window. This is useful when one folder needs its own space on another display or when you want to compare two locations side by side without switching tabs."
+      ]
+    },
+    {
+      "heading": "Move files between tabs without losing track",
+      "paragraphs": [
+        "You can drag a file from one Finder tab to another, but the destination tab has to become active before you drop the file into its folder. Hover over the destination tab and wait for Finder to switch to it; then drop the file in the folder area. If the tab changes back or the drop target feels awkward, do not keep repeating a risky drag with important files. Mac users have reported inconsistent tab activation while dragging between tabs, particularly when they are moving files quickly.",
+        "The keyboard method is more predictable. Select the files in the source tab and press Command-C. Switch to the destination tab, then press Option-Command-V. In Finder, Option-Command-V moves the files from their original location to the current location; Command-V by itself makes a copy. Open the destination folder and check that the expected files arrived before closing either tab. If you intended to keep the originals, use Command-V instead."
+      ]
+    },
+    {
+      "heading": "Close tabs and fix a missing tab bar",
+      "paragraphs": [
+        "To close one tab, move the pointer over it and click its close button. To keep one tab and close the others, Option-click the close button on the tab you want to keep. Closing a tab closes that view, not the files or folders inside it. It does not delete anything from your Mac.",
+        "If the tab bar disappears, choose View > Show Tab Bar or press Shift-Command-T. If folders keep opening in separate windows, check Finder > Settings > General and the Prefer tabs when opening documents option in Desktop & Dock. If you have a pile of windows already, use Window > Merge All Windows to collect them. These checks solve the common cases without resetting Finder or changing unrelated preferences."
+      ]
+    },
+    {
+      "heading": "When two panes are better than tabs",
+      "paragraphs": [
+        "Tabs are useful when you want to keep several places available but only need to look at one at a time. If you are moving files between two folders repeatedly, two panes can be easier because both locations stay visible. Finder can do this with separate windows arranged on screen; MacEx offers a dedicated Split View with two folder panes in one window.",
+        "MacEx does not reproduce Finder's tab interface or Column view. Its Split View is a different workflow for copying or moving files between two folders. See the MacEx file-management guide for the exact controls and limits, or use Finder tabs when you want Apple's built-in tab behavior."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Change how folders open in the Finder on Mac",
+      "url": "https://support.apple.com/en-in/guide/mac-help/mchlp1032/27/mac/27"
+    },
+    {
+      "title": "Apple Support: Use tabs in windows on Mac",
+      "url": "https://support.apple.com/en-in/guide/mac-help/mchla4695cce/mac"
+    },
+    {
+      "title": "Apple Support: Mac keyboard shortcuts",
+      "url": "https://support.apple.com/en-in/102650"
+    },
+    {
+      "title": "r/MacOS: Dragging and dropping between tabs in Finder",
+      "url": "https://www.reddit.com/r/MacOS/comments/1dhojtw/dragging_and_dropping_between_tabs_in_finder_issue/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File management in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "See the two-folder Split View, file operations and their limits."
+    },
+    {
+      "title": "How to Use Column View in Finder on Mac",
+      "url": "https://macex.app/blog/finder-column-view-mac/",
+      "note": "Another Finder navigation layout, with its own strengths and settings."
+    }
+  ]
+}
