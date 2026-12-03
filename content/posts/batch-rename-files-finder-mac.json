@@ -1,0 +1,111 @@
+{
+  "slug": "batch-rename-files-finder-mac",
+  "title": "Batch Rename Files in Finder on Mac",
+  "description": "Rename a group of files in Finder with Replace Text, Add Text or Format. Learn how to number files, protect extensions and avoid risky changes.",
+  "date": "2026-12-03",
+  "category": "Finder tips",
+  "art": "names",
+  "intro": "A folder full of IMG_ names, downloaded reports or untidy project files is tedious to fix one at a time. Finder can rename a whole selection in one pass, without a Terminal command or another app. The trick is choosing the right rename mode before you click Rename, especially when the files have extensions you need to keep.",
+  "takeaways": [
+    "Select multiple items in Finder, Control-click one of them, and choose Rename to open Rename Finder Items.",
+    "Use Replace Text to change a repeated part of existing names, Add Text to insert a prefix or suffix, and Format to create a consistent numbered or dated sequence.",
+    "Test the operation on a small group first and check the naming pattern before applying it to an important folder.",
+    "Keep file extensions such as .pdf, .jpg and .zip intact; changing an extension does not convert the file format.",
+    "Do not batch-rename macOS system folders, app folders, the Library folder or your home folder."
+  ],
+  "sections": [
+    {
+      "heading": "Open Finder's batch rename tool",
+      "paragraphs": [
+        "Open the folder containing the files or folders you want to rename. Select at least two items. You can click the first item, then Command-click additional items, or use Shift-click for a continuous range in a suitable Finder view.",
+        "Control-click one of the selected items and choose Rename from the shortcut menu. You can also use the Finder menu bar: choose File and look for the Rename command that includes the number of selected items. Finder opens the Rename Finder Items sheet.",
+        "If you only see the ordinary Rename command for one item, check that more than one item is selected. The batch sheet is for a group. You can include folders as well as files, so it is useful for cleaning up a set of project folders or photo files together."
+      ]
+    },
+    {
+      "heading": "Replace Text in several filenames",
+      "paragraphs": [
+        "Choose Replace Text when the existing names share a word or prefix that you want to change. Finder gives you a Find field and a Replace with field. Enter the part you want to remove in Find, then enter the replacement text. Leave Replace with empty if you want to remove the matching text.",
+        "For example, imagine a folder of exported images named trip-IMG_1001.jpg, trip-IMG_1002.jpg and trip-IMG_1003.jpg. To remove the repeated trip- prefix, enter trip- in Find and leave Replace with blank. The rest of each name stays in place.",
+        "Use a short, specific Find value. If you search for a common word or character, Finder may change more of the names than you intended. A small test selection makes it easier to catch that mistake before you apply the same rule to a large collection."
+      ]
+    },
+    {
+      "heading": "Add a prefix or suffix without replacing names",
+      "paragraphs": [
+        "Choose Add Text when the original names are already useful and you only need to label them. Enter the text, then choose whether Finder should place it before or after the current name.",
+        "A prefix can group files from one client or trip when the folder is later sorted by name. A suffix can mark a batch as reviewed or identify a particular export. For example, adding reviewed- before a group of invoice names keeps the original identifying text while making their status easier to spot.",
+        "Think about separators before you run the operation. A prefix such as 2026-12-03- is easier to read than joining a date directly to a word. If you add a suffix, include a space, hyphen or underscore where it helps the name remain readable."
+      ]
+    },
+    {
+      "heading": "Use Format to create numbered filenames",
+      "paragraphs": [
+        "Choose Format when you want Finder to give the selected items a new shared naming pattern rather than edit a piece of each existing name. Choose the name format, enter a base name in Custom Format, and choose whether the index, counter or date should appear before or after it. Set the starting number when the format offers that field.",
+        "For example, a set of event photos could use a base name such as Lisbon and a sequence number. The resulting names can follow a pattern like Lisbon 1, Lisbon 2 and Lisbon 3, with the original file extensions retained by Finder. If you need leading zeroes for consistent alphabetical sorting, check the available number-format controls and test the result on a few sample files first.",
+        "Format is useful when you want one consistent scheme for a collection. It is not the right choice when every file needs a different descriptive name. In that case, rename the items individually or use a workflow designed to map each old filename to a different new one."
+      ]
+    },
+    {
+      "heading": "Protect file extensions",
+      "paragraphs": [
+        "A filename extension is the part after the final period, such as .pdf, .jpg or .zip. It helps macOS and apps identify the file type. Changing .jpg to .pdf does not turn an image into a PDF; it only changes the name and can stop the file opening with the expected app.",
+        "To see extensions while you work, open Finder, choose Finder > Settings, click Advanced, and turn on Show all filename extensions. You can also enable Show warning before changing an extension in the same pane. Apple recommends leaving extensions alone when renaming files.",
+        "If you are changing a name that includes an extension, pay attention to where the extension begins. Keep the suffix exactly as it is unless you have intentionally created a file in a different format with the appropriate app. Do not use Finder's rename sheet as a file converter."
+      ]
+    },
+    {
+      "heading": "Check the selection before you click Rename",
+      "paragraphs": [
+        "Before applying a batch, ask what the new names will communicate. A useful filename often includes a project or subject, a document type, and a date or version only when those details help you find it later. Avoid adding information that will become stale, such as a temporary status you will forget to update.",
+        "Start with a small group from the same folder and use one operation at a time. Check the resulting names in Finder, confirm the extensions are intact, and make sure the order still makes sense. If the files matter, duplicate the folder or make sure you have a current backup before renaming the full collection.",
+        "Apple lists a few items you should not rename: app folders and system items such as the Library folder, as well as your home folder. Renaming these can cause apps or macOS to stop finding the locations they expect. Keep batch renaming to your own documents, downloads, photos and project folders."
+      ]
+    },
+    {
+      "heading": "When Finder's rename options are not enough",
+      "paragraphs": [
+        "Finder's built-in tool is a good fit for straightforward replacements, prefixes, suffixes and numbered groups. It is less suited to a job where every file needs a different name based on its contents, where you need a complex pattern, or where you want to inspect a detailed old-name-to-new-name list before committing.",
+        "For those jobs, use a dedicated renaming workflow and keep a backup of the original folder. Avoid pasting an unfamiliar shell loop into Terminal just to rename a batch; a command that targets the wrong directory can affect files you did not intend to change.",
+        "MacEx has a separate batch renamer in its folder browser. Its Rename Items action supports text replacement and name templates using the current name, a sequence number and the modified date. The live preview lists the old and proposed names, flags clashes, preserves extensions and supports undo. See the MacEx file-management guide for the exact workflow and limits. You do not need MacEx for the basic Finder steps above."
+      ]
+    },
+    {
+      "heading": "Build a naming pattern you can keep using",
+      "paragraphs": [
+        "Batch renaming works best when the pattern is predictable. For project files, put the project name first if that is how you search. For dated records, a year-month-day date can make names sort chronologically. For versions, use a consistent marker such as v01, v02 and v03 rather than a trail of final-final names.",
+        "Try the pattern on one active folder before applying it to an archive. If it is easy to scan in Finder and still makes sense when a file is attached to an email or moved elsewhere, it is probably simple enough to keep. For more examples, see our guide to building a Mac file naming system."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Rename files, folders, and disks on Mac",
+      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp1144/27/mac/27"
+    },
+    {
+      "title": "Apple Support: Show or hide filename extensions on Mac",
+      "url": "https://support.apple.com/en-me/guide/mac-help/mchlp2304/mac"
+    },
+    {
+      "title": "Apple Support: Change Finder settings on Mac",
+      "url": "https://support.apple.com/en-bn/guide/mac-help/mchlp2803/mac"
+    },
+    {
+      "title": "r/MacOS: Batch rename folders with Finder",
+      "url": "https://www.reddit.com/r/MacOS/comments/1ekbz8u/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File management in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "See the MacEx batch renamer, live preview, templates and limits."
+    },
+    {
+      "title": "A Mac file naming system you can actually keep using",
+      "url": "https://macex.app/blog/mac-file-naming-system/",
+      "note": "Choose a consistent pattern before renaming a large collection."
+    }
+  ]
+}
