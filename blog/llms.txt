@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [Batch Rename Files in Finder on Mac](https://macex.app/blog/batch-rename-files-finder-mac/): Rename a group of files in Finder with Replace Text, Add Text or Format. Learn how to number files, protect extensions and avoid risky changes.
 - [Use Finder Tabs on Mac: Open, Switch and Merge Windows](https://macex.app/blog/finder-tabs-mac/): Learn Finder tab settings and shortcuts: open folders, switch between them, combine windows, and move files safely without losing track of them on Mac.
 - [How to Use Column View in Finder on Mac](https://macex.app/blog/finder-column-view-mac/): Learn Finder’s Column view on Mac: navigate nested folders, preview files, show the full path, and set individual folders to reopen in columns with ease.
 - [Move Files to an External Drive on Mac](https://macex.app/blog/move-files-to-external-drive-mac/): Finder may copy files to an external drive instead of moving them. Learn the Command-drag shortcut, check drive formats, and verify the transfer safely.

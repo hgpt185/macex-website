@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://macex.app/blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Batch Rename Files in Finder on Mac</title>
+      <link>https://macex.app/blog/batch-rename-files-finder-mac/</link>
+      <guid>https://macex.app/blog/batch-rename-files-finder-mac/</guid>
+      <description>Rename a group of files in Finder with Replace Text, Add Text or Format. Learn how to number files, protect extensions and avoid risky changes.</description>
+      <category>Finder tips</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Use Finder Tabs on Mac: Open, Switch and Merge Windows</title>
       <link>https://macex.app/blog/finder-tabs-mac/</link>
       <guid>https://macex.app/blog/finder-tabs-mac/</guid>
