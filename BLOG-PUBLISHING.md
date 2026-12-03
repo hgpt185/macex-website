@@ -111,6 +111,8 @@ publishing contract. Publishing frequency alone does not guarantee rankings.
 | 2026-12-01 | `/features/file-management/` | Explain Finder Column view: Command-3, nested-folder navigation, preview column, Path Bar, per-folder view settings and why there is no global Column view default | `finder-column-view-mac` | Unit tests, generator consistency, root/blog sitemap, SEO and diff checks passed; Cloudflare production article returned HTTP 200 with canonical, BlogPosting schema and internal links verified |
 | 2026-12-02 | `/features/file-management/` | Explain Finder tabs: open folders in tabs, choose folder-opening preferences, switch and overview tabs, merge windows, and move files between tabs safely | `finder-tabs-mac` | Source committed to main; unit tests, generator consistency, root/blog sitemaps, SEO, comparison-page and diff checks passed; Cloudflare production article returned HTTP 200 with canonical, BlogPosting schema and internal links verified |
 
+| 2026-12-03 | `/features/file-management/` | Batch rename files in Finder using Replace Text, Add Text and Format; protect extensions and avoid system folders | `batch-rename-files-finder-mac` | Source committed; GitHub blog generation, unit tests, generator check, root/blog sitemap, SEO checks and diff check passed; production deployment verification pending |
+
 ## SEO topic clusters and editorial sequence (from 15 November 2026)
 
 The journal is part of a useful macOS help library, not a daily keyword quota.
@@ -126,7 +128,7 @@ volumes, ranks, traffic or impressions. Preserve permanent slugs.
 | `/guides/find-duplicate-files-mac/` — duplicate safety | Photos Duplicates vs files on disk; what happens to duplicates in cloud-sync folders |
 | `/guides/clean-up-downloads-folder-mac/` — Downloads organization | Simple folder rules; handling files with the same name; undoing a cleanup |
 | `/compare/finder/` — when to use which app | Finder Smart Folders vs Spotlight vs MacEx; limits of native Finder tools |
-| `/compare/` — Finder alternatives (added 20 November 2026) | How to cut and paste files on a Mac (covered by `/compare/windows-file-explorer-mac/`); move files to an external drive without copying (published 2026-11-30); show folder sizes in Finder; show hidden files on Mac (published 2026-11-29); Finder tabs and split-screen tricks (published 2026-12-02); Finder column view explained (published 2026-12-01); batch rename files on Mac with Finder; Finder keyboard shortcuts for Windows switchers. Link the matching `/compare/` page in `related_pages`, for example `/compare/windows-file-explorer-mac/`. Compare pages themselves follow `COMPARE-SPEC.md`, not this file. |
+| `/compare/` — Finder alternatives (added 20 November 2026) | How to cut and paste files on a Mac (covered by `/compare/windows-file-explorer-mac/`); move files to an external drive without copying (published 2026-11-30); show folder sizes in Finder; show hidden files on Mac (published 2026-11-29); Finder tabs and split-screen tricks (published 2026-12-02); Finder column view explained (published 2026-12-01); batch rename files in Finder on Mac (published 2026-12-03); Finder keyboard shortcuts for Windows switchers. Link the matching `/compare/` page in `related_pages`, for example `/compare/windows-file-explorer-mac/`. Compare pages themselves follow `COMPARE-SPEC.md`, not this file. |
 
 **Article selection and quality gate:** Check all current blog articles and hub
 pages for overlapping user intent; research fresh real-world Mac questions with
