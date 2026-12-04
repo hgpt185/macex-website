@@ -133,12 +133,12 @@
   <p>Right-click and choose <b>Compress</b> to make a <code>.zip</code>, or <b>Extract</b> on a zip to unpack it next to itself. MacEx uses <code>ditto</code>, the same tool Finder uses. It writes to a temporary name first, so a cancelled or failed run leaves no half-written archive. Only zip is supported. MacEx does not open RAR, 7z or tar files.</p>
 
   <h2 id="finder-tags-and-workspaces">Finder tags and workspaces</h2>
-  <p><b>Tags</b> you set in Finder appear in the MacEx sidebar, and clicking one lists every file with it. To tag files, select them, right-click and choose <b>Tags</b>, or type tags in the Inspector (<kbd>⌘</kbd><kbd>I</kbd>). Tags are stored as normal macOS tags, so Finder sees them too.</p>
+  <p><b>Tags</b> you set in Finder appear in the MacEx sidebar, and clicking one lists every file with it. To tag files, select them, right-click and choose <b>Tags</b>, or type tags in the Inspector (<kbd>⌘</kbd><kbd>I</kbd>). Tags are stored as normal macOS tags, so Finder sees them too (<a href="https://support.apple.com/guide/mac-help/tag-files-and-folders-mchlp15236/mac" rel="noopener">Apple’s guide to tags</a>).</p>
   <p><b>Workspaces</b> are named pages in the sidebar that collect files and folders from anywhere: a client project, a tax year, a trip. Choose <b>File › New Workspace</b>, then drop files on it or right-click and choose <b>Add to Workspace</b>. Nothing is copied or moved. If an item is moved or deleted, the workspace shows it as unavailable.</p>
 
   <h2 id="servers">Network shares and servers</h2>
   <ul>
-    <li><b>SMB shares (Windows PCs and NAS drives).</b> On the Connections page, type an address such as <code>smb://nas.local/Media</code>. macOS asks for the password and can keep it in your keychain. MacEx never sees the password. The share then opens as an ordinary folder, and Split View, copy and move, batch rename and tags all work on it.</li>
+    <li><b>SMB shares (Windows PCs and NAS drives).</b> On the Connections page, type an address such as <code>smb://nas.local/Media</code>. macOS asks for the password and can keep it in your keychain (<a href="https://support.apple.com/guide/mac-help/connect-mac-shared-computers-servers-mchlp1140/mac" rel="noopener">Apple’s guide to connecting to servers</a>). MacEx never sees the password. The share then opens as an ordinary folder, and Split View, copy and move, batch rename and tags all work on it.</li>
     <li><b>SFTP servers.</b> Press <kbd>⌘</kbd><kbd>K</kbd> to connect with a password, a private key or your SSH agent. MacEx shows the server’s host key the first time so you can check it, and blocks sign-in if the key later changes. You can browse, upload, download, rename, make folders and preview files. It doesn’t copy whole folders at once, delete on the server, open a terminal or sync folders. <a href="../remote-access/">More on SFTP and SMB</a></li>
   </ul>
 

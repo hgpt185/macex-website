@@ -7,3 +7,16 @@
   X-Robots-Tag: noindex
 /blog/assets/*
   Cache-Control: public, max-age=3600
+
+# Pages serves the whole repository. Keep working notes, raw post data and scripts out of
+# search engines and AI answers: they are not product pages. llms.txt and robots.txt stay indexable.
+/*.md
+  X-Robots-Tag: noindex
+/*.csv
+  X-Robots-Tag: noindex
+/content/*
+  X-Robots-Tag: noindex
+/scripts/*
+  X-Robots-Tag: noindex
+/.gitignore
+  X-Robots-Tag: noindex

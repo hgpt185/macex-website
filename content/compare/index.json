@@ -6,8 +6,8 @@
   "h1": "Finder alternatives for Mac: <em>compared side by side</em>",
   "crumb": "Compare",
   "published": "2026-11-20",
-  "updated": "2026-11-20",
-  "checked": "Prices, licence terms and versions checked on each developer’s site and the Mac App Store that day.",
+  "updated": "2026-12-04",
+  "checked": "Prices, licence terms and versions checked on each developer’s site and the Mac App Store on November 20, 2026; Cosmil and Dorian added on December 4, 2026.",
   "answer": "Finder alternatives fall into two groups. <b>Transfer-focused file managers</b> (ForkLift, Path Finder, Commander One, QSpace, Double Commander) add tabs, folder sync and many server types. <b>MacEx</b> adds what those don’t: describe a file to find it, search the words inside screenshots, see where downloads came from, and free up space with a review step, plus two panes, batch rename, SFTP and SMB. It is also the cheapest paid option to keep current: <b>$9.99 once</b>, updates included. The table below shows what each app costs over three years.",
   "sections": [
     {
@@ -47,12 +47,14 @@
           ["QSpace Pro, all extensions", "[[$54.95]]", "Paid once, “use forever”", "[[$54.95]]", "30 days", "[[10.15]]", "[[7.0.3]], Oct 9, 2026 (App Store)"],
           ["Commander One PRO", "[[$29.99]]", "Mac App Store purchase", "[[$29.99]]", "PRO: 15 days", "[[10.13]]", "[[3.18]], Sep 25, 2026 (App Store)"],
           ["Bloom", "[[$16]]", "Paid once, future updates included", "[[$16]]", "7 days", "14", "—"],
+          ["Cosmil", "[[$16.99]]", "Paid once; free updates through version 2", "Not known", "10 days", "14", "[[2.5.3]], Dec 1, 2026"],
           ["Commander One (free)", "Free", "Free", "Free", "—", "[[10.13]]", "[[3.18]], Sep 25, 2026 (App Store)"],
           ["Double Commander", "Free, open source", "Free", "Free", "—", "—", "[[1.2.11]], Nov 8, 2026"],
           ["Nimble Commander", "Free, open source", "Free", "Free", "—", "—", "[[1.9.0]], Nov 1, 2026"],
-          ["Marta", "Free (beta)", "Free in beta; a paid licence planned after beta", "Not known", "—", "[[11]]", "[[0.8.2]], Aug 2024"]
+          ["Marta", "Free (beta)", "Free in beta; a paid licence planned after beta", "Not known", "—", "[[11]]", "[[0.8.2]], Aug 2024"],
+          ["Dorian", "Free (beta); optional licence [[€19.99]]", "A licence includes all future updates; the price rises after beta", "[[€19.99]] if bought during beta", "Free in beta; 30 days after 1.0", "14", "[[1.4.11]] (beta)"]
         ],
-        "note": "Three-year figures assume the cheapest licences that keep you on the newest version: ForkLift, a two-year licence then a one-year licence; Path Finder, the same (a yearly subscription costs [[$89.85]]); QSpace, list price with all four extensions (it is often on sale). “—” means the developer doesn’t publish it where we looked. MacEx’s $9.99 is a launch price; the regular price is $19.98."
+        "note": "Three-year figures assume the cheapest licences that keep you on the newest version: ForkLift, a two-year licence then a one-year licence; Path Finder, the same (a yearly subscription costs [[$89.85]]); QSpace, list price with all four extensions (it is often on sale). Cosmil’s licence covers version 2 and the developer hasn’t priced version 3, so its three-year cost is not known. Dorian sells in euros, and a licence is optional while it is in beta. “—” means the developer doesn’t publish it where we looked. MacEx’s $9.99 is a launch price; the regular price is $19.98."
       },
       "html": [
         "<p><b>What the data shows.</b> Among paid apps, the gap is in updates, not the sticker price. ForkLift and Path Finder look like one-time purchases but cost about [[$55]] and [[$89]] to keep current for three years. Bloom and MacEx include future updates in a single price. QSpace’s headline price roughly doubles once you add the extensions that match the other apps. MacEx costs $9.99 in year one and the same after three years.</p>",
@@ -104,7 +106,10 @@
     {"title": "Bloom pricing and features", "url": "https://bloomapp.club/"},
     {"title": "Double Commander releases (GitHub)", "url": "https://github.com/doublecmd/doublecmd/releases"},
     {"title": "Nimble Commander releases (GitHub)", "url": "https://github.com/mikekazakov/nimble-commander/releases"},
-    {"title": "Marta download and requirements", "url": "https://marta.sh/download/"}
+    {"title": "Marta download and requirements", "url": "https://marta.sh/download/"},
+    {"title": "Cosmil pricing and FAQ", "url": "https://cosmil.app/pricing"},
+    {"title": "Cosmil changelog", "url": "https://cosmil.app/changelog"},
+    {"title": "Dorian pricing and licence terms", "url": "https://dorianexplorer.com/pricing"}
   ],
   "related": [
     {"href": "/features/", "title": "Everything MacEx can do", "small": "Every feature, with its limits"},

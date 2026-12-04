@@ -1,46 +1,78 @@
 # MacEx GEO analysis
 
-AI-search (GEO) audit of https://macex.app, 15 November 2026. It builds on `SEO_AUDIT.md` from the same day and does not repeat its technical findings.
+AI-search (GEO) audit of https://macex.app, 4 December 2026. It replaces the 15 November 2026 report (still in git history) and records what changed since then.
 
-Google's position frames this report: "optimizing for generative AI search is optimizing for the search experience, and thus still SEO" (Google Search Central, AI optimization guide). AI Overviews and AI Mode use the same index and quality systems as classic Search. Every recommendation below is ordinary SEO applied to AI answers. Scores are this audit's heuristics, not Google signals.
+Google frames this work: "optimizing for generative AI search is optimizing for the search experience, and thus still SEO" (Google Search Central, AI optimization guide). AI Overviews and AI Mode use the same index and quality systems as classic Search. Every recommendation below is ordinary SEO applied to AI answers. The scores are this audit's heuristics, not Google signals.
 
 ## How to read this
 
-- **Measured**: checked in this session with `curl`, the repository files, or a web search. The method is named.
-- **Not measured**: no DataForSEO, SE Ranking, Profound or Search Console access was available, so no AI-visibility or ranking numbers exist for any platform.
-- The site went live about 10 November 2026 (homepage `datePublished`). Five days is too early for brand mentions or AI citations to exist, so the brand findings describe a starting point, not a failure.
+- **Measured**: checked on 4 December 2026 with `curl`, the repository files (synced to `origin/main` at `e90da7b`), the Product Hunt API, a web search tool, or Bing in Chrome. The method is named in each section.
+- **Spot check**: one query, one time, one location (India, results requested in US English). It shows what an answer looked like, not a rate.
+- **Not measured**: Google results (Google showed a CAPTCHA to the automated browser, which this audit did not try to get past), ChatGPT, Perplexity (requires sign-in) and Search Console. No DataForSEO, SE Ranking or Profound access, so no platform gets a numeric score.
 
-## 1. GEO readiness score: 71/100
+## 1. GEO readiness score: 77/100 (was 71 on 15 November)
 
 | Criterion | Weight | Score | Why |
 |---|---|---|---|
-| Citability | 25 | 19 | Every content page opens with a "Short answer" of 50–70 words, full of exact, checkable facts (100 MB, 90 days, SHA-256, 500-item Trash history). No original data. Feature, guide and comparison pages cite no outside sources. |
-| Structural readability | 20 | 17 | Clean H1 > H2 > H3 on every page. Guides use question headings. Comparison and Free Up Space tables. Nine-question FAQ. Homepage H2s are taglines ("Small app. Big relief."). |
-| Multi-modal | 15 | 11 | Real app screenshots with captions, eight VideoObject clips, a live in-browser demo. No video on YouTube, where AI systems can find it. Blog posts have at most one illustration. |
-| Authority and brand | 20 | 6 | Dates are visible and in JSON-LD. Author is always the Organization. No About page. No third-party mentions found anywhere. Organization `sameAs` points to personal profiles, not brand profiles. |
-| Technical accessibility | 20 | 18 | All content is static HTML. Every AI crawler tested gets 200. `robots.txt` allows everything. No IndexNow. |
-| **Total** | **100** | **71** | |
+| Citability | 25 | 20 | Every content page opens with a short answer of checkable facts. The compare hub's three-year cost table is the first piece of data that exists only on this site. All 19 Journal posts link Apple Support. Feature pages, both guides and `/compare/finder/` still cite almost nothing. No first-hand test notes. |
+| Structural readability | 20 | 18 | Clean H1 > H2 > H3 everywhere. Homepage H2s now lead with questions ("How much does MacEx cost?"). Compare pages each carry three tables. Journal H2s are mostly statements, which suits how-to steps. |
+| Multi-modal | 15 | 12 | Real screenshots, eight self-hosted VideoObject clips, a live demo. A MacEx YouTube channel now exists and Bing shows its videos for the brand query, but the site never links it and no VideoObject points to it. |
+| Authority and brand | 20 | 10 | About page (AboutPage schema), press kit, `contactPoint` and `softwareVersion` all shipped. Off-site: Product Hunt launch live today, MacWorthy and ProductCosmos listings, three Medium posts, YouTube and Instagram accounts. Still no Wikipedia, Reddit, editorial coverage or AlternativeTo page. Organization `sameAs` lists only personal profiles. |
+| Technical accessibility | 20 | 17 | All pages are static HTML and every AI crawler tested gets 200. Lost points: internal repository files (`AGENTS.md`, SEO reports, the backlink tracker, raw post JSON) are served on macex.app; Bing holds a stale homepage title; expired sale text sits in the static HTML. |
+| **Total** | **100** | **77** | |
 
-The site is technically ready and its pages are easy to quote. The gap is almost entirely off-site: AI systems have nothing outside macex.app that tells them MacEx exists.
+The site itself is close to as ready as on-page work can make it. Two things now limit AI visibility: the entity is thin and partly wrong outside macex.app, and the category answers ("best Finder alternative") are built from roundup pages that don't mention MacEx.
 
-## 2. Platform readiness (qualitative, not measured)
+## 2. What changed since 15 November
 
-| Platform | Readiness | Main blocker |
+| 15 November recommendation | Status on 4 December |
+|---|---|
+| About page | Done: `/about/` with AboutPage schema, specs, limits |
+| `softwareVersion`, `contactPoint` | Done (`0.8.12`, support address) |
+| Docs version out of date | Done: docs say 0.8.12 |
+| Question-style homepage H2s | Done for pricing and shortcuts |
+| Link `/blog/llms.txt` from root `llms.txt` | Done; it lists all 19 posts |
+| Product Hunt, YouTube | Done: launch live 2026-12-04; channel with launch film and Shorts |
+| AlternativeTo listing | Submitted 2026-11-19; `alternativeto.net/software/macex/` still 404 |
+| awesome-mac | PR #4774 still open, not merged |
+| Brand `sameAs` | Not done: still the owner's personal LinkedIn and X |
+| Apple Support links on feature pages | Not done: `features/*` have 0 to 1 outside links |
+| Dated `/changelog/` | Not done: `releaseNotes` points to `/docs/` |
+| One original-data article | Not done (the compare cost table partly fills the gap) |
+
+New since then: the compare hub plus eight versus pages (20 November), and 15 more Journal posts (19 in total, one a day).
+
+### Shipped with this report (4 December)
+
+- `_headers`: `X-Robots-Tag: noindex` on root `.md` and `.csv` files, `/content/*`, `/scripts/*` and `/.gitignore` (section 4).
+- Organization `sameAs` on `/`, `/about/` and `/press/` now lists the YouTube channel, Instagram and the Product Hunt product page. The personal LinkedIn and X entries on `/` are unchanged, pending the owner's decision (section 6).
+- Links to those three profiles in the homepage footer, on `/about/` and on `/press/`.
+- Expired Black Friday markup removed from `index.html`.
+- Apple Support sources added to `features/file-search/`, `features/file-management/`, `features/automation/`, `features/remote-access/`, `guides/clean-up-downloads-folder-mac/` and a sources note under the `/compare/finder/` table.
+- Cosmil and Dorian added to `/compare/best-finder-alternatives-mac/` (now ten apps) and to the `/compare/` three-year table, with vendor facts checked on 4 December. `llms.txt` updated to match.
+
+The score in section 1 is from before these changes.
+
+## 3. Platform readiness (qualitative; spot checks only)
+
+| Platform | Readiness | Evidence |
 |---|---|---|
-| Google AI Overviews | Medium | Draws from pages that already rank in the top 10. New domain with no links, so ranking comes first. |
-| Google AI Mode | Medium | Wider source pool where freshness and entity authority count more than position. Pages are fresh; the entity is unknown. |
-| ChatGPT Search | Low | Leans on Wikipedia, Reddit and roundup lists. MacEx is in none of them. |
-| Perplexity | Low | Leans heavily on Reddit and community discussion. None exists yet. |
-| Bing Copilot | Low to medium | Uses the Bing index. The sitemap is submitted to Bing Webmaster Tools, but there is no IndexNow to push updates. |
-| Claude search | Medium | `Claude-SearchBot` is allowed. Same entity gap as ChatGPT. |
+| Google AI Overviews | Medium | Not measured. Search Console on 29 November (earlier session): 1.44k impressions in 28 days, average position 14.9, 35 pages indexed, several Journal posts on page 1 at positions 7 to 9. Pages on page 1 are the pool AI Overviews cite from. |
+| Google AI Mode | Medium | Not measured. Pages are fresh (Journal updated daily, everything else dated 15 to 26 November). The entity is weak off-site. |
+| Bing generated answers and Copilot | Medium for brand, low for category | Spot check, brand query "MacEx file manager for Mac": Bing wrote an accurate summary of MacEx (plain-language search, batch rename, Free Up Space review) citing macex.app and productcosmos.com, and showed the MacEx YouTube videos. Spot check, category query "best finder alternative for mac 2026": Bing's AI overview named Dorian, Path Finder, ForkLift, Commander One, Marta, QSpace Pro and Cosmil, citing dorianexplorer.com, fileminutes.com and cosmil.app. MacEx was absent. |
+| ChatGPT Search | Low | Not measured. Category answers draw on roundups and Reddit, where MacEx is absent. |
+| Perplexity | Low | Not measured (sign-in wall). No Reddit discussion of MacEx found. |
+| Claude search | Low to medium | Brave (a Claude search source) returns macex.app for the brand query and not for "best finder alternative mac" (`curl`, 4 December). A separate US web-search tool found nothing for `"MacEx" Mac file manager` or `"macex.app"`, and offered MC Explorer, MaxCommander and MACE instead. |
 
-To measure real visibility later, ask each assistant a fixed set of questions every month (section 5's queries, plus "best Finder alternative for Mac" and "what is MacEx Mac app") and record whether macex.app is cited.
+The brand query works on Bing; the category query works nowhere yet. That gap is section 8's main subject.
 
-## 3. AI crawler access
+To track this, ask each assistant the same five questions once a month and record whether macex.app is cited: "What is MacEx for Mac?", "best Finder alternative for Mac", "MacEx vs ForkLift", "how to find files on Mac without the file name", "find large files on Mac".
 
-Method: live `robots.txt`, and `curl` of `/`, `/features/file-search/` and `/blog/find-large-files-on-mac/` with each crawler's user-agent string. All 45 requests returned 200 with the full HTML (homepage 49,189 bytes, identical to the repository file). Limit: the requests came from one ordinary IP address. A Cloudflare rule that checks verified-bot IP ranges would not show up in this test. Check **Cloudflare > AI Crawl Control** (or Security > Bots) and confirm no AI crawler is blocked or charged.
+## 4. AI crawler access
 
-`robots.txt` is `User-agent: *` / `Allow: /` with the sitemap. No crawler is named, so every rule below comes from that one group.
+Method: live `robots.txt`, then `curl` of `/`, `/about/`, `/compare/best-finder-alternatives-mac/` and `/blog/find-large-files-on-mac/` with 16 crawler user-agent strings (64 requests). All returned 200 with byte-identical HTML (homepage 71,640 bytes). All 44 sitemap URLs also returned 200 as Googlebot, and none contained `email-protection`. Limit: the requests came from one ordinary IP, so a Cloudflare rule keyed to verified-bot IP ranges would not show here. Check **Cloudflare > AI Crawl Control** once in the dashboard.
+
+`robots.txt` (live matches the repository) is `User-agent: *` / `Allow: /` plus the sitemap. No crawler is named, so every row below comes from that one group. Cloudflare's managed robots.txt and `Content-Signal` lines are not in use.
 
 ### Search and citation crawlers (decide whether answers can cite macex.app)
 
@@ -52,6 +84,7 @@ Method: live `robots.txt`, and `curl` of `/`, `/features/file-search/` and `/blo
 | Claude-SearchBot | Claude search citations | Allowed | 200 |
 | PerplexityBot | Perplexity search | Allowed | 200 |
 | Applebot | Siri, Spotlight, Safari suggestions | Allowed | 200 |
+| DuckAssistBot | DuckDuckGo AI answers | Allowed | 200 |
 
 ### User-triggered fetchers (fetch a page when a person asks)
 
@@ -60,6 +93,7 @@ Method: live `robots.txt`, and `curl` of `/`, `/features/file-search/` and `/blo
 | ChatGPT-User | ChatGPT browsing for a user (robots.txt "may not apply", per OpenAI) | Allowed | 200 |
 | Claude-User | Claude browsing for a user (honours robots.txt) | Allowed | 200 |
 | Perplexity-User | Perplexity fetch for a user (generally ignores robots.txt) | Allowed | 200 |
+| MistralAI-User | Le Chat fetch for a user | Allowed | 200 |
 
 ### Training crawlers and opt-out tokens (no effect on search citations)
 
@@ -67,137 +101,139 @@ Method: live `robots.txt`, and `curl` of `/`, `/features/file-search/` and `/blo
 |---|---|---|---|
 | GPTBot | OpenAI model training | Allowed | 200 |
 | ClaudeBot | Anthropic model training | Allowed | 200 |
-| Google-Extended | Gemini and Vertex training and grounding. Not Google Search or AI Overviews. | Allowed | n/a (token, not a crawler; 200 to the spoofed UA) |
+| Google-Extended | Gemini and Vertex training and grounding. Not Google Search or AI Overviews. | Allowed | n/a (token) |
 | Applebot-Extended | Apple Intelligence training. Not Siri or Spotlight. | Allowed | n/a (token) |
-| CCBot | Common Crawl, used by many model trainers | Allowed | 200 |
+| CCBot | Common Crawl | Allowed | 200 |
 | Bytespider | ByteDance | Allowed | 200 |
 | cohere-ai | Cohere | Allowed | 200 |
 
-**Decision for the owner, not a defect:** allowing training crawlers is a licensing choice. For a new product that wants models to know its name, allowing them is reasonable. Blocking them would not change search citations, because the search crawlers are separate.
+Allowing training crawlers is a licensing choice, not a defect. For a new product that wants models to learn its name, allowing them is reasonable. Blocking them would not change search citations.
 
-Snippet controls: no `nosnippet`, `data-nosnippet` or `max-snippet` anywhere, so every page is eligible for AI features. `/thanks/` is `noindex`, which is correct. In Search Console, confirm **Settings > Search generative AI** is set to include (the default).
+No `nosnippet`, `data-nosnippet` or `max-snippet` anywhere, so every page is eligible for AI features. `/thanks/` is `noindex`, as it should be. Confirm in Search Console that **Settings > Search generative AI** is set to include (the default); this audit could not check it.
 
-## 4. llms.txt status
+### Files that should not be crawlable
 
-- `/llms.txt`: present, 200, `text/plain`. Good summary, key facts (price, no trial, one Mac per license, notarized) and links to every main page and docs section.
-- `/blog/llms.txt`: present, lists the four posts.
+Cloudflare Pages serves the whole repository root. These return 200 on macex.app today:
 
-Google says `llms.txt` is not needed and doesn't help or hurt Search visibility. No major AI provider has confirmed using it. It carries no weight in the score. It costs nothing to keep. Two small upkeep items:
+- `AGENTS.md`, `SEO_AUDIT.md`, `SEO_GROWTH_REPORT.md`, `GEO-ANALYSIS.md` (this file), `BLOG-PUBLISHING.md`, `COMPARE-SPEC.md`, `PROSPECT_LIST.md`, `README.md`
+- `BACKLINK_TRACKER.csv`
+- `content/posts/*.json` (a second copy of every Journal post) and `content/compare/*.json`
+- `scripts/*.py`, `.gitignore`
 
-1. The root file doesn't link `/blog/llms.txt` or list posts. Add a line under "Pages".
-2. Keep it in step with the site. It is hand-written, so a price or feature change must update it too. Consider generating it from `config.js` and the page list in `scripts/seo.py`.
+The repository is public on GitHub, so nothing here is newly exposed. The problem is the domain: on macex.app these files carry the brand's authority, and an AI crawler can quote internal notes as product facts. Examples: the Dodo list-price notes in `AGENTS.md`, or competitor and editor names from the backlink tracker. The JSON copies also duplicate every post. None of these files is in the sitemap and no indexing was observed, so this is a prevention fix.
 
-## 5. Brand mention analysis
+## 5. llms.txt status
 
-Method: four US web searches on 15 November 2026: `"MacEx" file library app Mac`, `macex.app`, `MacEx`, and a Reddit/YouTube/AlternativeTo/Product Hunt query.
+- `/llms.txt`: present, 200, `text/plain`. Accurate on 4 December: version 0.8.12, price, no trial, one Mac per license, a "Not supported" list, links to every main page and the eight comparisons, and an editorial note on how to describe MacEx.
+- `/blog/llms.txt`: present, lists all 19 posts.
 
-| Source | Presence |
+Google says `llms.txt` is not needed and doesn't help or hurt Search. No major AI provider has confirmed using it. It carries no weight in the score. It is hand-written, so `scripts/seo.py check` guarding its price and version is what keeps it honest.
+
+## 6. Brand mention analysis
+
+Method: web searches and Bing in Chrome on 4 December, the Product Hunt API, `gh`, and `curl` of known listing URLs.
+
+| Source | Presence (4 December) |
 |---|---|
-| Wikipedia / Wikidata | None |
+| Product Hunt | Launch live today: 77 points, rank 15 of the day at about 08:15 Pacific |
+| MacWorthy | Listed (`macworthy.com/apps/macex/`). Facts match the site: $9.99, no trial, macOS 14, notarized. It names the owner's personal name as developer. |
+| ProductCosmos | Lists the Product Hunt launch; Bing cites it in the brand answer |
+| YouTube | MacEx channel; Bing shows two of its videos (27 and 1 views) for the brand query |
+| Medium | Three posts about MacEx (20, 21 and 26 November), each linking macex.app |
+| Instagram | @macex_app |
+| AlternativeTo | Not live (404), 15 days after submission |
+| awesome-mac | PR #4774 open, not merged |
 | Reddit | None found |
-| YouTube | None found |
-| AlternativeTo | Not listed |
-| Product Hunt | Not found |
-| Mac app directories (MacUpdate, Softpedia, Setapp) | Not found |
-| LinkedIn / X | Only the owner's personal profiles, via Organization `sameAs` |
-| Web search for "macex.app" | No result for the site itself |
+| Wikipedia / Wikidata | None (too early; notability needs independent coverage first) |
+| Editorial roundups | None |
 
-**Name collision.** A bare search for "MacEx" returns MacExpert (a classic Mac utility), Macro Express `.mex` files and MacTeX. AI systems resolve names from context. Every off-site mention should say "MacEx, the file library app for Mac" and link macex.app, so the entity becomes unambiguous. The site already does this: the "Ask AI" prompt in `config.js` reads "MacEx, the file library app for Mac (https://macex.app)". The prompt is neutral and doesn't ask the assistant to remember or prefer MacEx, which keeps it clear of AI-memory manipulation concerns.
+### Wrong or stale facts about MacEx in search
 
-**Organization `sameAs`.** It lists the owner's personal LinkedIn and X profiles. Two problems:
+1. **Bing shows the app's GitHub repository as "open-source".** For "MacEx file manager for Mac", Bing lists `github.com/hgpt185/MacEx` with the snippet "A native, open-source Mac file library. 0.8.1 adds…". The repository is private now and returns 404 to visitors. An AI answer built from that snippet would call a paid app open source. Bing drops a 404 page when it recrawls. The owner can speed that up with Bing's **Content Removal Tool > Remove outdated content**, which works for pages on any site.
+2. **Bing's homepage title is from before 20 November.** It shows "MacEx – Find, Preview & Clean Up Files on Your Mac"; the live title is "Finder Alternative for Mac – MacEx File Manager". An IndexNow ping for `/` and a Bing Webmaster **URL Submission** will refresh it.
+3. **Name collision.** A bare search for "MacEx" returns other products (MC Explorer, MacExpert, MACE, Macro Express). Every off-site mention should say "MacEx, the file manager for Mac" and link macex.app. Product Hunt, MacWorthy and the Medium posts already do.
 
-- It tells AI systems that the organization *is* those people, which mixes a Person entity into the brand entity.
-- The LinkedIn URL contains the owner's personal name. That sits uneasily with the rule in `AGENTS.md` that the site does not publish the owner's name. `AGENTS.md` also records this `sameAs` as deliberate, so this is for the owner to decide, not a change made here.
+### Entity links
 
-A MacEx brand account on X and a LinkedIn company page, once they exist, are the right `sameAs` targets.
+- The Organization `sameAs` holds only the owner's personal LinkedIn and X profiles. The brand now has its own profiles: the YouTube channel (`UCqzag5I034Yx9TtueQ9Wh4Q`), Instagram `@macex_app` and the Product Hunt product page. None of them is linked from the site or listed in `sameAs`. Two-way links (site to profile, profile to site) are how search engines and AI systems tie a profile to an entity.
+- **Owner's name on the site.** `AGENTS.md` says the owner chose no maker name. Two things still put the personal name on every page: the Umami script host (an `analytics.` subdomain of the owner's personal domain, on 48 pages) and the LinkedIn `sameAs` URL. MacWorthy may have picked the name up from these. The owner decides whether to change them. A neutral analytics hostname (for example a `stats.macex.app` CNAME to the same Umami server) and brand-only `sameAs` would remove both.
 
-## 6. Passage-level citability
+## 7. Passage-level citability
 
-Self-contained answer blocks already on the site. Each can be quoted without the rest of the page.
+Self-contained blocks that can be quoted without the rest of the page:
 
-| Page | Block | Words | Strength |
-|---|---|---|---|
-| `/` | Hero: "MacEx is a file manager for Mac. It finds any file…" | 26 | Definition in the first 40 words |
-| `/` | "What does MacEx do?" paragraph | 55 | "MacEx is a file library app for Mac…" pattern |
-| `/` | FAQ "Is there a free trial?" | 45 | Direct no, then the facts |
-| `/` | FAQ "How is MacEx different from Finder?" | 62 | Comparison in one paragraph |
-| `/features/file-search/` | Short answer | 64 | Steps plus the folders searched |
-| `/features/file-search/` | "How MacEx reads a plain-language search" list | ~150 | Exact rules: decimal MB, calendar week |
-| `/features/storage-management/` | Free Up Space table | ~200 | Every group with its exact rule |
-| `/compare/finder/` | Short answer plus 13-row table | ~350 | The best block on the site for "MacEx vs Finder" |
-| `/guides/find-duplicate-files-mac/` | "How does MacEx know two files are the same?" | 62 | SHA-256, then byte compare; hard-link handling |
-| `/guides/find-duplicate-files-mac/` | "Can Finder find duplicate files?" | 70 | Direct "No", plus the Photos album exception |
-| Blog posts | "The quick take" lists | 60–90 | Direct answers at the top |
+| Page | Block | Strength |
+|---|---|---|
+| `/` | "MacEx is a native Mac file manager built around a library of all your files…" | Definition at 11% of the page text, in the first 30% |
+| `/about/` | Opening paragraph, about 80 words | Definition, capabilities, privacy and price in one block; the best "What is MacEx?" answer on the site |
+| `/compare/` | Three-year cost table | Data that exists only here: what each Finder alternative costs to keep current for three years |
+| `/compare/best-finder-alternatives-mac/` | Short answer, comparison table, Sources list (16 outside links) | Built like the roundups Bing already cites |
+| `/compare/<app>/` | Short answer plus three tables each | Direct "X vs MacEx" answers |
+| `/guides/find-duplicate-files-mac/` | "How does MacEx know two files are the same?" | SHA-256 then byte compare, in one paragraph |
+| Journal posts (19) | "The quick take" at the top | Direct answer, then steps; every post links Apple Support |
 
-The structure matches what the evidence favours: the answer sits in the first 30% of each page. Google says you don't need to chunk content for AI, and these blocks exist because they help readers, which is the right reason.
+The structure matches the evidence: answers sit in the first 30% of each page. Google says content doesn't need chunking for AI; these blocks exist because they help readers.
 
 What is missing:
 
-- **Sources.** The feature pages, guides and comparison page make claims about macOS (Storage settings, the Photos Duplicates album on Ventura and later, Live Text, Connect to Server protocols) with no link to Apple. The blog posts already cite `support.apple.com`. Linking the same pages from the product pages makes each claim checkable.
-- **Original data.** Nothing on the site exists only here, apart from MacEx's own rules. A first-hand piece with real numbers would be the first thing others could cite (see section 8).
-
-## 7. Server-side rendering check
-
-- All pages are static HTML on Cloudflare Pages. Every heading, paragraph, table and FAQ answer is in the raw HTML. Crawlers that don't run JavaScript (GPTBot, PerplexityBot and others) see the whole page.
-- JavaScript-only parts:
-  - The in-browser demo. Its static fallback text ("Search in plain words", "Peek at a file", and so on) is in the HTML. The demo is supplementary.
-  - `config.js` fills in the checkout, download, support and "Ask AI" `href`s. The raw HTML has fallback `href`s (`chatgpt.com/` and others), so the links still work without JS.
-  - FAQ answers sit in `<details>`. The text is in the HTML, which is fine.
-- Minor: some headings use `<br>` with no space (`What does MacEx do?<br>…`, `A little less<br>file`). Most HTML-to-text converters treat `<br>` as a break, but plain `textContent` reads "lessfile". Adding a space before `<br>` costs nothing.
+- **Sources on product pages.** `features/file-search/`, `features/file-management/`, `features/automation/`, `features/remote-access/`, `/compare/finder/` and `/guides/clean-up-downloads-folder-mac/` make claims about macOS (Spotlight, Finder search, Connect to Server, Shortcuts, Downloads) with no link to Apple. The Journal already links the same Apple pages.
+- **First-hand "how".** No page says what was tested, on which macOS version, or when. Google's Who/How/Why test asks how content was made. One line such as "Steps checked on macOS 15.5, 2 December 2026" under each how-to is honest and specific. Add it only where someone actually ran the steps.
+- **Coverage of the apps AI answers name.** Bing's answer for the category query names Dorian and Cosmil. `/compare/best-finder-alternatives-mac/` and `/compare/` cover neither, so query fan-out for "Dorian vs …" or "Cosmil alternatives" never reaches macex.app.
 
 ## 8. Top 5 highest-impact changes
 
-1. **Build a real off-site footprint (owner action, highest impact).**
-   - List MacEx on AlternativeTo as an alternative to Finder, Path Finder and ForkLift, and on MacUpdate.
-   - Launch on Product Hunt.
-   - Post once on r/macapps as the developer. Disclose that, and answer questions.
-   - Upload two or three of the existing feature clips to a MacEx YouTube channel, with descriptions that link macex.app.
+1. **Correct what search engines already say about MacEx** (about 30 minutes; the owner does the dashboard steps).
+   - Bing Webmaster: **Remove outdated content** for `https://github.com/hgpt185/MacEx` (the "open-source" snippet).
+   - Bing Webmaster **URL Submission** and an IndexNow ping for `/`, `/about/`, `/compare/` and `/compare/best-finder-alternatives-mac/`.
+   - Stop internal files from being indexed: in `_headers`, add `X-Robots-Tag: noindex` for the root `.md` and `.csv` files, `/content/*` and `/scripts/*`. If a `/*.md` pattern is used instead of listing each file, confirm it with `curl -I` after the deploy. Keep `llms.txt` and the IndexNow key file reachable. The cleaner long-term fix is deploying only site files: a Pages build step that copies them to an output directory.
+2. **Connect the brand's own profiles** (an hour, in code).
+   - Organization `sameAs`: add the YouTube channel, Instagram and the Product Hunt product page. Keep or drop the personal profiles: the owner decides (see section 6).
+   - Link those profiles from the footer, `/about/` and `/press/`.
+   - Add a VideoObject for the YouTube launch film with `embedUrl`, on `/` or `/about/`.
+3. **Get into the pages category answers are built from** (owner action; the highest long-term impact).
+   - Product Hunt today: answer every comment. The page stays as a citable profile after the day ends.
+   - Chase AlternativeTo (15 days in the free queue) and awesome-mac #4774.
+   - Ask the authors of the roundups Bing shows for the category (tenorshare.com, updated three days before this audit; fileminutes.com, dated 15 February 2026) to consider MacEx. Be honest that you made it, and offer facts and screenshots, not payment.
+   - One r/macapps post as the developer, with disclosure.
+   - Macify becomes eligible about 10 December.
 
-   ChatGPT and Perplexity draw heavily on these sources, and "Finder alternative" answers are built from roundup lists. Google warns against inauthentic or farmed mentions, so make each one honest and from the owner.
-2. **Make the entity unambiguous.**
-   - Create MacEx brand accounts (X, LinkedIn company page) and point Organization `sameAs` to them, plus the YouTube channel and AlternativeTo page once they exist.
-   - Add a short About page: what MacEx is, when it launched, that it is made by an independent developer, how to reach support. The owner chose no maker name, so the page doesn't need one.
-   - Add `foundingDate` to Organization. Add `softwareVersion`, `datePublished` and `releaseNotes` to SoftwareApplication.
-3. **Fix freshness and consistency.**
-   - The docs say "MacEx 0.8.1" (`docs/index.html:113`, dated 11 November 2026). The live release is 0.8.12 (`downloads.macex.app/releases/latest.json`), and the homepage FAQ refers to 0.8.7.
-   - Add a dated changelog page (`/changelog/`) fed by the app's release workflow. It updates every release, so it gives AI systems a steady freshness signal and answers "what's new in MacEx".
-4. **Cite primary sources on product pages.** Link the Apple Support pages behind each macOS claim on `features/*`, `guides/*` and `compare/finder/`. That takes about 10 links and an hour.
-5. **Turn on IndexNow for Bing and Copilot.** Cloudflare's **Crawler Hints** setting (Caching > Configuration) sends IndexNow pings for changed pages, with no code. Bing Copilot answers from the Bing index, and the site changes daily through the blog.
+   Google warns against inauthentic or farmed mentions, so every one of these must be real and from the owner.
+4. **Cover the alternatives AI answers name.** Add Dorian and Cosmil to `content/compare/` data, the roundup and the hub. Verify each price, trial and macOS minimum on the vendor's site first, as `COMPARE-SPEC.md` requires. The comparison must stay fair: say where they beat MacEx.
+5. **Add sources and test notes to product pages.** About 10 Apple Support links across `features/*`, `/compare/finder/` and the Downloads guide. Add a "checked on macOS X, date" line to how-to posts and guides wherever the steps were actually run.
 
 Next tier:
 
-- A pricing and licensing section with the refund policy and device terms. The owner must state the policy, as `SEO_AUDIT.md` says.
-- One original-data article. Example: the owner runs Free Up Space on their own Macs and on volunteer Macs, with permission, and publishes the real numbers and the method. Nothing may be estimated or invented.
-- Question-style H2s on the homepage, such as "How much does MacEx cost?" in place of "MacEx pricing. Pay once. Keep it."
+- Remove the expired Black Friday markup from `index.html` (lines 447 and 750 to 786). The sale ended 1 December. JavaScript hides it, but crawlers that don't run JavaScript still read "Black Friday 50% off" and "Sale price ends Monday, 30 November" in the raw HTML. Add the blocks back for the next sale.
+- A dated `/changelog/`, fed by the app's release workflow, so `releaseNotes` points somewhere real and "what's new in MacEx" has an answer.
+- One original-data article, with real measurements only. Example: what Free Up Space found on the owner's own Macs, with the method. Nothing estimated or invented.
+- Re-check Search Console around 13 December (planned in an earlier session) and add impressions by page to this report.
 
 ## 9. Schema recommendations
 
-Current schema is valid and well linked by `@id`: Organization, WebSite, WebPage, SoftwareApplication, 8 VideoObject, Article/BlogPosting, BreadcrumbList, TechArticle. Additions, in order:
+Current schema is valid and linked by `@id`: Organization (with ContactPoint), WebSite, WebPage, SoftwareApplication (with `softwareVersion` 0.8.12 and an Offer), 8 VideoObject, AboutPage, Article, BlogPosting, TechArticle, CollectionPage, ItemList and BreadcrumbList. Changes, in order:
 
-1. **SoftwareApplication** (`index.html`): add `softwareVersion` (generated from the release feed, so it can't go stale), `releaseNotes` (to `/changelog/` once it exists), `datePublished`, and `downloadUrl` already present. Keep out `aggregateRating` and `review` until real ones exist.
-2. **Organization**: brand `sameAs` (see change 2), `foundingDate`, and `contactPoint` with `contactType: "customer support"` and the support email from `config.js`.
-3. **Article author**: keep the Organization as author, because the owner chose no personal name. Add `publisher` with the `@id` reference on every Article and BlogPosting for a consistent entity graph.
-4. **AboutPage** on the new About page, with `mainEntity` pointing to `#organization`.
-5. **No FAQPage schema.** Google limits FAQ rich results to government and health sites, and Google says not to over-invest in structured data for AI features. The HTML FAQ already does the job.
-6. **VideoObject**: if the clips go to YouTube, add `embedUrl` or `sameAs` pointing to the YouTube URLs.
+1. **Organization `sameAs`**: brand profiles (change 2). Add `foundingDate` (2026-11), which the owner can confirm.
+2. **VideoObject**: one for the YouTube launch film with `embedUrl` and `uploadDate`. The eight self-hosted clips can stay as they are.
+3. **SoftwareApplication**: add `datePublished` on the homepage copy (`/about/` already has it). Point `releaseNotes` to `/changelog/` once it exists. Leave out `aggregateRating` and `review` until real ones exist.
+4. **FAQPage** on the homepage and compare pages: harmless, but Google shows FAQ rich results only for government and health sites. Don't add more for AI's sake; Google says not to over-invest in structured data for AI features.
+5. **Article author** stays the Organization, because the owner chose no personal byline. That is consistent and fine.
 
 ## 10. Content reformatting suggestions
 
 | Where | Now | Suggested |
 |---|---|---|
-| `index.html` pricing H2 | "MacEx pricing. Pay once. Keep it." | "How much does MacEx cost?" as the H2, keeping the tagline as the `<em>` line. Open with one sentence: "MacEx costs $9.99 once (launch price, usually $19.98), with free updates and no subscription. One license activates one Mac." |
-| `index.html` shortcuts H2 | "MacEx keyboard shortcuts. Fast hands, faster files." | Fine as is. The topic is in the first words. |
-| `docs/index.html:113` | "Updated November 11, 2026 · MacEx 0.8.1" | Current version and date, and the JSON-LD `dateModified` updated together. |
-| `compare/finder/` "Price" row | "$9.99 one-time (launch…)" | Add "one license per Mac, no free trial", so the price row answers the follow-up question too. |
-| `features/storage-management/` "Start with what macOS already shows" | No source | Link Apple's "Free up storage space on your Mac" support article. |
-| `guides/find-duplicate-files-mac/` "Can Finder find duplicate files?" | Photos album claim, no source | Link Apple's Photos duplicates support article. |
-| `features/file-search/` "Why a file can be hard to find" | Spotlight and Finder claims, no source | Link Apple's Spotlight and Finder search support articles. |
-| Root `llms.txt` | No journal posts | Add a link to `/blog/llms.txt`. |
-| Headings with `<br>` | `less<br>file` | `less <br>file` (four headings in `index.html` and `blog/index.html`). |
+| `/compare/best-finder-alternatives-mac/` | 8 apps, no Dorian or Cosmil | Add both with verified facts; keep the "where they beat MacEx" line for each |
+| `features/file-search/` "Why a file can be hard to find" | Spotlight and Finder claims, no source | Link Apple's Spotlight and Finder search support pages |
+| `features/remote-access/` | Connect to Server and SMB claims, no source | Link Apple's "Connect to servers" support page |
+| `features/automation/` | Shortcuts claims, no source | Link the Shortcuts for Mac user guide |
+| `/compare/finder/` | 13-row table, 0 outside links | Link the Apple pages behind each Finder row |
+| Journal how-tos | No test note | "Steps checked on macOS X, date" line, only where true |
+| `/about/` and `/press/` | No brand profile links | Link YouTube, Instagram and Product Hunt |
+| `index.html` lines 447, 750–786 | Hidden Black Friday markup | Remove until the next sale |
 
 ## 11. Not checked
 
-- Real AI citations on any platform (no measurement tool).
-- Cloudflare bot rules for verified bot IP ranges (needs dashboard access).
-- Google indexing and Search Console's generative-AI setting (needs the owner's account).
-- Ranking positions for any query.
+- Google results, AI Overviews and AI Mode (CAPTCHA). ChatGPT and Perplexity answers (no tool, sign-in wall).
+- Search Console data after 29 November, and its "Search generative AI" setting.
+- Cloudflare bot rules for verified-bot IP ranges, and AI Crawl Control.
+- Whether any internal file in section 4 is indexed. Bing's `site:` operator returned unrelated results.
