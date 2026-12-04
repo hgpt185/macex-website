@@ -23,8 +23,13 @@ the first, so extend the existing page instead.
 | qspace alternative | `compare/qspace/` |
 | bloom finder replacement, bloom vs | `compare/bloom/` |
 | marta file manager alternative | `compare/marta/` |
+| cosmil alternative, cosmil vs | `compare/cosmil/` |
+| dorian file explorer mac, dorian vs | `compare/dorian/` |
 | total commander mac, total commander mac alternative | `compare/total-commander-mac/` |
 | file explorer for mac like windows, windows explorer for mac | `compare/windows-file-explorer-mac/` |
+
+Cosmil and Dorian were added on 2026-12-04 because Bing’s AI answer for "best finder alternative
+for mac 2026" named both; Google autocomplete could not be checked that day.
 
 The homepage targets the head term "Finder alternative for Mac" in its title and `<h1>`.
 

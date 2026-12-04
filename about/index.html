@@ -35,7 +35,7 @@
       "description": "What MacEx is, who it is for, system requirements, pricing, privacy model, current version, verified features and known limits.",
       "inLanguage": "en",
       "datePublished": "2026-11-18",
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-04",
       "about": {
         "@id": "https://macex.app/#app"
       },
@@ -55,7 +55,7 @@
       "softwareVersion": "0.8.12",
       "downloadUrl": "https://downloads.macex.app/releases/latest/MacEx.dmg",
       "installUrl": "https://macex.app/docs/#install",
-      "releaseNotes": "https://macex.app/docs/",
+      "releaseNotes": "https://macex.app/changelog/",
       "image": "https://macex.app/assets/icon-512.png",
       "screenshot": [
         "https://macex.app/assets/app/home.jpg",
@@ -92,6 +92,24 @@
       ]
     },
     {
+      "@type": "VideoObject",
+      "@id": "https://macex.app/about/#film",
+      "name": "Find Any File on Your Mac by Describing It — MacEx Launch",
+      "description": "The 56-second MacEx launch film: finding a file by describing it, previewing photos, PDFs and videos with Space, copying text out of images, reviewing old installers and duplicates in Free Up Space, and grouping downloads by the website they came from.",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/6PgNFzBZwm4/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/6PgNFzBZwm4/hqdefault.jpg"
+      ],
+      "uploadDate": "2026-11-16T07:39:12-08:00",
+      "duration": "PT56S",
+      "embedUrl": "https://www.youtube.com/embed/6PgNFzBZwm4",
+      "url": "https://www.youtube.com/watch?v=6PgNFzBZwm4",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://macex.app/#organization"
+      }
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {
@@ -117,6 +135,14 @@
   <link rel="stylesheet" href="../style.css?v=20261126">
   <link rel="stylesheet" href="../docs/docs.css?v=20261118">
   <link rel="stylesheet" href="../article.css?v=20261120">
+  <style>
+    .film{position:relative;display:block;margin:18px 0 10px;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#16202f;box-shadow:0 0 0 1px #e1e7f0,0 24px 48px -28px #16202f55}
+    .film img,.film iframe{display:block;width:100%;height:100%;border:0;object-fit:cover}
+    .film .play{position:absolute;left:50%;top:50%;width:78px;height:54px;margin:-27px 0 0 -39px;border-radius:16px;background:rgba(22,32,47,.82);transition:background .2s}
+    .film .play::after{content:"";position:absolute;left:31px;top:15px;border-style:solid;border-width:12px 0 12px 21px;border-color:transparent transparent transparent #fff}
+    .film a:hover .play,.film a:focus-visible .play{background:#e5484d}
+    .film-cap{font-size:14px;line-height:1.5;color:var(--soft)}
+  </style>
   <script src="../config.js" defer></script>
   <script defer src="https://analytics.hemeshgupta.com/script.js" data-website-id="39604b49-3ffd-480a-bede-91caf13c1414"></script>
 </head>
@@ -141,7 +167,7 @@
 <main id="main" class="container cmp">
   <nav class="crumbs-nav" aria-label="Breadcrumb"><a href="../">MacEx</a> › About</nav>
   <h1>About MacEx: <em>product facts</em></h1>
-  <p class="updated">Updated <time datetime="2026-11-18">November 18, 2026</time> · Current version <span data-version>0.8.12</span></p>
+  <p class="updated">Updated <time datetime="2026-12-04">December 4, 2026</time> · Current version <span data-version>0.8.12</span></p>
 
   <div class="answer"><b>MacEx is a native Mac file manager built around a library of all your files.</b> It finds files from a plain description such as <b>pdfs from last week over 5 mb</b>, browses folders in one or two panes, and renames, zips and tags files in bulk. It opens SMB shares and SFTP servers, previews files and copies text out of images. It frees up space by finding duplicates, old installers and large files, and you review everything before it goes to Trash. Search and text recognition run on the Mac. MacEx is a one-time purchase.</div>
 
@@ -157,7 +183,7 @@
   <h2 id="specs">Specifications</h2>
   <div class="tbl-wrap"><table class="vs"><tbody>
     <tr><th scope="row">Product</th><td colspan="2">MacEx, a file manager and file library app for Mac</td></tr>
-    <tr><th scope="row">Current version</th><td colspan="2"><span data-version>0.8.12</span></td></tr>
+    <tr><th scope="row">Current version</th><td colspan="2"><span data-version>0.8.12</span> · <a href="../changelog/">Changelog</a></td></tr>
     <tr><th scope="row">macOS</th><td colspan="2">macOS 14 Sonoma or later</td></tr>
     <tr><th scope="row">Processors</th><td colspan="2">Apple silicon and Intel (one universal app)</td></tr>
     <tr><th scope="row">Distribution</th><td colspan="2">Direct download from macex.app as a DMG. Signed with an Apple Developer ID and notarized by Apple. Not on the Mac App Store.</td></tr>
@@ -188,6 +214,23 @@
     <li><b>Productivity and integrations:</b> preview, Inspector, batch Copy Text, Quick Search, Shortcuts and Siri, menu bar, keyboard shortcuts. <a href="../features/#productivity">Details</a></li>
   </ul>
   <p>The <a href="../features/">complete feature directory</a> lists every feature with its limits.</p>
+
+  <h2 id="film">MacEx in 56 seconds</h2>
+  <div class="film"><a href="https://www.youtube.com/watch?v=6PgNFzBZwm4" data-yt="6PgNFzBZwm4" aria-label="Play the MacEx launch film, 56 seconds, from YouTube"><img src="https://i.ytimg.com/vi/6PgNFzBZwm4/maxresdefault.jpg" alt="Launch film title card: Find any file on your Mac, above the search pdfs from last week over 5 MB" width="1280" height="720" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span></a></div>
+  <p class="film-cap">The launch film: describe a file to find it, preview with Space, copy text out of images, clear space with Free Up Space and sort downloads by website. The video plays from YouTube when you press play. More films are on the <a href="https://www.youtube.com/channel/UCqzag5I034Yx9TtueQ9Wh4Q" rel="me noopener">MacEx YouTube channel</a>.</p>
+  <script>
+    document.querySelectorAll('[data-yt]').forEach(function (link) {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        var frame = document.createElement('iframe');
+        frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.yt + '?autoplay=1&rel=0';
+        frame.title = 'MacEx launch film';
+        frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        frame.allowFullscreen = true;
+        link.replaceWith(frame);
+      });
+    });
+  </script>
 
   <h2 id="limits">Important limits</h2>
   <ul>

@@ -51,6 +51,12 @@ New since then: the compare hub plus eight versus pages (20 November), and 15 mo
 - Apple Support sources added to `features/file-search/`, `features/file-management/`, `features/automation/`, `features/remote-access/`, `guides/clean-up-downloads-folder-mac/` and a sources note under the `/compare/finder/` table.
 - Cosmil and Dorian added to `/compare/best-finder-alternatives-mac/` (now ten apps) and to the `/compare/` three-year table, with vendor facts checked on 4 December. `llms.txt` updated to match.
 
+Second round, same day:
+
+- New versus pages `/compare/cosmil/` and `/compare/dorian/`, linked from the hub, the roundup and the other versus pages' related links.
+- New `/changelog/`: every release from 0.8.2 with its date and user-facing changes. `releaseNotes` in the SoftwareApplication JSON-LD on `/` and `/about/` now points to it.
+- The 56-second YouTube launch film on `/about/` as a click-to-play thumbnail (nothing loads from YouTube until play), with a `VideoObject`.
+
 The score in section 1 is from before these changes.
 
 ## 3. Platform readiness (qualitative; spot checks only)

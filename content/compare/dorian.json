@@ -1,0 +1,455 @@
+{
+  "slug": "dorian",
+  "title": "MacEx vs Dorian: A Dorian File Explorer Alternative",
+  "og_title": "MacEx vs Dorian: which Mac file manager fits you?",
+  "description": "MacEx vs Dorian compared: tabs, layouts, previews, search, batch rename, servers, cleanup and price. Where Dorian wins, where MacEx wins, and who should pick which.",
+  "h1": "MacEx vs Dorian: <em>which Mac file manager?</em>",
+  "crumb": "MacEx vs Dorian",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "checked": "Dorian facts checked on dorianexplorer.com that day.",
+  "answer": "<b>Dorian</b> is a newer file explorer for Mac and Windows: tabs, side-by-side and grid layouts, a fast name search with filters, previews for many file types, batch rename, cloud folder status, tags and custom folder icons. It is free while in beta, with an optional [[€19.99]] licence that includes all future updates. <b>MacEx</b> costs <b>$9.99 once</b> and is built around finding and clearing out files: describe a file to find it, search the words inside screenshots, see where every download came from, connect to SFTP and SMB, and free up space with a review step. Pick Dorian for tabs, layouts and previews, MacEx for search, servers and cleanup.",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "heading": "At a glance",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Dorian"
+        ],
+        "rows": [
+          [
+            "Built for",
+            "Finding, organizing and cleaning up files, plus everyday two-pane work",
+            "A fast, modern explorer with tabs and layouts"
+          ],
+          [
+            "Status",
+            "Released",
+            "Beta"
+          ],
+          [
+            "Price",
+            "$9.99 once (launch price)",
+            "Free in beta; optional licence [[€19.99]] personal, [[€39.99]] commercial"
+          ],
+          [
+            "Updates",
+            "Included",
+            "A licence includes all future updates"
+          ],
+          [
+            "Free trial",
+            "No; a live demo runs in the browser",
+            "Free while in beta; a 30-day trial after 1.0"
+          ],
+          [
+            "Platforms",
+            "Mac only; one license per Mac",
+            "Mac and Windows; one licence covers three devices"
+          ],
+          [
+            "macOS",
+            "14 Sonoma or later",
+            "14 Sonoma or later, per its pricing page"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "features",
+      "heading": "Feature by feature",
+      "intro": "<b>Partly</b> means the app can do it in a more limited way. Dorian entries come from its own website and roadmap.",
+      "table": {
+        "class": "vs4",
+        "corner": "Task",
+        "columns": [
+          "MacEx",
+          "Dorian",
+          "What’s different"
+        ],
+        "rows": [
+          [
+            "Folders side by side",
+            {
+              "tag": "yes",
+              "text": "Split View with two panes; <kbd>F5</kbd> copies, <kbd>F6</kbd> moves."
+            },
+            {
+              "tag": "yes",
+              "text": "Side, triple and grid splits."
+            },
+            "Dorian shows more folders at once."
+          ],
+          [
+            "Tabs",
+            {
+              "tag": "no",
+              "text": "One window."
+            },
+            {
+              "tag": "yes",
+              "text": "Dozens of tabs, dragged between windows."
+            },
+            ""
+          ],
+          [
+            "Column view",
+            {
+              "tag": "no",
+              "text": "Grid and list."
+            },
+            {
+              "tag": "no",
+              "text": "Planned on its roadmap."
+            },
+            ""
+          ],
+          [
+            "Find a file by describing it",
+            {
+              "tag": "yes",
+              "text": "“pdfs from last week over 5 mb” becomes editable filters for kind, date, size and source."
+            },
+            {
+              "tag": "part",
+              "text": "Fast search by name across the Mac, plus filters."
+            },
+            "Dorian matches names; MacEx also reads dates, sizes and sources."
+          ],
+          [
+            "Words inside screenshots and scanned PDFs",
+            {
+              "tag": "yes",
+              "text": "Optional on-device Text Search."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Downloads grouped by website",
+            {
+              "tag": "yes",
+              "text": "<kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd>."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Free up space, reviewed first",
+            {
+              "tag": "yes",
+              "text": "Old installers, forgotten downloads, big old videos, unused apps."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            "MacEx suggests what is safe to clear."
+          ],
+          [
+            "Duplicate finder",
+            {
+              "tag": "yes",
+              "text": "Byte-for-byte check."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Preview without opening",
+            {
+              "tag": "yes",
+              "text": "Space previews photos, PDFs and videos; the Inspector shows details."
+            },
+            {
+              "tag": "yes",
+              "text": "Built-in previews for code, 3D models, e-books, MIDI, Markdown and more, plus Quick Look."
+            },
+            "Dorian previews more file types."
+          ],
+          [
+            "Batch rename",
+            {
+              "tag": "yes",
+              "text": "Find and replace or a template, every name previewed."
+            },
+            {
+              "tag": "yes",
+              "text": "Rename a selection, adding numbers or dates."
+            },
+            ""
+          ],
+          [
+            "Tags",
+            {
+              "tag": "yes",
+              "text": "Reads and writes Finder tags, on many files at once."
+            },
+            {
+              "tag": "yes",
+              "text": "Coloured tags with a sidebar filter."
+            },
+            ""
+          ],
+          [
+            "SFTP and SMB",
+            {
+              "tag": "yes",
+              "text": "SFTP servers and SMB shares in the sidebar."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed; S3 storage is on its roadmap."
+            },
+            ""
+          ],
+          [
+            "Cloud drives",
+            {
+              "tag": "no",
+              "text": "No cloud drive integration."
+            },
+            {
+              "tag": "yes",
+              "text": "Finds your cloud folders and shows sync status."
+            },
+            ""
+          ],
+          [
+            "Undo",
+            {
+              "tag": "yes",
+              "text": "<kbd>⌘</kbd><kbd>Z</kbd>; Trash history of the last 500 files."
+            },
+            {
+              "tag": "yes",
+              "text": "Full undo and redo."
+            },
+            ""
+          ],
+          [
+            "Archives",
+            {
+              "tag": "part",
+              "text": "Zip and unzip."
+            },
+            {
+              "tag": "part",
+              "text": "Extract and compress ZIP."
+            },
+            ""
+          ],
+          [
+            "Custom looks",
+            {
+              "tag": "part",
+              "text": "Light, dark or match the system."
+            },
+            {
+              "tag": "yes",
+              "text": "Colour themes and custom folder icons."
+            },
+            ""
+          ],
+          [
+            "Shortcuts app actions",
+            {
+              "tag": "yes",
+              "text": "Find Files, Search in MacEx, Get Latest Download."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Windows version",
+            {
+              "tag": "no",
+              "text": "Mac only."
+            },
+            {
+              "tag": "yes",
+              "text": "Windows 10 and 11, on the same licence."
+            },
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "where-they-win",
+      "heading": "Where Dorian is the better choice",
+      "html": [
+        "<p><b>Tabs and layouts.</b> Dorian opens dozens of tabs, splits a window side by side, in three or in a grid, and lets you drag tabs between windows. MacEx has one window with one or two panes.</p>",
+        "<p><b>Previews.</b> Dorian previews far more file types without opening them, from code and Markdown to 3D models, e-books and MIDI, and also works with Quick Look.</p>",
+        "<p><b>Price today and Windows.</b> Dorian is free while it is in beta, and one licence covers three devices on Mac or Windows. It also has a command palette, file templates, a bookmarks bar and 18 languages. MacEx runs only on Mac, and only in English.</p>"
+      ]
+    },
+    {
+      "id": "where-macex-wins",
+      "heading": "Where MacEx is the better choice",
+      "html": [
+        "<p><b>Finding a file you can’t place.</b> MacEx gathers your folders into one library sorted by kind and reads plain sentences such as <code>pdfs from gmail last month</code> or <code>zips bigger than 1gb older than 6 months</code>. Text Search finds the words inside screenshots and scanned PDFs. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
+        "<p><b>Clearing space safely.</b> MacEx lists old installers, forgotten downloads, big old videos, unused apps and exact duplicates, and you review each before it goes to the normal Trash. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>",
+        "<p><b>Servers.</b> SFTP servers and SMB shares open in the same window as your files. Dorian doesn’t list either. <a href=\"/features/remote-access/\">SFTP and SMB in MacEx</a>.</p>",
+        "<p><b>A released app at a fixed price.</b> MacEx costs $9.99 once. Dorian is still in beta, and its developer says the licence price rises to [[€29.99]] and then [[€39.99]] after release.</p>"
+      ]
+    },
+    {
+      "id": "price",
+      "heading": "What each costs over three years",
+      "intro": "MacEx is paid once with updates included. Dorian is free in beta and sells an optional licence that includes all future updates; its developer has published the price rises planned after release. List prices for one person, checked on the date above:",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Dorian"
+        ],
+        "rows": [
+          [
+            "Year one",
+            "$9.99",
+            "Free, or [[€19.99]] for the optional licence"
+          ],
+          [
+            "Three years of updates",
+            "$9.99",
+            "[[€19.99]] if bought during beta; [[€39.99]] after the planned rises"
+          ],
+          [
+            "Devices",
+            "One Mac per license",
+            "Up to three, Mac or Windows"
+          ],
+          [
+            "Try before you buy",
+            "Live demo in the browser",
+            "Free in beta; a 30-day trial after 1.0"
+          ]
+        ]
+      },
+      "html": [
+        "<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.98. Dorian prices are in euros, including VAT.</p>"
+      ]
+    },
+    {
+      "id": "switching",
+      "heading": "Switching from Dorian, or using both",
+      "html": [
+        "<p>MacEx reads your folders and Finder tags where they are; nothing to import. Add the folders you work in to the sidebar, press <kbd>⌘</kbd><kbd>\\</kbd> for Split View, and <kbd>F5</kbd> or <kbd>F6</kbd> to copy or move to the other pane.</p>",
+        "<p>Both apps work with the same folders, so you can browse with Dorian’s tabs and use MacEx to find files, connect to servers and free up space.</p>"
+      ]
+    }
+  ],
+  "verdict": {
+    "heading": "Verdict: MacEx or Dorian?",
+    "items": [
+      "<b>Choose Dorian</b> if you want tabs, grid layouts and rich previews, use Windows too, and are happy with a beta.",
+      "<b>Choose MacEx</b> if you lose track of files, run low on space or work with SFTP and SMB, and want a released app for $9.99 once.",
+      "<b>Use both</b> if you like Dorian’s tabs and want MacEx’s search, servers and cleanup."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is MacEx a good Dorian alternative?",
+      "a": "Yes, if you mainly want to find files and free up space. MacEx has two panes, batch rename, SFTP and SMB, and adds search by description, text search in images and reviewed cleanup. It has no tabs, grid layouts, themes or Windows version."
+    },
+    {
+      "q": "Is Dorian free?",
+      "a": "Yes, while it is in beta. Its developer sells an optional licence, [[€19.99]] for personal use or [[€39.99]] for commercial use, that includes all future updates, and says the price will rise after release. After 1.0 there will be a 30-day trial."
+    },
+    {
+      "q": "Does Dorian run on Windows?",
+      "a": "Yes. Dorian runs on Windows 10 and 11 and on macOS, and one licence covers three devices on either system. MacEx runs only on Mac."
+    },
+    {
+      "q": "Can Dorian search the text inside images?",
+      "a": "Its website doesn’t list it: Dorian searches files and folders by name and filters the results. MacEx’s optional Text Search reads the words in screenshots and scanned PDFs on your Mac."
+    },
+    {
+      "q": "Does Dorian connect to SFTP servers?",
+      "a": "Its website doesn’t list SFTP, FTP or SMB, and S3 storage is on its roadmap. MacEx connects to SFTP servers and opens SMB shares in the same window as your files."
+    },
+    {
+      "q": "Which is better for freeing up disk space?",
+      "a": "MacEx. It lists old installers, forgotten downloads, big old videos, unused apps and duplicates checked byte for byte, and moves only what you pick to the Trash. Dorian doesn’t list a cleanup tool."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dorian features and download",
+      "url": "https://dorianexplorer.com/"
+    },
+    {
+      "title": "Dorian pricing and licence terms",
+      "url": "https://dorianexplorer.com/pricing"
+    },
+    {
+      "title": "Dorian roadmap",
+      "url": "https://dorianexplorer.com/roadmap"
+    },
+    {
+      "title": "Dorian news and release notes",
+      "url": "https://dorianexplorer.com/news"
+    }
+  ],
+  "related": [
+    {
+      "href": "/compare/",
+      "title": "All comparisons",
+      "small": "Every MacEx comparison, with prices side by side"
+    },
+    {
+      "href": "/compare/best-finder-alternatives-mac/",
+      "title": "Best Finder alternatives",
+      "small": "Ten Mac file managers compared"
+    },
+    {
+      "href": "/compare/cosmil/",
+      "title": "MacEx vs Cosmil",
+      "small": "Many panes and servers, for a one-time price"
+    },
+    {
+      "href": "/compare/marta/",
+      "title": "MacEx vs Marta",
+      "small": "A free, keyboard-first file manager"
+    },
+    {
+      "href": "/compare/windows-file-explorer-mac/",
+      "title": "File Explorer for Mac",
+      "small": "Windows Explorer habits, keys and apps on macOS"
+    },
+    {
+      "href": "/compare/finder/",
+      "title": "MacEx vs Finder",
+      "small": "Twenty-five tasks, fairly compared"
+    },
+    {
+      "href": "/features/file-search/",
+      "title": "Find files by describing them",
+      "small": "How MacEx search reads a sentence"
+    },
+    {
+      "href": "/features/remote-access/",
+      "title": "SFTP and SMB on Mac",
+      "small": "Servers and network shares in MacEx"
+    },
+    {
+      "href": "/features/storage-management/",
+      "title": "Free up storage on Mac",
+      "small": "What’s safe to clear, reviewed by you"
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "slug": "cosmil",
+  "title": "MacEx vs Cosmil: A Cosmil Alternative for Mac",
+  "og_title": "MacEx vs Cosmil: which Finder alternative fits you?",
+  "description": "MacEx vs Cosmil compared: multi-pane layouts, servers, search, batch rename, cleanup and price. Where Cosmil wins, where MacEx wins, and who should pick which.",
+  "h1": "MacEx vs Cosmil: <em>which Finder alternative?</em>",
+  "crumb": "MacEx vs Cosmil",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "checked": "Cosmil facts checked on cosmil.app that day.",
+  "answer": "<b>Cosmil</b> is a fast, native multi-pane file manager: as many panes as fit in one window, tabs and saved workspaces, stacked search filters, real cut and paste, and direct SFTP, FTP, FTPS, SMB and WebDAV connections, for [[$16.99]] once with a 10-day trial. <b>MacEx</b> costs <b>$9.99 once</b> and is built around finding and clearing out files: describe a file to find it, search the words inside screenshots, see where every download came from, rename files in bulk, and free up space with a review step. Pick Cosmil for layouts and servers, MacEx for search, renaming and cleanup.",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "heading": "At a glance",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Cosmil"
+        ],
+        "rows": [
+          [
+            "Built for",
+            "Finding, organizing and cleaning up files, plus everyday two-pane work",
+            "Multi-pane file management and remote servers"
+          ],
+          [
+            "Price",
+            "$9.99 once (launch price)",
+            "[[$16.99]] once for one Mac"
+          ],
+          [
+            "Updates",
+            "Included",
+            "Free updates through version 2"
+          ],
+          [
+            "Free trial",
+            "No; a live demo runs in the browser",
+            "10 days, plus a 14-day money-back guarantee"
+          ],
+          [
+            "macOS",
+            "14 Sonoma or later",
+            "14 Sonoma or later"
+          ],
+          [
+            "Privacy",
+            "Search and text recognition run on your Mac; no account",
+            "No app usage analytics or file contents collected; trial and licence checks go online"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "features",
+      "heading": "Feature by feature",
+      "intro": "<b>Partly</b> means the app can do it in a more limited way. Cosmil entries come from its own website, roadmap and changelog.",
+      "table": {
+        "class": "vs4",
+        "corner": "Task",
+        "columns": [
+          "MacEx",
+          "Cosmil",
+          "What’s different"
+        ],
+        "rows": [
+          [
+            "Folders side by side",
+            {
+              "tag": "yes",
+              "text": "Split View with two panes; <kbd>F5</kbd> copies, <kbd>F6</kbd> moves."
+            },
+            {
+              "tag": "yes",
+              "text": "Dual, tri, quad and more panes in one window."
+            },
+            "Cosmil shows more folders at once."
+          ],
+          [
+            "Tabs",
+            {
+              "tag": "no",
+              "text": "One window."
+            },
+            {
+              "tag": "yes",
+              "text": "Tabs, saved and restored with your layout."
+            },
+            ""
+          ],
+          [
+            "Column view",
+            {
+              "tag": "no",
+              "text": "Grid and list."
+            },
+            {
+              "tag": "no",
+              "text": "In progress on its roadmap."
+            },
+            ""
+          ],
+          [
+            "Find a file by describing it",
+            {
+              "tag": "yes",
+              "text": "“pdfs from last week over 5 mb” becomes editable filters for kind, date, size and source."
+            },
+            {
+              "tag": "part",
+              "text": "Stacked filters for name, size and dates, combined with AND/OR."
+            },
+            "Cosmil builds a search from filters; MacEx reads a sentence."
+          ],
+          [
+            "Words inside screenshots and scanned PDFs",
+            {
+              "tag": "yes",
+              "text": "Optional on-device Text Search."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Downloads grouped by website",
+            {
+              "tag": "yes",
+              "text": "<kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd>."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Free up space, reviewed first",
+            {
+              "tag": "yes",
+              "text": "Old installers, forgotten downloads, big old videos, unused apps."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            "MacEx suggests what is safe to clear."
+          ],
+          [
+            "Duplicate finder",
+            {
+              "tag": "yes",
+              "text": "Byte-for-byte check."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Batch rename",
+            {
+              "tag": "yes",
+              "text": "Find and replace or a template, every name previewed."
+            },
+            {
+              "tag": "no",
+              "text": "Not yet; its FAQ says bulk rename is still to come."
+            },
+            ""
+          ],
+          [
+            "Folder sizes",
+            {
+              "tag": "yes",
+              "text": "Shown in list view."
+            },
+            {
+              "tag": "yes",
+              "text": "Size any selection on demand."
+            },
+            ""
+          ],
+          [
+            "Servers",
+            {
+              "tag": "yes",
+              "text": "SFTP servers, and SMB shares mounted through macOS."
+            },
+            {
+              "tag": "yes",
+              "text": "SFTP, FTP, FTPS, SMB 2/3 and WebDAV in a pane, plus NAS discovery."
+            },
+            "Cosmil covers more protocols and edits remote files in any app."
+          ],
+          [
+            "Cloud drives",
+            {
+              "tag": "no",
+              "text": "No cloud drive integration."
+            },
+            {
+              "tag": "part",
+              "text": "Installed providers such as iCloud Drive and Dropbox appear in the sidebar."
+            },
+            ""
+          ],
+          [
+            "Finder tags",
+            {
+              "tag": "yes",
+              "text": "Reads and writes the same tags, on many files at once."
+            },
+            {
+              "tag": "yes",
+              "text": "Full Finder tag support."
+            },
+            ""
+          ],
+          [
+            "Undo",
+            {
+              "tag": "yes",
+              "text": "<kbd>⌘</kbd><kbd>Z</kbd>; Trash history of the last 500 files."
+            },
+            {
+              "tag": "yes",
+              "text": "Undo and redo for moves, copies, renames, Trash and tags."
+            },
+            ""
+          ],
+          [
+            "Workspaces",
+            {
+              "tag": "yes",
+              "text": "Sidebar pages that gather files from many folders."
+            },
+            {
+              "tag": "yes",
+              "text": "Save a whole window, every tab and pane, and reopen it."
+            },
+            "Same name, different idea."
+          ],
+          [
+            "Open a Terminal here",
+            {
+              "tag": "no",
+              "text": "Not supported."
+            },
+            {
+              "tag": "yes",
+              "text": "Right-click, Open in Terminal."
+            },
+            ""
+          ],
+          [
+            "Themes",
+            {
+              "tag": "part",
+              "text": "Light, dark or match the system."
+            },
+            {
+              "tag": "yes",
+              "text": "Custom colour themes and a see-through window."
+            },
+            ""
+          ],
+          [
+            "Shortcuts app actions",
+            {
+              "tag": "yes",
+              "text": "Find Files, Search in MacEx, Get Latest Download."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "where-they-win",
+      "heading": "Where Cosmil is the better choice",
+      "html": [
+        "<p><b>Layouts.</b> Cosmil splits one window into as many panes as fit, adds tabs, and saves a whole window as a workspace you can reopen later. It restores your windows after a restart. MacEx has one or two panes in grid or list view.</p>",
+        "<p><b>Servers.</b> SFTP, FTP, FTPS, SMB 2/3 and WebDAV open in a pane like a local folder, NAS devices on your network are found for you, and you can edit a file on a server in any app while Cosmil uploads each save. MacEx connects to SFTP servers and opens SMB shares, but doesn’t transfer whole folders or delete on the server.</p>",
+        "<p><b>Everyday moves.</b> Real cut and paste with <kbd>⌘</kbd><kbd>X</kbd> and <kbd>⌘</kbd><kbd>V</kbd>, a dropzone to park a drag, a job manager to pause and cancel transfers, and a side-by-side comparison when two files clash. And a 10-day trial; MacEx has no trial.</p>"
+      ]
+    },
+    {
+      "id": "where-macex-wins",
+      "heading": "Where MacEx is the better choice",
+      "html": [
+        "<p><b>Finding a file you can’t place.</b> MacEx gathers your folders into one library sorted by kind and reads plain sentences such as <code>pdfs from gmail last month</code> or <code>zips bigger than 1gb older than 6 months</code>. Text Search finds the words inside screenshots and scanned PDFs. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
+        "<p><b>Renaming in bulk.</b> Cosmil’s own FAQ says bulk rename isn’t there yet. MacEx renames up to 10,000 files in one undoable step, with every new name previewed and clashes flagged. <a href=\"/features/file-management/\">Batch rename in MacEx</a>.</p>",
+        "<p><b>Clearing space safely.</b> MacEx lists old installers, forgotten downloads, big old videos, unused apps and exact duplicates, and you review each before it goes to the normal Trash. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>",
+        "<p><b>Price.</b> $9.99 once, against [[$16.99]].</p>"
+      ]
+    },
+    {
+      "id": "price",
+      "heading": "What each costs over three years",
+      "intro": "Both are paid once. MacEx includes future updates; a Cosmil licence covers version 2, and its developer hasn’t priced version 3. List prices for one user, checked on the date above:",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Cosmil"
+        ],
+        "rows": [
+          [
+            "Year one",
+            "$9.99",
+            "[[$16.99]]"
+          ],
+          [
+            "Three years of updates",
+            "$9.99",
+            "[[$16.99]] for version 2; version 3 not priced"
+          ],
+          [
+            "More Macs",
+            "One license per Mac",
+            "[[$24.99]] for three Macs, [[$38.99]] for five"
+          ],
+          [
+            "Try before you buy",
+            "Live demo in the browser",
+            "10-day free trial"
+          ]
+        ]
+      },
+      "html": [
+        "<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.98.</p>"
+      ]
+    },
+    {
+      "id": "switching",
+      "heading": "Switching from Cosmil, or using both",
+      "html": [
+        "<p>MacEx reads your folders and Finder tags where they are; nothing to import. Add the folders you work in to the sidebar, press <kbd>⌘</kbd><kbd>\\</kbd> for Split View, and <kbd>F5</kbd> or <kbd>F6</kbd> to copy or move to the other pane.</p>",
+        "<p>Both apps work with the same folders and Finder tags, so you can keep Cosmil for multi-pane work and servers and use MacEx to find files, rename in bulk and free up space.</p>"
+      ]
+    }
+  ],
+  "verdict": {
+    "heading": "Verdict: MacEx or Cosmil?",
+    "items": [
+      "<b>Choose Cosmil</b> if you want many panes, tabs, saved workspaces and every common server protocol, and like trying before you buy.",
+      "<b>Choose MacEx</b> if you lose track of files, rename files in bulk or run low on space, and want to pay less: $9.99 once.",
+      "<b>Use both</b> if you love Cosmil’s layouts and want MacEx’s search, batch rename and cleanup."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is MacEx a good Cosmil alternative?",
+      "a": "Yes, if you mainly want to find files, rename them in bulk and free up space. MacEx has two panes, SFTP and SMB, and adds search by description, text search in images, batch rename and reviewed cleanup. It has no tabs, no more than two panes, no themes and no Terminal button."
+    },
+    {
+      "q": "How much does Cosmil cost?",
+      "a": "Cosmil costs [[$16.99]] once for one Mac, [[$24.99]] for three and [[$38.99]] for five, with free updates through version 2 and a 14-day money-back guarantee, according to its pricing page."
+    },
+    {
+      "q": "Does Cosmil have a free trial?",
+      "a": "Yes, 10 days with every feature. MacEx has no free trial, but you can try a live demo with sample files in your browser."
+    },
+    {
+      "q": "Can Cosmil batch rename files?",
+      "a": "Not yet. Cosmil’s FAQ says bulk rename isn’t in the app, and its roadmap lists it as in progress. MacEx renames up to 10,000 files at once from a find-and-replace or a template, and you can undo it in one step."
+    },
+    {
+      "q": "Which is better for connecting to servers?",
+      "a": "Cosmil. It connects to SFTP, FTP, FTPS, SMB 2/3 and WebDAV, finds NAS devices for you and lets you edit remote files in any app. MacEx browses, uploads and downloads over SFTP and opens SMB shares through macOS."
+    },
+    {
+      "q": "Do Cosmil and MacEx need the same macOS version?",
+      "a": "Yes. Both need macOS 14 Sonoma or later."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cosmil features and FAQ",
+      "url": "https://cosmil.app/"
+    },
+    {
+      "title": "Cosmil pricing and licence terms",
+      "url": "https://cosmil.app/pricing"
+    },
+    {
+      "title": "Cosmil vs Finder, by Cosmil",
+      "url": "https://cosmil.app/vs/finder"
+    },
+    {
+      "title": "Cosmil roadmap",
+      "url": "https://cosmil.app/roadmap"
+    },
+    {
+      "title": "Cosmil changelog",
+      "url": "https://cosmil.app/changelog"
+    }
+  ],
+  "related": [
+    {
+      "href": "/compare/",
+      "title": "All comparisons",
+      "small": "Every MacEx comparison, with prices side by side"
+    },
+    {
+      "href": "/compare/best-finder-alternatives-mac/",
+      "title": "Best Finder alternatives",
+      "small": "Ten Mac file managers compared"
+    },
+    {
+      "href": "/compare/dorian/",
+      "title": "MacEx vs Dorian",
+      "small": "A free beta with tabs and grid layouts"
+    },
+    {
+      "href": "/compare/bloom/",
+      "title": "MacEx vs Bloom",
+      "small": "Quad panes and themes, or search and cleanup"
+    },
+    {
+      "href": "/compare/forklift/",
+      "title": "MacEx vs ForkLift",
+      "small": "The transfer specialist against MacEx"
+    },
+    {
+      "href": "/compare/finder/",
+      "title": "MacEx vs Finder",
+      "small": "Twenty-five tasks, fairly compared"
+    },
+    {
+      "href": "/features/file-search/",
+      "title": "Find files by describing them",
+      "small": "How MacEx search reads a sentence"
+    },
+    {
+      "href": "/features/file-management/",
+      "title": "Split View and batch rename",
+      "small": "Two panes, bulk renaming, tags and servers"
+    },
+    {
+      "href": "/features/storage-management/",
+      "title": "Free up storage on Mac",
+      "small": "What’s safe to clear, reviewed by you"
+    }
+  ]
+}

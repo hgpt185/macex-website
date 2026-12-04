@@ -6,7 +6,7 @@
   </url>
   <url>
     <loc>https://macex.app/about/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://macex.app/blog/</loc>
@@ -93,6 +93,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://macex.app/changelog/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://macex.app/compare/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
@@ -107,6 +111,14 @@
   <url>
     <loc>https://macex.app/compare/commander-one/</loc>
     <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://macex.app/compare/cosmil/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://macex.app/compare/dorian/</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://macex.app/compare/finder/</loc>

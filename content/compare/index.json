@@ -67,7 +67,7 @@
       "toc": "All comparisons",
       "intro": "Each page has a feature table, where the other app is better, a three-year price, a verdict and an FAQ.",
       "cards": [
-        {"href": "/compare/best-finder-alternatives-mac/", "title": "Best Finder alternative for Mac (2026)", "small": "Eight apps ranked: MacEx, ForkLift, Path Finder, Commander One, QSpace, Bloom, Marta, Nimble Commander"},
+        {"href": "/compare/best-finder-alternatives-mac/", "title": "Best Finder alternative for Mac (2026)", "small": "Ten apps ranked: MacEx, ForkLift, Path Finder, Commander One, QSpace, Bloom, Cosmil, Marta, Nimble Commander, Dorian"},
         {"href": "/compare/finder/", "title": "MacEx vs Finder", "small": "Twenty-five everyday tasks, and when Finder alone is enough"},
         {"href": "/compare/forklift/", "title": "MacEx vs ForkLift 4", "small": "The transfer specialist against search and cleanup"},
         {"href": "/compare/path-finder/", "title": "MacEx vs Path Finder", "small": "A Path Finder alternative without a subscription"},
@@ -75,6 +75,8 @@
         {"href": "/compare/qspace/", "title": "MacEx vs QSpace Pro", "small": "Twelve layouts and extensions against one price"},
         {"href": "/compare/bloom/", "title": "MacEx vs Bloom", "small": "Quad panes and themes, or search and cleanup"},
         {"href": "/compare/marta/", "title": "MacEx vs Marta", "small": "Free keyboard-first beta against MacEx"},
+        {"href": "/compare/cosmil/", "title": "MacEx vs Cosmil", "small": "Many panes and servers, or search, renaming and cleanup"},
+        {"href": "/compare/dorian/", "title": "MacEx vs Dorian", "small": "A free beta with tabs and grids against MacEx"},
         {"href": "/compare/total-commander-mac/", "title": "Total Commander for Mac", "small": "There isn’t one. What to use instead"},
         {"href": "/compare/windows-file-explorer-mac/", "title": "File Explorer for Mac", "small": "Windows Explorer habits, keys and apps on macOS"}
       ]
