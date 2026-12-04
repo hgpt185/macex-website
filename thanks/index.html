@@ -29,6 +29,8 @@
     .key-box{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:2px 0 10px}
     .key-box code{flex:1 1 220px;padding:10px 12px;border-radius:12px;background:#f6f8fb;box-shadow:0 0 0 1px #e1e7f0 inset;font:600 14px ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-all;user-select:all}
     .key-box button{padding:10px 14px;border:0;border-radius:12px;background:var(--blue);color:#fff;font:600 14px var(--sans,inherit);cursor:pointer}
+    .thanks [hidden]{display:none}
+    .intro>.button{margin:6px 0 0}
     .thanks small{display:block;color:var(--soft);font-size:14px;line-height:1.6;margin-top:18px}
     @media (max-width:860px){.thanks{grid-template-columns:1fr;gap:28px;min-height:0;padding:36px 0 64px}.intro{text-align:center}.intro>img{margin:0 auto 14px}}
   </style>
@@ -42,14 +44,46 @@
 </header>
 
 <main id="main" class="container thanks">
-  <div class="intro">
+  <div class="intro" id="paid">
     <img src="../assets/mascot.svg" alt="" width="72" height="72">
     <h1>Thank you. <em>MacEx is yours.</em></h1>
     <p>Your payment went through. Here is how to get set up.</p>
     <small>The key is saved in your Mac&rsquo;s Keychain, so updates don&rsquo;t ask for it again. Keep the key somewhere safe: you need it if you move MacEx to another Mac. Questions? <a href="#" data-support hidden>Email support</a>.</small>
   </div>
 
-  <ol class="steps">
+  <!-- Shown instead of #paid while Dodo reports status=processing or requires_* -->
+  <div class="intro" id="pending" hidden>
+    <img src="../assets/mascot.svg" alt="" width="72" height="72">
+    <h1>Almost there. <em>Your payment is processing.</em></h1>
+    <p>When it completes, Dodo Payments emails your license key to the address you paid with. You can download MacEx in the meantime.</p>
+    <small>No email after a day? Check spam, then <a href="#" data-support hidden>email support</a> from the address you paid with.</small>
+  </div>
+
+  <!-- Shown instead of #paid and the setup steps when the payment failed, was cancelled or expired -->
+  <div class="intro" id="payment-failed" hidden>
+    <img src="../assets/mascot.svg" alt="" width="72" height="72">
+    <h1><span id="failed-head">Your payment</span> <em id="failed-em">didn&rsquo;t go through.</em></h1>
+    <p id="failed-why">The payment was declined, so you weren&rsquo;t charged and no license key was issued.</p>
+    <a class="button" href="#" data-buy>Try again</a>
+  </div>
+
+  <ol class="steps" id="retry-tips" hidden>
+    <li>
+      <h2>Try another card or payment method</h2>
+      <p>Banks often decline online payments without saying why. A different card or payment method usually goes through.</p>
+    </li>
+    <li>
+      <h2>Or approve it with your bank</h2>
+      <p>Some banks hold online payments from abroad until you approve them in their app or by text. Approve it, then press Try again.</p>
+    </li>
+    <li>
+      <h2>Still declined?</h2>
+      <p>Email support from the address you used at checkout, and we&rsquo;ll help you finish the purchase.</p>
+      <a class="button ghost" href="#" data-support hidden>Email support</a>
+    </li>
+  </ol>
+
+  <ol class="steps" id="setup-steps">
     <li>
       <h2>Download MacEx</h2>
       <p>Open the disk image and drag MacEx into your Applications folder. It needs macOS 14 or later, on Apple silicon or Intel.</p>
@@ -73,9 +107,27 @@
 
 </main>
 <script>
-  // Dodo appends ?license_key=... (and status, email) to the return URL when the product issues a key.
+  // Dodo appends ?status=... (and payment_id, email) to the return URL after every checkout attempt,
+  // declined ones included, and ?license_key=... when the product issues a key.
   (function () {
     var q = new URLSearchParams(location.search);
+    var status = (q.get('status') || '').toLowerCase();
+    var show = function (id, on) { document.getElementById(id).hidden = !on; };
+    var notPaid = {
+      failed: ['Your payment', 'didn’t go through.', 'The payment was declined, so you weren’t charged and no license key was issued.'],
+      cancelled: ['Your payment', 'was cancelled.', 'It stopped before it completed, so you weren’t charged and no license key was issued.'],
+      expired: ['Your checkout', 'timed out.', 'It expired before you paid, so you weren’t charged.']
+    }[status];
+    if (notPaid) {
+      document.getElementById('failed-head').textContent = notPaid[0];
+      document.getElementById('failed-em').textContent = notPaid[1];
+      document.getElementById('failed-why').textContent = notPaid[2];
+      show('paid', false); show('setup-steps', false);
+      show('payment-failed', true); show('retry-tips', status !== 'expired');
+      document.title = 'Payment not completed – MacEx';
+      return;
+    }
+    if (status === 'processing' || status.indexOf('requires_') === 0) { show('paid', false); show('pending', true); }
     var k = (q.get('license_key') || '').split(',')[0].trim();
     if (!k) return;
     document.getElementById('key').textContent = k;
