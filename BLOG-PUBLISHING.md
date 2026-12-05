@@ -112,6 +112,7 @@ publishing contract. Publishing frequency alone does not guarantee rankings.
 | 2026-12-02 | `/features/file-management/` | Explain Finder tabs: open folders in tabs, choose folder-opening preferences, switch and overview tabs, merge windows, and move files between tabs safely | `finder-tabs-mac` | Source committed to main; unit tests, generator consistency, root/blog sitemaps, SEO, comparison-page and diff checks passed; Cloudflare production article returned HTTP 200 with canonical, BlogPosting schema and internal links verified |
 
 | 2026-12-03 | `/features/file-management/` | Batch rename files in Finder using Replace Text, Add Text and Format; protect extensions and avoid system folders | `batch-rename-files-finder-mac` | GitHub blog generation, unit tests, generator consistency, root/blog sitemaps, SEO checks and diff check passed; Cloudflare production deployment succeeded and public canonical article returned HTTP 200 with BlogPosting schema verified |
+| 2026-12-05 | `/features/file-search/` | Find files in Finder by Kind, creation or modification date, and file size; combine Boolean rules and save a Smart Folder | `find-files-by-date-type-size-mac` | GitHub blog generator, unit tests, generator consistency, root/blog sitemap, SEO checks and diff check passed; production deployment verification pending |
 
 ## SEO topic clusters and editorial sequence (from 15 November 2026)
 
