@@ -1,0 +1,112 @@
+{
+  "slug": "find-files-by-date-type-size-mac",
+  "title": "Find Files on Mac by Date, Type and Size",
+  "description": "Use Finder search filters to find files by kind, creation or modification date, and size. Combine rules and save repeat searches as Smart Folders.",
+  "date": "2026-12-05",
+  "category": "Mac file search",
+  "art": "search",
+  "intro": "You remember that a document was a PDF, arrived a few weeks ago, or was larger than the attachment you expected. You do not remember its name. Finder can search using those details instead: combine file kind, dates and size into a set of filters, then save the search if you will need it again.",
+  "takeaways": [
+    "Press Command-F in Finder, choose the search scope, and add criteria with the plus button.",
+    "Use Kind to narrow the results to PDFs, images, folders or another file type.",
+    "Choose Created date, Last modified date or File Size according to the question you are asking.",
+    "Multiple criteria normally narrow results together; use the advanced Any, All or None controls when you need different logic.",
+    "Save a useful search as a Smart Folder. It stores the rules, not copies of the matching files."
+  ],
+  "sections": [
+    {
+      "heading": "Start a Finder search in the right place",
+      "paragraphs": [
+        "Open a Finder window and press Command-F. You can also choose File > Find from the menu bar. Enter a word if you remember one, or leave the text field empty and build the search from attributes.",
+        "Look at the search scope shown below the toolbar. Choose This Mac to search across indexed locations on the Mac, or keep the current folder selected when you already know which project or archive contains the file. Starting with a known folder can make a broad search much easier to review.",
+        "Finder searches are based on the locations and metadata available to macOS search. An external disk that is disconnected, an excluded location, or a file that has not been indexed may not appear. If a result is missing, check the scope before changing the search rules."
+      ]
+    },
+    {
+      "heading": "Filter by file type with Kind",
+      "paragraphs": [
+        "Click the plus button below the search field to add a rule. In the first pop-up menu, choose Kind. In the next menu, select a type such as PDF, Image, Document, Folder, Movie or another available category.",
+        "For example, to find a presentation you edited recently, add Kind is Presentation. To locate a scan, try Kind is PDF. Finder's categories are convenient, but they are not a promise that every app-specific format will be grouped exactly as you expect. If a file is missing, try searching for part of its name or use another available attribute.",
+        "You can also type a search term and add Kind as a second rule. Searching for a project name with Kind is PDF is useful when the folder contains notes, images and documents with similar names."
+      ]
+    },
+    {
+      "heading": "Choose the date that answers your question",
+      "paragraphs": [
+        "Date filters are easy to confuse because Finder can expose more than one date attribute. Created date asks when the file's creation metadata says it was created. Last modified date asks when its contents were last changed. Last opened date is about use, not editing.",
+        "If you are looking for a report you worked on recently, Last modified date is usually the more relevant starting point. If you are looking for a file that first appeared in a collection around a particular time, Created date may help. These dates can differ after copying, exporting, downloading or moving files between systems, so treat them as clues rather than a complete history.",
+        "After adding the date rule, choose the comparison offered by Finder, such as within the last number of days, before, after or an exact date where available. Check the resulting list against a file whose date you already know. That quick test helps catch a filter that is technically valid but answers the wrong question."
+      ]
+    },
+    {
+      "heading": "Find large or small files by size",
+      "paragraphs": [
+        "Add another rule and look for File Size. Choose a comparison such as is greater than or is less than, then enter a size. A search for files larger than 500 MB can help locate large videos, disk images or archives; a search for small files can help find lightweight documents when you know roughly what you are looking for.",
+        "Combine File Size with Kind to avoid a list full of unrelated items. For example, Kind is Movie plus File Size is greater than 1 GB narrows the search to large video files. Add Last modified date if you only want files changed during a particular period.",
+        "Size filters are useful for finding candidates, not deciding what to delete. A large virtual machine, project archive or media library may be important. Open the containing folder and identify the file before moving anything to Trash."
+      ]
+    },
+    {
+      "heading": "Combine rules without hiding the file you need",
+      "paragraphs": [
+        "When you add more than one ordinary rule, Finder generally looks for items that satisfy all of them. A PDF that is larger than 20 MB and was modified in the last month must meet each condition to appear. This is an AND search.",
+        "Apple also documents advanced Boolean criteria. Hold Option while clicking the More button when it appears to expose Any, All or None logic. Any is useful when either of two types would be acceptable; All requires every selected condition; None excludes items matching the selected conditions. The available controls can vary with the search attributes you choose.",
+        "Keep the first search simple. Start with Kind, inspect the results, then add a date or size rule. If the list suddenly becomes empty, remove the newest rule and check its value. Building the search one condition at a time makes it easier to see which assumption was too restrictive."
+      ]
+    },
+    {
+      "heading": "Save a repeat search as a Smart Folder",
+      "paragraphs": [
+        "If you ask the same question regularly, click Save below the search field. Give the search a name that describes its purpose, such as Large project videos or Recently modified PDFs. Leave Add To Sidebar selected if you want it available from Finder's sidebar.",
+        "A Smart Folder is a saved search, not a physical folder containing duplicate files. Its results update as files on the Mac begin or stop matching the rules. The original items remain in their actual folders. If you delete a result, you are acting on the original file, not removing a harmless copy from the Smart Folder.",
+        "To adjust a saved search, open it in Finder, use its action menu and choose Show Search Criteria. Review the scope and rules if it starts returning too many or too few results. For more on the saved-search idea, see our guide to Finder Smart Folders."
+      ]
+    },
+    {
+      "heading": "If Finder does not show the file",
+      "paragraphs": [
+        "First, confirm that the search is looking in the right place. Switch from the current folder to This Mac if you are unsure where the file lives, or reconnect the external drive. Remove one filter at a time; an incorrect date range or a Kind category that does not match the file can exclude it.",
+        "Next, check whether the location is excluded from Spotlight search in System Settings > Siri & Spotlight, or the Spotlight privacy controls on your macOS version. Finder uses macOS search indexing, so an excluded or not-yet-indexed location can produce incomplete results. If the file is newly added, give indexing time to catch up.",
+        "If you know part of the filename, search for that first and then add the metadata rules. If the goal is finding words inside a screenshot or a scanned PDF, that is a different problem from filtering by kind, date and size: the file needs searchable text or OCR. Our guide to finding text inside images and PDFs explains the distinction."
+      ]
+    },
+    {
+      "heading": "When a plain-language search is quicker",
+      "paragraphs": [
+        "Finder's filters are a good built-in option when you want to see and control each condition. They are especially useful for a one-off search or a Smart Folder you plan to keep. The trade-off is that you must build the rules manually and know which metadata attribute matches the question.",
+        "MacEx offers a different workflow for files in its library: you can type a request such as “pdfs from last week over 5 mb” and inspect the type, date and size filters it understood. Its search covers the personal folders and additional locations described on the File Search page, not the entire disk. Use Finder or Spotlight when you need to search outside that library scope.",
+        "Whichever method you choose, treat metadata as a way to narrow the list, then verify the actual file and its location before moving or deleting it."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Narrow your search results in Finder on Mac",
+      "url": "https://support.apple.com/en-in/guide/mac-help/mh15155/27/mac/27"
+    },
+    {
+      "title": "Apple Support: Create or change a Smart Folder on Mac",
+      "url": "https://support.apple.com/en-ie/guide/mac-help/mchlp2804/27/mac/27"
+    },
+    {
+      "title": "Apple Support: Spotlight settings on Mac",
+      "url": "https://support.apple.com/en-in/guide/mac-help/mchl1bb43b84/mac"
+    },
+    {
+      "title": "MacEx: Find files on your Mac by describing them",
+      "url": "https://macex.app/features/file-search/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "Find files on your Mac by describing them",
+      "url": "https://macex.app/features/file-search/",
+      "note": "See MacEx's type, date and size filters, search scope and limitations."
+    },
+    {
+      "title": "Finder Smart Folders: a project view without moving files",
+      "url": "https://macex.app/blog/finder-smart-folders/",
+      "note": "Build and maintain a saved Finder search without moving the original files."
+    }
+  ]
+}
