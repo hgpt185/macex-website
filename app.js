@@ -410,6 +410,8 @@ const Demo = (() => {
   }
 
   /* ----- render ----- */
+  let lastContent = '';
+  const animKey = el => el.dataset.file ? 'f' + el.dataset.file : el.dataset.chip ? 'c' + el.dataset.chip : 'grid';
   function render(animate = false) {
     const hadFocus = app.contains(document.activeElement) && document.activeElement !== input;
     app.classList.toggle('light', S.theme === 'light');
@@ -422,7 +424,18 @@ const Demo = (() => {
     $('.app-search', app).classList.toggle('has-text', !!input.value);
     renderSidebar();
     const keepScroll = !animate ? content.scrollTop : 0;
-    content.innerHTML = `<div class="${animate ? 'view-in' : ''}">${renderRoute()}</div>`;
+    const html = `<div class="${animate ? 'view-in' : ''}">${renderRoute()}</div>`;
+    if (animate || html !== lastContent) {
+      // A plain re-render (typing a search, toggling a filter) keeps what was already on
+      // screen still: only files and chips that weren't shown before play their entry animation.
+      const seen = animate ? null : new Set($$('[data-file], .fchip [data-chip], .filter-grid', content).map(animKey));
+      content.innerHTML = html;
+      lastContent = html;
+      if (seen) $$('[data-file], .fchip [data-chip], .filter-grid', content).forEach(el => {
+        if (!seen.has(animKey(el))) return;
+        (el.matches('[data-chip]') ? el.parentElement : el).style.animation = 'none';
+      });
+    }
     content.scrollTop = keepScroll;
     renderStatus();
     renderPreview();
@@ -735,11 +748,17 @@ const Demo = (() => {
     openLid(); closeOverlays();
     if (S.route !== 'home' && S.route !== 'search') go('home');
     input.focus({ preventScroll: true });
-    setQuery('');
+    // Already showing results? Clear only the field, so Home doesn't flash between two searches.
+    if (S.route === 'search') input.value = ''; else setQuery('');
     await sleep(250);
+    // Letters go into the field one by one, but results update only once a phrase is understood,
+    // so half-typed words ("pdfs fr", "from last") don't make the files jump in and out.
     for (let i = 1; i <= q.length; i++) {
       if (token !== tourToken) return;
-      setQuery(q.slice(0, i));
+      const typed = q.slice(0, i);
+      const understood = q[i] === ' ' && !parseQuery(typed).chips.some(c => c.kind === 'literal');
+      if (i === q.length || understood) setQuery(typed);
+      else { input.value = typed; $('.app-search', app).classList.add('has-text'); }
       await sleep(motionPaused ? 0 : 38);
     }
   }
@@ -901,6 +920,12 @@ const Demo = (() => {
       if (!ok()) return;
       await sleep(400); pulse('.fchip');
       toast('Tap × on a filter to drop it. Try your own words too.', { icon: 'search', ms: 4500 });
+    }
+    if (step === 'source') {
+      await typeSearch('pdfs from gmail', token);
+      if (!ok()) return;
+      await sleep(400); pulse('.fchip');
+      toast('MacEx knows which website each download came from.', { icon: 'globe', ms: 4500 });
     }
     if (step === 'preview') {
       S.preview = false; go('category:image');

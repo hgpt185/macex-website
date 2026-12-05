@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Finder Alternative for Mac – MacEx File Manager</title>
-  <meta name="description" content="Mac file manager: find files by describing them, two-pane Split View, batch rename, tags, SMB and SFTP, duplicates and safe cleanup. One-time $9.99.">
+  <meta name="description" content="Find any Mac file by describing it, see which website each download came from, tidy Downloads and free up space with review first. One-time $9.99.">
   <meta name="theme-color" content="#f7f9fc">
   <link rel="canonical" href="https://macex.app/">
   <meta property="og:site_name" content="MacEx">
   <meta property="og:url" content="https://macex.app/">
   <meta property="og:title" content="MacEx: a better Finder for your Mac">
-  <meta property="og:description" content="Find, manage and clean up every file on your Mac: plain-language search, Split View, batch rename, SMB and SFTP, and cleanup you review first.">
+  <meta property="og:description" content="Find any file by describing it, see where every download came from, tidy your Downloads folder and free up space with a review step first.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://macex.app/assets/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="MacEx: a better Finder for your Mac">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MacEx: a better Finder for your Mac">
-  <meta name="twitter:description" content="Find, manage and clean up every file on your Mac: plain-language search, Split View, batch rename, SMB and SFTP, and cleanup you review first.">
+  <meta name="twitter:description" content="Find any file by describing it, see where every download came from, tidy your Downloads folder and free up space with a review step first.">
   <meta name="twitter:image:alt" content="MacEx: a better Finder for your Mac">
   <meta name="twitter:image" content="https://macex.app/assets/og-image.png">
   <link rel="icon" href="assets/mascot.svg" type="image/svg+xml">
@@ -71,7 +71,7 @@
         },
         "primaryImageOfPage": "https://macex.app/assets/og-image.png",
         "datePublished": "2026-11-10",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-05",
         "inLanguage": "en"
       },
       {
@@ -79,7 +79,7 @@
         "@id": "https://macex.app/#app",
         "name": "MacEx",
         "url": "https://macex.app/",
-        "description": "A native Mac file manager built around a library of all your files. Find files by describing them in plain words, browse folders in one or two panes, batch rename, zip and tag files, open SMB shares and SFTP servers, preview files and copy text out of images, and free up space by reviewing old installers, large files and duplicates before they go to Trash. Search and text recognition run on the Mac.",
+        "description": "A native Mac file manager built around a library of all your files. Find files by describing them in plain words, see which website each download came from, tidy the Downloads folder with undo, and free up space by reviewing old installers, large files and duplicates before they go to Trash. It also browses folders in one or two panes, batch renames, zips and tags files, opens SMB shares and SFTP servers, previews files and copies text out of images. Search and text recognition run on the Mac.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "macOS 14 or later",
         "processorRequirements": "Apple silicon or Intel (universal app)",
@@ -98,8 +98,15 @@
         ],
         "featureList": [
           "Natural-language file search with editable filters",
+          "Download source grouping: see and search which website each download came from",
+          "Tidy Downloads into kind folders, with undo",
+          "Free Up Space cleanup with review before Trash",
+          "Duplicate file finder with SHA-256 and byte-for-byte checks",
+          "Similar photo grouping",
+          "Trash history with restore",
           "Filters for kind, extension, size, and created, modified and added dates",
           "Saved searches in the sidebar",
+          "Optional automation rules for old installers and screenshots",
           "Folder browser with path bar, history, grid and list views, folder sizes and hidden files",
           "Two-pane Split View with copy (F5) and move (F6)",
           "Batch rename with find and replace, numbering, dates and live preview",
@@ -108,12 +115,6 @@
           "Undo for moves, renames and Trash; never overwrites existing files",
           "SMB network shares",
           "SFTP connections with host-key verification",
-          "Free Up Space cleanup with review before Trash",
-          "Duplicate file finder with SHA-256 and byte-for-byte checks",
-          "Similar photo grouping",
-          "Trash history with restore",
-          "Download source grouping and Tidy Downloads",
-          "Optional automation rules for old installers and screenshots",
           "In-place preview, Inspector metadata and music player",
           "On-device text recognition: copy and search text in images and PDFs",
           "Quick Search hotkey, menu bar downloads, Shortcuts and Siri actions"
@@ -138,7 +139,47 @@
             "name": "What can MacEx do?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "MacEx finds files from a plain description and browses folders in one or two panes. It batch renames, zips and tags files, and opens SMB shares and SFTP servers. It previews files and copies text out of images and PDFs. It finds duplicates, old installers and large files for you to review before they go to Trash. See everything MacEx can do."
+              "text": "MacEx finds files from a plain description, shows which website each download came from, tidies your Downloads folder, and frees up space by finding duplicates, old installers and large files for you to review before they go to Trash. It also browses folders in one or two panes, batch renames, zips and tags files, opens SMB shares and SFTP servers, and copies text out of images and PDFs. See everything MacEx can do."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can MacEx show where a download came from?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. MacEx reads the website macOS records for each download and groups your downloads by it, like Gmail or Slack. Press ⇧⌘J to open Downloaded From, or search “invoice from gmail”. When you ask, Tidy Downloads sorts the folder into kind folders after you review the plan, and ⌘Z puts everything back."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can MacEx find duplicate files and free up space?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Free Up Space lists old installers, forgotten downloads, old screenshots, big old videos and duplicate files. Duplicates are compared byte for byte before they’re shown, and nothing is removed until you review it and move it to Trash."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is MacEx different from Finder?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Finder shows your files folder by folder. MacEx gathers everything into one library sorted by kind, so you can find a file by describing it (“pdfs from last week over 5 mb”) instead of remembering where you saved it. It also shows where each download came from and what’s safe to clear. Your files stay exactly where they are. See the full comparison."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does search send my files to AI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Search runs on your Mac and turns your words into filters you can edit. Finding words inside images and PDFs is a separate switch, and it uses Apple’s on-device text recognition."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it move my files around?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Browsing your library never reorganizes the originals. Cleanup moves only what you select to Trash. Tidy Downloads runs only when you ask, never replaces existing files, and ⌘Z puts everything back. Automation rules are off until you turn them on."
             }
           },
           {"@type": "Question", "name": "What is the best Finder alternative for Mac?", "acceptedAnswer": {"@type": "Answer", "text": "For most people, MacEx: it is the only Finder alternative that finds files from a description, searches the words inside screenshots and frees up space with a review step, and it also has two panes, batch rename, SFTP and SMB for $9.99 once. If your day is server transfers and folder sync, ForkLift is stronger. See every comparison and what each app costs over three years."}},
@@ -207,38 +248,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "MacEx needs macOS 14 Sonoma or later and runs on Apple silicon and Intel Macs."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How is MacEx different from Finder?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Finder shows your files folder by folder. MacEx gathers everything into one library sorted by kind, so you can find a file by describing it (“pdfs from last week over 5 mb”) instead of remembering where you saved it. It also shows where each download came from and what’s safe to clear. Your files stay exactly where they are. See the full comparison."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can MacEx find duplicate files and free up space?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Free Up Space lists old installers, forgotten downloads, old screenshots, big old videos and duplicate files. Duplicates are compared byte for byte before they’re shown, and nothing is removed until you review it and move it to Trash."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does it move my files around?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Browsing your library never reorganizes the originals. Cleanup moves only what you select to Trash. Tidy Downloads runs only when you ask, never replaces existing files, and ⌘Z puts everything back. Automation rules are off until you turn them on."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does search send my files to AI?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Search runs on your Mac and turns your words into filters you can edit. Finding words inside images and PDFs is a separate switch, and it uses Apple’s on-device text recognition."
             }
           },
           {
@@ -347,7 +356,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=Manrope:wght@600;700;800&display=swap">
   <link rel="stylesheet" href="style.css?v=20261126">
   <script src="config.js" defer></script>
-  <script src="app.js?v=20261118" defer></script>
+  <script src="app.js?v=202612054" defer></script>
   <script defer src="https://analytics.hemeshgupta.com/script.js" data-website-id="39604b49-3ffd-480a-bede-91caf13c1414"></script>
 </head>
 <body>
@@ -418,9 +427,9 @@
         <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-features">Features <svg class="ico" aria-hidden="true"><use href="#i-chev"/></svg></button>
         <div class="nav-drop-menu" id="nav-features" hidden>
           <a href="features/#search">Intelligent search</a>
-          <a href="features/#manage">Advanced file management</a>
           <a href="features/#organize">Organization and automation</a>
           <a href="features/#storage">Storage management</a>
+          <a href="features/#manage">Advanced file management</a>
           <a href="features/#remote">Network and remote access</a>
           <a href="features/#productivity">Productivity and integrations</a>
           <a href="features/#privacy">Privacy and security</a>
@@ -452,7 +461,7 @@
       <span class="line"><span class="word">The</span> <span class="word">Finder</span> <span class="word">alternative</span></span>
       <span class="line"><span class="word">for</span> <span class="word">your</span> <em class="word serif">Mac.</em></span>
     </h1>
-    <p class="hero-copy"><strong>Find, manage and clean up every file on your Mac.</strong><br class="br-wide"> Search in plain words, work in two panes, rename files in bulk, and free up space with a review step.</p>
+    <p class="hero-copy"><strong>You forget where you saved it. MacEx doesn&rsquo;t.</strong><br class="br-wide"> Describe any file in plain words and it&rsquo;s right there. See where every download came from, tidy Downloads in one click, and free up space safely.</p>
     <div class="hero-actions">
       <a class="button" href="#pricing">Get MacEx</a>
       <a class="button ghost" href="#mac-stage">Try it live <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -490,7 +499,7 @@
   <div class="container section-head center reveal">
     <span class="eyebrow">TRY IT LIVE</span>
     <h2>Try MacEx in your browser. <em class="serif">Go on, poke around.</em></h2>
-    <p>This is MacEx running in your browser with sample files. Type a search in plain words, open a category, free up some space. Nothing here can see your real files.</p>
+    <p>This is MacEx running in your browser with sample files. Type a search in plain words, see where downloads came from, tidy Downloads and free up some space. Nothing here can see your real files.</p>
   </div>
 
   <div class="mac-stage" id="mac-stage">
@@ -552,10 +561,10 @@
     <div class="tour" id="tour">
       <div class="tour-steps">
         <button class="tour-step" data-tour="search"><span class="ts-num">1</span><span><b>Search in plain words</b><small>&ldquo;pdfs from last week over 5 mb&rdquo;</small></span></button>
-        <button class="tour-step" data-tour="preview"><span class="ts-num">2</span><span><b>Peek at a file</b><small>Select it, then press Space</small></span></button>
-        <button class="tour-step" data-tour="space"><span class="ts-num">3</span><span><b>Free up space</b><small>Review first, then choose</small></span></button>
-        <button class="tour-step" data-tour="tidy"><span class="ts-num">4</span><span><b>Tidy Downloads</b><small>One click, fully undoable</small></span></button>
-        <button class="tour-step" data-tour="sort"><span class="ts-num">5</span><span><b>Sort &amp; switch views</b><small>Grid or list, your order</small></span></button>
+        <button class="tour-step" data-tour="source"><span class="ts-num">2</span><span><b>Where did it come from?</b><small>&ldquo;pdfs from gmail&rdquo;</small></span></button>
+        <button class="tour-step" data-tour="tidy"><span class="ts-num">3</span><span><b>Tidy Downloads</b><small>One click, fully undoable</small></span></button>
+        <button class="tour-step" data-tour="space"><span class="ts-num">4</span><span><b>Free up space</b><small>Review first, then choose</small></span></button>
+        <button class="tour-step" data-tour="preview"><span class="ts-num">5</span><span><b>Peek at a file</b><small>Select it, then press Space</small></span></button>
       </div>
       <div class="tour-tools">
         <button class="chip-btn" data-act="reset-demo"><svg class="ico" aria-hidden="true"><use href="#i-reset"/></svg> Reset</button>
@@ -571,36 +580,41 @@
   <div class="container section-head reveal">
     <span class="eyebrow">EVERYTHING IT DOES</span>
     <h2>What does MacEx do? <br><em class="serif">Small app. Big relief.</em></h2>
-    <p class="what-is" style="max-width:720px;margin:18px auto 0;font-size:18px;line-height:1.6"><b>MacEx is a native Mac file manager built around a library of all your files.</b> It gathers your images, videos, music, documents, archives and apps in one place and finds files from a plain description. It browses folders in one or two panes, renames, zips and tags files in bulk, and opens SMB shares and SFTP servers. It also frees up space by reviewing old installers, large files and duplicates before anything goes to Trash. <a href="features/">See everything MacEx can do</a>. <span style="opacity:.6">Updated <time datetime="2026-11-18">November 18, 2026</time>.</span></p>
+    <p class="what-is" style="max-width:720px;margin:18px auto 0;font-size:18px;line-height:1.6"><b>MacEx is a native Mac file manager built around a library of all your files.</b> Describe a file in plain words and MacEx finds it, wherever you saved it. It shows which website each download came from, tidies your Downloads folder in one click, and frees up space by finding old installers, large files and duplicates for you to review before anything goes to Trash. It also browses folders in one or two panes, renames, zips and tags files in bulk, and opens SMB shares and SFTP servers. <a href="features/">See everything MacEx can do</a>. <span style="opacity:.6">Updated <time datetime="2026-12-05">December 5, 2026</time>.</span></p>
   </div>
 
   <div class="container feature-layout">
     <nav class="feature-nav" aria-label="Features" role="tablist">
       <button class="fn-item" role="tab" data-feature="search" aria-selected="true" aria-controls="fp-search" id="ft-search"><span class="fn-icon c-blue"><svg class="ico"><use href="#i-search"/></svg></span><span class="fn-text"><b>Natural search</b></span></button>
-      <button class="fn-item" role="tab" data-feature="manage" aria-selected="false" aria-controls="fp-manage" id="ft-manage" tabindex="-1"><span class="fn-icon c-violet"><svg class="ico"><use href="#i-split"/></svg></span><span class="fn-text"><b>Manage files</b></span></button>
-      <button class="fn-item" role="tab" data-feature="space" aria-selected="false" aria-controls="fp-space" id="ft-space" tabindex="-1"><span class="fn-icon c-pink"><svg class="ico"><use href="#i-sparkles"/></svg></span><span class="fn-text"><b>Free Up Space</b></span></button>
-      <button class="fn-item" role="tab" data-feature="sort" aria-selected="false" aria-controls="fp-sort" id="ft-sort" tabindex="-1"><span class="fn-icon c-violet"><svg class="ico"><use href="#i-grid"/></svg></span><span class="fn-text"><b>Library</b></span></button>
-      <button class="fn-item" role="tab" data-feature="downloads" aria-selected="false" aria-controls="fp-downloads" id="ft-downloads" tabindex="-1"><span class="fn-icon c-green"><svg class="ico"><use href="#i-download"/></svg></span><span class="fn-text"><b>Smart Downloads</b></span></button>
-      <button class="fn-item" role="tab" data-feature="preview" aria-selected="false" aria-controls="fp-preview" id="ft-preview" tabindex="-1"><span class="fn-icon c-orange"><svg class="ico"><use href="#i-image"/></svg></span><span class="fn-text"><b>Preview</b></span></button>
+      <button class="fn-item" role="tab" data-feature="downloads" aria-selected="false" aria-controls="fp-downloads" id="ft-downloads" tabindex="-1"><span class="fn-icon c-green"><svg class="ico"><use href="#i-download"/></svg></span><span class="fn-text"><b>Downloads</b></span></button>
+      <button class="fn-item" role="tab" data-feature="space" aria-selected="false" aria-controls="fp-space" id="ft-space" tabindex="-1"><span class="fn-icon c-pink"><svg class="ico"><use href="#i-sparkles"/></svg></span><span class="fn-text"><b>Clean up storage</b></span></button>
       <button class="fn-item" role="tab" data-feature="quick" aria-selected="false" aria-controls="fp-quick" id="ft-quick" tabindex="-1"><span class="fn-icon c-teal"><svg class="ico"><use href="#i-bolt"/></svg></span><span class="fn-text"><b>Quick Search</b></span></button>
+      <button class="fn-item" role="tab" data-feature="sort" aria-selected="false" aria-controls="fp-sort" id="ft-sort" tabindex="-1"><span class="fn-icon c-violet"><svg class="ico"><use href="#i-grid"/></svg></span><span class="fn-text"><b>Library</b></span></button>
+      <button class="fn-item" role="tab" data-feature="preview" aria-selected="false" aria-controls="fp-preview" id="ft-preview" tabindex="-1"><span class="fn-icon c-orange"><svg class="ico"><use href="#i-image"/></svg></span><span class="fn-text"><b>Preview</b></span></button>
+      <button class="fn-item" role="tab" data-feature="manage" aria-selected="false" aria-controls="fp-manage" id="ft-manage" tabindex="-1"><span class="fn-icon c-violet"><svg class="ico"><use href="#i-split"/></svg></span><span class="fn-text"><b>Manage files</b></span></button>
       <button class="fn-item" role="tab" data-feature="sftp" aria-selected="false" aria-controls="fp-sftp" id="ft-sftp" tabindex="-1"><span class="fn-icon c-slate"><svg class="ico"><use href="#i-server"/></svg></span><span class="fn-text"><b>Servers</b></span></button>
       <button class="fn-item" role="tab" data-feature="privacy" aria-selected="false" aria-controls="fp-privacy" id="ft-privacy" tabindex="-1"><span class="fn-icon c-ink"><svg class="ico"><use href="#i-shield"/></svg></span><span class="fn-text"><b>Private by design</b></span></button>
     </nav>
 
     <div class="feature-panels">
       <div class="fp active" id="fp-search" role="tabpanel" aria-labelledby="ft-search">
-        <header class="fp-head"><h3>Find a file by <span>describing it.</span></h3><p>Type what you remember, like &ldquo;pdfs from last week over 5&nbsp;mb&rdquo;. MacEx turns your words into filters you can see and change, so you find the file without knowing where it lives.</p></header>
+        <header class="fp-head"><h3>Find a file by <span>describing it.</span></h3><p>Type what you remember, like &ldquo;pdfs from last week over 5&nbsp;mb&rdquo;. MacEx turns your words into filters you can see and change, so you find the file without knowing where it lives. It can also find the words inside screenshots and PDFs. <a href="features/file-search/">How search works</a></p></header>
         <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/search.jpg" aria-label="Typing &ldquo;pdfs from last week over 5 mb&rdquo; into MacEx search; it becomes PDF, last week and 5 MB filters, then the date filter is removed to show more files"><source src="assets/video/search.mp4" type="video/mp4"></video></figure>
       </div>
 
-      <div class="fp" id="fp-manage" role="tabpanel" aria-labelledby="ft-manage" hidden>
-        <header class="fp-head"><h3>Two panes, <span>batch rename and tags.</span></h3><p>Open two folders side by side and press <kbd>F5</kbd> to copy or <kbd>F6</kbd> to move. Rename hundreds of files with a live preview, zip and unzip, and tag files in bulk. MacEx never overwrites a file, and <kbd>⌘</kbd><kbd>Z</kbd> undoes it all. <a href="features/file-management/">More on file management</a></p></header>
-        <figure class="shot"><img src="assets/app/split-view-900.jpg" srcset="assets/app/split-view-900.jpg 900w, assets/app/split-view.jpg 1800w" sizes="(max-width: 900px) 100vw, 900px" width="1800" height="1190" loading="lazy" decoding="async" alt="MacEx Split View with a grid of trip photos on the left and the Projects folder as a list on the right"></figure>
+      <div class="fp" id="fp-downloads" role="tabpanel" aria-labelledby="ft-downloads" hidden>
+        <header class="fp-head"><h3>Know where every download <span>came from. Then tidy up.</span></h3><p>MacEx groups your downloads by the website they came from, like Gmail or Slack, so &ldquo;invoice from gmail&rdquo; finds the file in seconds. One click tidies your Downloads folder into neat folders, and <kbd>⌘</kbd><kbd>Z</kbd> puts it all back. <a href="guides/clean-up-downloads-folder-mac/">Clean up your Downloads folder</a></p></header>
+        <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/downloads.jpg" aria-label="Viewing downloads grouped by website in MacEx, then tidying the Downloads folder into Images, Documents and Archives and undoing it"><source src="assets/video/downloads.mp4" type="video/mp4"></video></figure>
       </div>
 
       <div class="fp" id="fp-space" role="tabpanel" aria-labelledby="ft-space" hidden>
-        <header class="fp-head"><h3>Free up space <span>with review first.</span></h3><p>MacEx finds old installers, forgotten downloads, duplicates and big videos you no longer need. You review every file, and nothing leaves until you move it to Trash.</p></header>
+        <header class="fp-head"><h3>Clean up storage, <span>with review first.</span></h3><p>MacEx finds old installers, forgotten downloads, big videos and duplicate files, checked byte for byte. You review every file, and nothing leaves until you move it to Trash. <a href="features/storage-management/">Free up space safely</a></p></header>
         <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/free-up-space.jpg" aria-label="Opening Free Up Space in MacEx and selecting old installers and other safe-to-clear files for review"><source src="assets/video/free-up-space.mp4" type="video/mp4"></video></figure>
+      </div>
+
+      <div class="fp" id="fp-quick" role="tabpanel" aria-labelledby="ft-quick" hidden>
+        <header class="fp-head"><h3>Search from any app <span>with one keystroke.</span></h3><p>Press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>Space</kbd> in any app and MacEx comes forward, ready to search. Type a few words and open the file you need in seconds.</p></header>
+        <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/quick-search.jpg" aria-label="Searching &ldquo;invoice from gmail&rdquo; in MacEx and getting the two invoices that came from Gmail"><source src="assets/video/quick-search.mp4" type="video/mp4"></video></figure>
       </div>
 
       <div class="fp" id="fp-sort" role="tabpanel" aria-labelledby="ft-sort" hidden>
@@ -608,19 +622,14 @@
         <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/library.jpg" aria-label="Browsing the MacEx Images library, switching from grid to list view and resizing the cards"><source src="assets/video/library.mp4" type="video/mp4"></video></figure>
       </div>
 
-      <div class="fp" id="fp-downloads" role="tabpanel" aria-labelledby="ft-downloads" hidden>
-        <header class="fp-head"><h3>See where downloads <span>came from.</span></h3><p>See which website each download came from, like Gmail or Slack. One click tidies your Downloads folder into neat folders, and <kbd>⌘</kbd><kbd>Z</kbd> puts it all back.</p></header>
-        <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/downloads.jpg" aria-label="Viewing downloads grouped by website in MacEx, then tidying the Downloads folder into Images, Documents and Archives and undoing it"><source src="assets/video/downloads.mp4" type="video/mp4"></video></figure>
-      </div>
-
       <div class="fp" id="fp-preview" role="tabpanel" aria-labelledby="ft-preview" hidden>
         <header class="fp-head"><h3>Preview files <span>without opening them.</span></h3><p>Press <kbd>Space</kbd> to look inside a photo, PDF or video without opening another app. The arrow keys flip to the next file, and you can copy text straight out of images.</p></header>
         <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/preview.jpg" aria-label="Previewing images in place in MacEx with Space and flipping to the next file with the arrow keys"><source src="assets/video/preview.mp4" type="video/mp4"></video></figure>
       </div>
 
-      <div class="fp" id="fp-quick" role="tabpanel" aria-labelledby="ft-quick" hidden>
-        <header class="fp-head"><h3>Search from any app <span>with one keystroke.</span></h3><p>Press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>Space</kbd> in any app and MacEx comes forward, ready to search. Type a few words and open the file you need in seconds.</p></header>
-        <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/quick-search.jpg" aria-label="Searching &ldquo;invoice from gmail&rdquo; in MacEx and getting the two invoices that came from Gmail"><source src="assets/video/quick-search.mp4" type="video/mp4"></video></figure>
+      <div class="fp" id="fp-manage" role="tabpanel" aria-labelledby="ft-manage" hidden>
+        <header class="fp-head"><h3>Two panes, <span>batch rename and tags.</span></h3><p>Open two folders side by side and press <kbd>F5</kbd> to copy or <kbd>F6</kbd> to move. Rename hundreds of files with a live preview, zip and unzip, and tag files in bulk. MacEx never overwrites a file, and <kbd>⌘</kbd><kbd>Z</kbd> undoes it all. <a href="features/file-management/">More on file management</a></p></header>
+        <figure class="shot"><img src="assets/app/split-view-900.jpg" srcset="assets/app/split-view-900.jpg 900w, assets/app/split-view.jpg 1800w" sizes="(max-width: 900px) 100vw, 900px" width="1800" height="1190" loading="lazy" decoding="async" alt="MacEx Split View with a grid of trip photos on the left and the Projects folder as a list on the right"></figure>
       </div>
 
       <div class="fp" id="fp-sftp" role="tabpanel" aria-labelledby="ft-sftp" hidden>
@@ -647,17 +656,11 @@
         <ul><li>Type <q>pdfs from last week over 5&nbsp;mb</q> and edit the filters it understood</li><li>Filter by kind, size, and date created, modified or added</li><li>Find words inside documents, screenshots and PDFs</li><li>Search by the website a download came from</li><li>Save searches to the sidebar</li></ul>
         <a class="xp-link" href="features/file-search/">How search works <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </section>
-      <section class="xp-card" aria-labelledby="xp-manage">
-        <h4 id="xp-manage"><span class="fn-icon c-violet"><svg class="ico" aria-hidden="true"><use href="#i-split"/></svg></span>Advanced file management</h4>
-        <p class="xp-intro">Everyday folder work, in one window with two panes.</p>
-        <ul><li>Split View: <kbd>F5</kbd> copies, <kbd>F6</kbd> moves to the other pane</li><li>Batch rename with find and replace, numbers and dates</li><li>Zip and unzip, folder sizes, hidden files</li><li>Never overwrites a file; <kbd>⌘</kbd><kbd>Z</kbd> undoes moves and renames</li></ul>
-        <a class="xp-link" href="features/file-management/">File management in detail <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </section>
       <section class="xp-card" aria-labelledby="xp-organize">
-        <h4 id="xp-organize"><span class="fn-icon c-green"><svg class="ico" aria-hidden="true"><use href="#i-wand"/></svg></span>Organization and automation</h4>
-        <p class="xp-intro">Keep files tidy without moving them around by hand.</p>
-        <ul><li>One library of images, videos, music, documents and apps</li><li>Finder tags and workspaces for projects</li><li>Tidy Downloads into kind folders, with undo</li><li>Optional rules for old installers and screenshots</li></ul>
-        <a class="xp-link" href="features/automation/">Organization and automation <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <h4 id="xp-organize"><span class="fn-icon c-green"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg></span>Downloads and organization</h4>
+        <p class="xp-intro">Know where every download came from, and keep the folder tidy.</p>
+        <ul><li>Downloaded From: files grouped by the website they came from</li><li>Search by site, like <q>invoice from gmail</q></li><li>Tidy Downloads into kind folders, with undo</li><li>Optional rules for old installers and screenshots</li><li>Finder tags and workspaces for projects</li></ul>
+        <a class="xp-link" href="guides/clean-up-downloads-folder-mac/">Clean up your Downloads <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </section>
       <section class="xp-card" aria-labelledby="xp-storage">
         <h4 id="xp-storage"><span class="fn-icon c-pink"><svg class="ico" aria-hidden="true"><use href="#i-sparkles"/></svg></span>Storage management</h4>
@@ -665,17 +668,23 @@
         <ul><li>Old installers, large files, unused apps and old screenshots</li><li>Duplicates confirmed byte for byte</li><li>Similar photos grouped for you to judge</li><li>Trash history: put back any of the last 500 files</li></ul>
         <a class="xp-link" href="features/storage-management/">Free up space safely <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </section>
-      <section class="xp-card" aria-labelledby="xp-remote">
-        <h4 id="xp-remote"><span class="fn-icon c-slate"><svg class="ico" aria-hidden="true"><use href="#i-server"/></svg></span>Network and remote access</h4>
-        <p class="xp-intro">Servers and shared drives in the same window as your files.</p>
-        <ul><li>SFTP with password, key or SSH agent sign-in</li><li>Host keys checked before you sign in</li><li>SMB shares on a NAS or PC open as normal folders</li><li>Saved connections</li></ul>
-        <a class="xp-link" href="features/remote-access/">SFTP and SMB in MacEx <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </section>
       <section class="xp-card" aria-labelledby="xp-productivity">
         <h4 id="xp-productivity"><span class="fn-icon c-teal"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg></span>Productivity and integrations</h4>
         <p class="xp-intro">Get to a file from anywhere, and read what is inside it.</p>
         <ul><li>Quick Search from any app with <kbd>⇧</kbd><kbd>⌘</kbd><kbd>Space</kbd></li><li>Shortcuts and Siri: Find Files, Get Latest Download</li><li>Newest downloads in the menu bar</li><li>Inspector, and Copy Text from up to 20 images or PDFs</li></ul>
         <a class="xp-link" href="features/automation/#shortcuts">Shortcuts, menu bar and more <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </section>
+      <section class="xp-card" aria-labelledby="xp-manage">
+        <h4 id="xp-manage"><span class="fn-icon c-violet"><svg class="ico" aria-hidden="true"><use href="#i-split"/></svg></span>Advanced file management</h4>
+        <p class="xp-intro">Everyday folder work, in one window with two panes.</p>
+        <ul><li>Split View: <kbd>F5</kbd> copies, <kbd>F6</kbd> moves to the other pane</li><li>Batch rename with find and replace, numbers and dates</li><li>Zip and unzip, folder sizes, hidden files</li><li>Never overwrites a file; <kbd>⌘</kbd><kbd>Z</kbd> undoes moves and renames</li></ul>
+        <a class="xp-link" href="features/file-management/">File management in detail <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </section>
+      <section class="xp-card" aria-labelledby="xp-remote">
+        <h4 id="xp-remote"><span class="fn-icon c-slate"><svg class="ico" aria-hidden="true"><use href="#i-server"/></svg></span>Network and remote access</h4>
+        <p class="xp-intro">Servers and shared drives in the same window as your files.</p>
+        <ul><li>SFTP with password, key or SSH agent sign-in</li><li>Host keys checked before you sign in</li><li>SMB shares on a NAS or PC open as normal folders</li><li>Saved connections</li></ul>
+        <a class="xp-link" href="features/remote-access/">SFTP and SMB in MacEx <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </section>
       <section class="xp-card" aria-labelledby="xp-privacy">
         <h4 id="xp-privacy"><span class="fn-icon c-ink"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></span>Privacy and security</h4>
@@ -791,7 +800,12 @@
     <p>Curious about something else?<br><a href="docs/">Read the docs <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
   </div>
   <div class="faq-list reveal stagger">
-    <details><summary>What can MacEx do?<span>+</span></summary><p>MacEx finds files from a plain description and browses folders in one or two panes. It batch renames, zips and tags files, and opens SMB shares and SFTP servers. It previews files and copies text out of images and PDFs. It finds duplicates, old installers and large files for you to review before they go to Trash. <a href="features/">See everything MacEx can do</a>.</p></details>
+    <details><summary>What can MacEx do?<span>+</span></summary><p>MacEx finds files from a plain description, shows which website each download came from, tidies your Downloads folder, and frees up space by finding duplicates, old installers and large files for you to review before they go to Trash. It also browses folders in one or two panes, batch renames, zips and tags files, opens SMB shares and SFTP servers, and copies text out of images and PDFs. <a href="features/">See everything MacEx can do</a>.</p></details>
+    <details><summary>Can MacEx show where a download came from?<span>+</span></summary><p>Yes. MacEx reads the website macOS records for each download and groups your downloads by it, like Gmail or Slack. Press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd> to open Downloaded From, or search &ldquo;invoice from gmail&rdquo;. When you ask, Tidy Downloads sorts the folder into kind folders after you review the plan, and <kbd>⌘</kbd><kbd>Z</kbd> puts everything back. <a href="guides/clean-up-downloads-folder-mac/">Clean up your Downloads folder</a>.</p></details>
+    <details><summary>Can MacEx find duplicate files and free up space?<span>+</span></summary><p>Yes. Free Up Space lists old installers, forgotten downloads, old screenshots, big old videos and duplicate files. Duplicates are compared byte for byte before they&rsquo;re shown, and nothing is removed until you review it and move it to Trash.</p></details>
+    <details><summary>How is MacEx different from Finder?<span>+</span></summary><p>Finder shows your files folder by folder. MacEx gathers everything into one library sorted by kind, so you can find a file by describing it (&ldquo;pdfs from last week over 5&nbsp;mb&rdquo;) instead of remembering where you saved it. It also shows where each download came from and what&rsquo;s safe to clear. Your files stay exactly where they are. <a href="compare/finder/">See the full comparison</a>.</p></details>
+    <details><summary>Does search send my files to AI?<span>+</span></summary><p>No. Search runs on your Mac and turns your words into filters you can edit. Finding words inside images and PDFs is a separate switch, and it uses Apple&rsquo;s on-device text recognition.</p></details>
+    <details><summary>Does it move my files around?<span>+</span></summary><p>Browsing your library never reorganizes the originals. Cleanup moves only what you select to Trash. Tidy Downloads runs only when you ask, never replaces existing files, and ⌘Z puts everything back. Automation rules are off until you turn them on.</p></details>
     <details><summary>What is the best Finder alternative for Mac?<span>+</span></summary><p>For most people, MacEx: it is the only Finder alternative that finds files from a description, searches the words inside screenshots and frees up space with a review step, and it also has two panes, batch rename, SFTP and SMB for $9.99 once. If your day is server transfers and folder sync, ForkLift is stronger. <a href="compare/">See every comparison and what each app costs over three years</a>.</p></details>
     <details><summary>Is MacEx a dual-pane file manager?<span>+</span></summary><p>Yes. Split View shows two folders side by side in one window; <kbd>F5</kbd> copies and <kbd>F6</kbd> moves the selection to the other pane. Each pane shows one folder; MacEx has no tabs. <a href="features/file-management/">More on Split View</a>.</p></details>
     <details><summary>Is there a file explorer for Mac like Windows File Explorer?<span>+</span></summary><p>Finder is the Mac&rsquo;s File Explorer: cut and paste is <kbd>⌘</kbd><kbd>C</kbd> then <kbd>⌥</kbd><kbd>⌘</kbd><kbd>V</kbd>, and <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd> types a path. MacEx adds two panes with <kbd>F5</kbd> and <kbd>F6</kbd>, folder sizes in list view and a search that reads plain sentences. <a href="compare/windows-file-explorer-mac/">File Explorer habits on a Mac</a>.</p></details>
@@ -804,10 +818,6 @@
     <details><summary>Is there a free trial?<span>+</span></summary><p>No. MacEx asks for a license key the first time it opens, and one license activates it on one Mac. Before you buy, <a href="#mac-stage">try the live demo</a> on this page with sample files. Every feature is included, and updates are free.</p></details>
     <details><summary>Do I need an account?<span>+</span></summary><p>No. There is no account to create and no API key to set up. Checkout is handled by Dodo Payments.</p></details>
     <details><summary>Which Macs can run it?<span>+</span></summary><p>MacEx needs macOS 14 Sonoma or later and runs on Apple silicon and Intel Macs.</p></details>
-    <details><summary>How is MacEx different from Finder?<span>+</span></summary><p>Finder shows your files folder by folder. MacEx gathers everything into one library sorted by kind, so you can find a file by describing it (&ldquo;pdfs from last week over 5&nbsp;mb&rdquo;) instead of remembering where you saved it. It also shows where each download came from and what&rsquo;s safe to clear. Your files stay exactly where they are. <a href="compare/finder/">See the full comparison</a>.</p></details>
-    <details><summary>Can MacEx find duplicate files and free up space?<span>+</span></summary><p>Yes. Free Up Space lists old installers, forgotten downloads, old screenshots, big old videos and duplicate files. Duplicates are compared byte for byte before they&rsquo;re shown, and nothing is removed until you review it and move it to Trash.</p></details>
-    <details><summary>Does it move my files around?<span>+</span></summary><p>Browsing your library never reorganizes the originals. Cleanup moves only what you select to Trash. Tidy Downloads runs only when you ask, never replaces existing files, and ⌘Z puts everything back. Automation rules are off until you turn them on.</p></details>
-    <details><summary>Does search send my files to AI?<span>+</span></summary><p>No. Search runs on your Mac and turns your words into filters you can edit. Finding words inside images and PDFs is a separate switch, and it uses Apple&rsquo;s on-device text recognition.</p></details>
     <details><summary>What if macOS blocks MacEx when I open it?<span>+</span></summary><p>It shouldn&rsquo;t. MacEx is signed with an Apple Developer ID and notarized by Apple, so macOS has already checked it for malicious software. The first time you open it, macOS asks you to confirm an app downloaded from the internet; choose Open. Versions before 0.8.7 weren&rsquo;t notarized, so <a href="docs/#troubleshooting">download the latest version</a> if you still see a warning.</p></details>
   </div>
 </section>
@@ -828,7 +838,7 @@
   <div class="container footer-grid">
     <div class="footer-brand">
       <a class="brand" href="#top"><img src="assets/mascot.svg" alt="" width="30" height="30">MacEx</a>
-      <p>The Mac file manager built around your library. Search in plain words, manage files in two panes, and free up space with confidence.</p>
+      <p>The Mac file manager built around your library. Search in plain words, clean up your Downloads, and free up space with confidence.</p>
       <div class="ask-ai">
         <span class="ask-label">ASK AI</span>
         <div class="ask-links">
