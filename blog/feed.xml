@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://macex.app/blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Find Files on Mac by Date, Type and Size</title>
+      <link>https://macex.app/blog/find-files-by-date-type-size-mac/</link>
+      <guid>https://macex.app/blog/find-files-by-date-type-size-mac/</guid>
+      <description>Use Finder search filters to find files by kind, creation or modification date, and size. Combine rules and save repeat searches as Smart Folders.</description>
+      <category>Mac file search</category>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Batch Rename Files in Finder on Mac</title>
       <link>https://macex.app/blog/batch-rename-files-finder-mac/</link>
       <guid>https://macex.app/blog/batch-rename-files-finder-mac/</guid>

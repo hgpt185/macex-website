@@ -2,7 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://macex.app/blog/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://macex.app/blog/find-files-by-date-type-size-mac/</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://macex.app/blog/batch-rename-files-finder-mac/</loc>
