@@ -128,7 +128,17 @@
       return;
     }
     if (status === 'processing' || status.indexOf('requires_') === 0) { show('paid', false); show('pending', true); }
-    var k = (q.get('license_key') || '').split(',')[0].trim();
+    // Count each paid order once in Umami as a "purchase" event with its list price before tax,
+    // for the Revenue, Goals and Attribution reports. config.js and Umami load after this script,
+    // so wait for the page to finish loading. Reopening the page doesn't count the order again.
+    if (status === 'succeeded') window.addEventListener('load', function () {
+      var id = q.get('payment_id') || '', plan = window.MACEX && window.MACEX.plans[0];
+      try { if (id && localStorage.getItem('macex-purchase') === id) return; } catch (e) { /* storage blocked */ }
+      if (!window.umami || !plan) return;
+      window.umami.track('purchase', { revenue: plan.price, currency: 'USD' });
+      try { if (id) localStorage.setItem('macex-purchase', id); } catch (e) { /* storage blocked */ }
+    });
+    var k =(q.get('license_key') || '').split(',')[0].trim();
     if (!k) return;
     document.getElementById('key').textContent = k;
     document.getElementById('key-wrap').hidden = false;

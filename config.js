@@ -33,6 +33,37 @@ window.MACEX = {
   ]
 };
 
+// Umami analytics clean-up. The Umami script reads window.umamiConfig when it starts, so this has
+// to run first: pages load config.js (deferred) above the Umami script tag. Blog pages don't load
+// config.js; their visitors mostly come from search, which sends a referrer.
+// - Product Hunt links out with rel="noreferrer", so its visitors arrive with no referrer and Umami
+//   shows "-". The link carries ?ref=producthunt&utm_source=producthunt instead: when the referrer
+//   is empty, report that tag as the referrer (a known name, or a value that is a domain).
+// - Buyers return to /thanks/ from checkout.dodopayments.com. That is the checkout, not where they
+//   came from, so drop it; the visit keeps the referrer it started with.
+// - Dodo adds payment_id, email and license_key to the return URL. Never send those to Umami.
+window.umamiConfig = Object.assign({}, window.umamiConfig, {
+  beforeSend(type, p) {
+    if (!p || typeof p.url !== 'string') return p;
+    let url;
+    try { url = new URL(p.url, location.href); } catch (e) { return p; }
+    ['payment_id', 'email', 'license_key'].forEach(k => url.searchParams.delete(k));
+    p.url = url.toString();
+
+    let from = '';
+    try { from = new URL(p.referrer).hostname; } catch (e) { /* empty, or a path on this site */ }
+    if (/(^|\.)checkout\.dodopayments\.com$/.test(from)) p.referrer = '';
+
+    if (!p.referrer) {
+      const tag = (url.searchParams.get('utm_source') || url.searchParams.get('ref') || '').trim().toLowerCase();
+      const known = { producthunt: 'www.producthunt.com' };
+      const host = known[tag] || (/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(tag) ? tag : '');
+      if (host) p.referrer = 'https://' + host + '/';
+    }
+    return p;
+  }
+});
+
 (() => {
   const C = window.MACEX;
   const money = n => '$' + n.toFixed(2);
