@@ -1,7 +1,7 @@
 {
   "slug": "can-you-delete-dmg-files-on-mac",
-  "title": "Can you delete DMG files on a Mac? When it is safe",
-  "description": "A DMG is only the container an app came in. Once the app is in Applications you can usually delete it. Here is how to check, and when to keep one.",
+  "title": "Can You Delete DMG Files on Mac After Installing?",
+  "description": "A DMG file is a disk image, the container an app came in. Once the app is in Applications you can usually delete it. How to check, and when to keep one.",
   "date": "2026-11-15",
   "category": "Mac storage",
   "art": "folders",
@@ -13,14 +13,14 @@
   ],
   "sections": [
     {
-      "heading": "What a DMG file is",
+      "heading": "What is a DMG (disk image) file?",
       "paragraphs": [
         "A .dmg file is a disk image. Double-click it and macOS mounts it as a virtual disk that appears in Finder, usually with the app inside and a prompt to drag it into the Applications folder. Apple’s instructions for apps downloaded from the internet say to open the Downloads folder, double-click the disk image or package file, and follow the onscreen instructions.",
         "Once the app has been copied into Applications, the image has done its job."
       ]
     },
     {
-      "heading": "Check the app before you delete the image",
+      "heading": "Check the app before you delete the DMG",
       "paragraphs": [
         "Open the Applications folder and confirm the app is there. Launch it once to be sure it works. If you have been running the app directly from the mounted disk, drag it into Applications first. Otherwise it will disappear when you eject the disk.",
         "Then eject the mounted disk, using the eject button beside it in the Finder sidebar, so that nothing is still using the file. After that you can move the .dmg to the Trash."
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "heading": "When to keep an installer",
+      "heading": "When should you keep a DMG file?",
       "paragraphs": [
         "Keep an installer if you cannot download it again: the developer has stopped distributing the app, the download needs an account you no longer have, or you need an older version that works on an older macOS. Keep it also if it came with a licence you cannot recover. Everything else, including installers for apps that update themselves, can go.",
         "Moving a file to the Trash does not free the space. Apple’s storage guide notes that trashed files only free space once you empty the Trash, so check what is in there first."
@@ -86,5 +86,6 @@
     "height": 595,
     "alt": "MacEx Free Up Space screen with a sample library. The Old installers group lists disk images and packages older than 90 days, 904 MB in 4 files, with nothing ticked.",
     "caption": "MacEx Free Up Space, shown with a sample library. Old installers lists disk images and packages older than 90 days."
-  }
+  },
+  "updated": "2026-12-09"
 }

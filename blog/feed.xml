@@ -39,10 +39,10 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Move Files to an External Drive on Mac</title>
+      <title>How to Move Files to an External Hard Drive on Mac</title>
       <link>https://macex.app/blog/move-files-to-external-drive-mac/</link>
       <guid>https://macex.app/blog/move-files-to-external-drive-mac/</guid>
-      <description>Finder may copy files to an external drive instead of moving them. Learn the Command-drag shortcut, check drive formats, and verify the transfer safely.</description>
+      <description>Finder copies files to an external hard drive instead of moving them. Use Command-drag to move them, check the drive format, and verify the transfer safely.</description>
       <category>File management</category>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -87,10 +87,10 @@
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Recents Not Showing Downloads on Mac? Why, and the Fix</title>
+      <title>Recent Files Not Showing on Mac? Why Recents Is Empty</title>
       <link>https://macex.app/blog/why-downloads-dont-show-in-finder-recents/</link>
       <guid>https://macex.app/blog/why-downloads-dont-show-in-finder-recents/</guid>
-      <description>Downloads missing from Finder Recents, or Finder only showing Recents? See why, find the file by Date Added and choose what new Finder windows open.</description>
+      <description>Finder Recents lists files you have opened, not new downloads. See why recent files go missing, how to get Recents back in the sidebar, and how to find them.</description>
       <category>Mac file search</category>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -135,10 +135,10 @@
       <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Can you delete DMG files on a Mac? When it is safe</title>
+      <title>Can You Delete DMG Files on Mac After Installing?</title>
       <link>https://macex.app/blog/can-you-delete-dmg-files-on-mac/</link>
       <guid>https://macex.app/blog/can-you-delete-dmg-files-on-mac/</guid>
-      <description>A DMG is only the container an app came in. Once the app is in Applications you can usually delete it. Here is how to check, and when to keep one.</description>
+      <description>A DMG file is a disk image, the container an app came in. Once the app is in Applications you can usually delete it. How to check, and when to keep one.</description>
       <category>Mac storage</category>
       <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
     </item>

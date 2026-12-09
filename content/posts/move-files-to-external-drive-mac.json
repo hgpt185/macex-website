@@ -1,7 +1,7 @@
 {
   "slug": "move-files-to-external-drive-mac",
-  "title": "Move Files to an External Drive on Mac",
-  "description": "Finder may copy files to an external drive instead of moving them. Learn the Command-drag shortcut, check drive formats, and verify the transfer safely.",
+  "title": "How to Move Files to an External Hard Drive on Mac",
+  "description": "Finder copies files to an external hard drive instead of moving them. Use Command-drag to move them, check the drive format, and verify the transfer safely.",
   "date": "2026-11-30",
   "category": "File management",
   "intro": "If you drag a file from your Mac to a USB drive and it appears in both places, Finder has copied it. When the source and destination are on different volumes, that can be expected. To move the item instead, hold Command while dragging it to the external drive. You can also use Finder’s keyboard move command after copying the selection.",
@@ -108,5 +108,6 @@
       "url": "https://macex.app/blog/find-large-files-on-mac/",
       "note": "identify the largest folders before planning an external-drive transfer"
     }
-  ]
+  ],
+  "updated": "2026-12-09"
 }

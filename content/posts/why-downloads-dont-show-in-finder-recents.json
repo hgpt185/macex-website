@@ -1,24 +1,32 @@
 {
   "slug": "why-downloads-dont-show-in-finder-recents",
-  "title": "Recents Not Showing Downloads on Mac? Why, and the Fix",
-  "description": "Downloads missing from Finder Recents, or Finder only showing Recents? See why, find the file by Date Added and choose what new Finder windows open.",
+  "title": "Recent Files Not Showing on Mac? Why Recents Is Empty",
+  "description": "Finder Recents lists files you have opened, not new downloads. See why recent files go missing, how to get Recents back in the sidebar, and how to find them.",
   "date": "2026-11-18",
   "category": "Mac file search",
   "art": "search",
-  "intro": "You download a PDF, switch to Finder, click Recents, and it is nowhere to be seen. That does not necessarily mean the download failed. Finder’s Recents view is not a download history: it focuses on files you have recently used. To find something you just saved, open Downloads and sort by Date Added instead.",
+  "intro": "Finder’s Recents is not a list of every new file. It shows files you have recently opened, so a download you have not opened yet, or a file in a folder Spotlight skips, can be missing from it. To see what arrived most recently, open Downloads and sort by Date Added. If Recents has vanished from the sidebar, turn it back on in Finder Settings.",
   "takeaways": [
     "Finder Recents is a search-based view of recently used files, not a list of everything downloaded.",
     "Open Downloads in List view and sort by Date Added to see what arrived in that folder most recently.",
     "If every new Finder window opens on Recents, change “New Finder windows show” in Finder Settings → General.",
+    "If Recents is gone from the sidebar, select it again in Finder → Settings → Sidebar.",
     "Date Added is not a permanent download timestamp: moving a file into another folder can change it."
   ],
   "sections": [
     {
-      "heading": "Recents and Downloads answer different questions",
+      "heading": "Why recent files and downloads are missing from Recents",
       "paragraphs": [
         "Think of Recents as a shortcut back to work you have already opened. Downloads is a real folder where your browser or another app saves files. A PDF can arrive in Downloads a moment ago and still be absent from Recents because you have not opened it.",
         "Apple’s own guidance for finding a file suggests using Finder’s Recents view and grouping the results by Date Last Opened. That is a useful clue to what the view is for: recent activity, not recent arrivals. It is not meant to replace the Downloads folder.",
-        "There is also an Apple menu called Recent Items. It is separate from Finder’s Recents sidebar item and can list recently used apps, documents and servers. Neither view is a reliable download log."
+        "There is also an Apple menu called Recent Items. It is separate from Finder’s Recents sidebar item and can list recently used apps, documents and servers. Inside an app, File → Open Recent lists that app’s own recent documents. A file can appear in one of these lists and not in another, and none of them is a reliable download log."
+      ]
+    },
+    {
+      "heading": "How do I get Recents back in the Finder sidebar?",
+      "paragraphs": [
+        "If Recents has disappeared from the sidebar, it has been switched off, not deleted. Click Finder in the Dock, choose Finder → Settings, then click Sidebar. Under “Show these items in the sidebar”, select Recents. It appears again under Favorites straight away.",
+        "If the whole sidebar is missing, choose View → Show Sidebar first. You can also drag Recents up or down in the sidebar to change its position."
       ]
     },
     {
@@ -30,7 +38,7 @@
       ]
     },
     {
-      "heading": "If Finder only shows Recents",
+      "heading": "Why does Finder only show Recents?",
       "paragraphs": [
         "A related complaint is the opposite problem: every new Finder window opens on Recents, so it feels as though Finder will not show anything else. Recents is only the starting view. Your folders are still there, and you can choose a different one.",
         "Click Finder in the Dock, then choose Finder → Settings and open the General tab. Use the “New Finder windows show” menu to pick Downloads, your home folder or another folder you use often. New windows open there from then on.",
@@ -62,7 +70,7 @@
       ]
     },
     {
-      "heading": "If Recents is empty or still looks wrong",
+      "heading": "Why is Recents empty on my Mac?",
       "paragraphs": [
         "If Finder’s Recents view is missing files you have definitely opened, check whether the folders containing those files are excluded from Spotlight. Also give Spotlight time to index a new drive or a large batch of files. Search Privacy and indexing problems are different from the normal behaviour of Recents.",
         "If ordinary files are missing from Spotlight too, follow the checks in our guide to fixing Spotlight search on Mac before trying advanced Terminal commands. Do not rebuild the index just because a file you downloaded has not appeared in Recents; that is usually the wrong view for the job.",
@@ -100,7 +108,7 @@
     },
     {
       "title": "Change Finder settings on Mac (Apple Support)",
-      "url": "https://support.apple.com/en-gb/guide/mac-help/mchlp2803/mac"
+      "url": "https://support.apple.com/guide/mac-help/change-finder-settings-on-mac-mchlp2803/mac"
     }
   ],
   "related_pages": [
@@ -122,5 +130,5 @@
     "alt": "Three illustrated Finder-style panels distinguish Recents for recently used files, Downloads for files saved in that folder, and Date Added for when an item arrived in the current folder.",
     "caption": "Recents, Downloads and Date Added describe different things. This is an explanatory illustration, not a macOS screenshot."
   },
-  "updated": "2026-11-29"
+  "updated": "2026-12-09"
 }
