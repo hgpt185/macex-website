@@ -26,6 +26,11 @@ window.MACEX = {
   // The countdown runs to this fixed time for every visitor; it never resets.
   sale: { name: 'Black Friday', endsAt: '2026-12-01T07:59:59Z' }, // Monday 30 November 2026, 11:59 pm Pacific
 
+  // Launch offer shown above the pricing card and in the hero. Real figures only: licenses
+  // claimed so far (all channels), the launch cap, and the owners line. index.html repeats
+  // them in plain HTML; config.js repaints them. Once claimed reaches cap the offer hides.
+  launchOffer: { claimed: 559, cap: 600, owners: '550+' },
+
   // Licenses shown on the pricing card. Add more rows (with their own checkoutUrl)
   // to show the 1 Mac / 3 Macs / 5 Macs switcher.
   plans: [
@@ -196,6 +201,21 @@ window.umamiConfig = Object.assign({}, window.umamiConfig, {
       });
     });
     sale(plans[0]);
+
+    // Launch offer progress and owners line
+    const o = C.launchOffer;
+    if (o) {
+      const full = o.claimed >= o.cap;
+      all('[data-offer]').forEach(el => { el.hidden = full; });
+      all('[data-offer-sold]').forEach(el => { el.textContent = o.claimed; });
+      all('[data-offer-cap]').forEach(el => { el.textContent = o.cap; });
+      all('[data-offer-owners]').forEach(el => { el.textContent = o.owners; });
+      all('[data-offer-bar]').forEach(el => {
+        el.setAttribute('aria-valuemax', o.cap);
+        el.setAttribute('aria-valuenow', o.claimed);
+        el.firstElementChild.style.width = Math.min(100, o.claimed / o.cap * 100).toFixed(2) + '%';
+      });
+    }
     all('[data-version]').forEach(el => { el.textContent = C.version; });
     all('[data-support]').forEach(a => { if (C.supportEmail) { a.href = 'mailto:' + C.supportEmail; a.hidden = false; } else a.hidden = true; });
 

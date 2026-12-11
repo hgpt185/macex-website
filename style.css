@@ -1016,3 +1016,35 @@ body.fs-lock{overflow:hidden}
   .tk-clock b{font-size:22px}
 }
 @media (prefers-reduced-motion:reduce){.sb-tag i,.sale-pill i,.tk-badge-sale:before,.tk-live i{animation:none}}
+
+/* Launch offer: price steps with the share of launch licenses claimed, above the pricing card */
+.offer{width:min(760px,calc(100% - 32px));margin:0 auto 34px;padding:10px 26px;border-radius:22px;background:#fff;box-shadow:inset 0 0 0 1px #dde4ee,0 18px 40px -30px #1b2b4a55}
+.offer-row{display:grid;grid-template-columns:auto auto minmax(80px,1fr) auto;align-items:center;gap:16px;padding:14px 0}
+.offer-row+.offer-row{border-top:1px solid var(--line)}
+.offer-dot{width:12px;height:12px;border-radius:50%}
+.is-now .offer-dot{background:#1fae6a;box-shadow:0 0 0 4px #1fae6a22}
+.is-next .offer-dot{box-shadow:inset 0 0 0 1.5px #c9d3e0}
+.offer-name{font-size:17px;font-weight:500;white-space:nowrap}
+.offer-name b{font-weight:700}
+.is-next{color:var(--muted)}
+.is-next .offer-name{grid-column:2/4}
+.offer-bar{position:relative;height:10px;border-radius:99px;background:#e9eef5;overflow:hidden}
+.offer-bar i{position:absolute;inset:0 auto 0 0;border-radius:inherit;background:linear-gradient(90deg,#2bbf7a,#1d9a5f);overflow:hidden}
+.offer-bar i:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff0,#ffffff8c,#fff0);transform:translateX(-100%);animation:offer-shine 2.6s ease-in-out infinite}
+@keyframes offer-shine{to{transform:translateX(100%)}}
+.offer-count{justify-self:end;font-size:16px;white-space:nowrap}
+.is-now .offer-count{font-weight:600}
+.is-now .offer-count b{font-weight:800}
+.owners{position:relative;z-index:5;display:flex;width:fit-content;align-items:center;gap:8px;margin:22px auto 0;font-size:15.5px;font-weight:500;color:#1d7a4c;animation:fade-up .9s .65s var(--ease) both}
+.owners u{text-decoration-thickness:1.5px;text-underline-offset:4px;text-decoration-color:#1d7a4c66;transition:text-decoration-color .2s}
+.owners:hover u{text-decoration-color:currentColor}
+@media (max-width:620px){
+  .offer{padding:6px 18px}
+  .offer-row{grid-template-columns:auto 1fr auto;gap:8px 12px}
+  .offer-name{font-size:15.5px}
+  .is-now .offer-bar{grid-column:2/4;grid-row:2}
+  .is-next .offer-name{grid-column:2}
+  .offer-count{font-size:14.5px}
+}
+@media (prefers-reduced-motion:reduce){.offer-bar i:after{animation:none}}
+.offer[hidden]{display:none}
