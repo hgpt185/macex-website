@@ -109,6 +109,21 @@ class BlogTests(unittest.TestCase):
             article = (output / "post-0/index.html").read_text()
             self.assertEqual(article.count('<article class="post-card'), 2)
 
+    def test_every_article_links_to_its_neighbours(self):
+        posts = [self.post(slug=f"post-{i}") for i in range(3)]
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp)
+            self.blog.build(posts, output)
+            newest = (output / "post-0/index.html").read_text()
+            middle = (output / "post-1/index.html").read_text()
+            oldest = (output / "post-2/index.html").read_text()
+            self.assertIn('rel="prev" href="/blog/post-1/"', newest)
+            self.assertNotIn('rel="next"', newest)
+            self.assertIn('rel="prev" href="/blog/post-2/"', middle)
+            self.assertIn('rel="next" href="/blog/post-0/"', middle)
+            self.assertIn('rel="next" href="/blog/post-1/"', oldest)
+            self.assertNotIn('rel="prev"', oldest)
+
 
 if __name__ == "__main__":
     unittest.main()

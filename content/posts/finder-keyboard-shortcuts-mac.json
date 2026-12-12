@@ -1,0 +1,99 @@
+{
+  "slug": "finder-keyboard-shortcuts-mac",
+  "title": "Finder Keyboard Shortcuts on Mac: The Complete Cheat Sheet",
+  "description": "Every Finder keyboard shortcut worth learning, grouped by task, with Windows File Explorer equivalents, safe cut-and-paste moves and quick ways to open folders.",
+  "date": "2026-12-12",
+  "category": "Finder tips",
+  "art": "names",
+  "intro": "Finder has a keyboard shortcut for almost everything you do with files: jumping to Downloads, switching views, moving files without copying them, previewing a document, or sending a folder to Trash. You do not need to learn them all. This cheat sheet groups the shortcuts by the job you are doing, adds the Windows File Explorer equivalent for anyone who has just switched, and points out the few that behave differently from what you might expect.",
+  "takeaways": [
+    "Command-1, 2, 3 and 4 switch Finder between icon, list, column and gallery view.",
+    "Option-Command-L opens Downloads, Shift-Command-H opens your Home folder and Shift-Command-G lets you type any folder path.",
+    "There is no Command-X for files in Finder: copy with Command-C, then press Option-Command-V to move them.",
+    "Press Space (or Command-Y) to Quick Look a file, and Command-Delete to move it to Trash.",
+    "Command-Up Arrow goes to the enclosing folder and Command-Down Arrow opens the selected item.",
+    "MacEx uses the same muscle memory and adds plain-language search with Command-F and a Quick Search you can open from any app."
+  ],
+  "sections": [
+    {
+      "heading": "The ten shortcuts to learn first",
+      "paragraphs": [
+        "If you only learn ten, make it these. Shift-Command-N creates a new folder. Command-D duplicates the selected file. Command-I opens Get Info, where you can see a file's size, where it came from and which app opens it. Space shows a Quick Look preview, and pressing Space again closes it. Command-Delete moves the selection to Trash.",
+        "For getting around: Command-N opens a new Finder window, Command-T opens a new tab, Command-[ and Command-] go back and forward through the folders you visited, Command-Up Arrow goes to the folder that contains the one you are in, and Command-Down Arrow opens whatever is selected. Return does not open a file in Finder; it starts renaming it. That surprises most people coming from Windows, and once you know it, renaming becomes the fastest action on the Mac."
+      ]
+    },
+    {
+      "heading": "Jump straight to a folder",
+      "paragraphs": [
+        "Finder has a shortcut for each of the folders you open most. Option-Command-L opens Downloads, Shift-Command-D opens Desktop, Shift-Command-O opens Documents, Shift-Command-H opens your Home folder, Shift-Command-F opens Recents, Shift-Command-I opens iCloud Drive, Shift-Command-R opens AirDrop, Shift-Command-U opens Utilities and Shift-Command-C opens Computer, which lists your disks.",
+        "For everything else there is Shift-Command-G, Go to Folder. Type a path such as ~/Library or /Applications and press Return. Finder suggests folder names as you type and remembers recent locations, so it is also the quickest way to reach folders Finder keeps out of sight. Command-K opens Connect to Server for network shares, and Shift-Command-K opens the Network location."
+      ]
+    },
+    {
+      "heading": "Change how a window looks",
+      "paragraphs": [
+        "Command-1 shows icons, Command-2 a list, Command-3 columns and Command-4 a gallery with a large preview. Command-J opens View Options for the current folder, where you can turn on Calculate all sizes in list view or change the icon size and sort order.",
+        "Option-Command-P shows or hides the path bar at the bottom of the window, which tells you exactly where you are and lets you drag files onto any parent folder. Command-/ toggles the status bar with the item count and free space. Option-Command-S hides or shows the sidebar, Shift-Command-P shows the Preview pane, and Shift-Command-T shows the tab bar. In list view, Right Arrow expands a folder in place and Left Arrow collapses it again."
+      ]
+    },
+    {
+      "heading": "Cut, copy and move files the Mac way",
+      "paragraphs": [
+        "Windows users reach for Control-X to cut a file. In Finder, Command-X works on text but not on files. Instead, select the files, press Command-C, open the destination and press Option-Command-V. Apple describes this as moving the files on the Clipboard from their original location to the current one, so nothing is left behind. Command-V on its own makes a copy.",
+        "Dragging follows a similar rule. Dragging to another folder on the same disk moves the file, while dragging to a different disk copies it. Hold Command while dragging to force a move, or Option to force a copy. If you make a mistake, Command-Z undoes the last move, copy or rename right away."
+      ]
+    },
+    {
+      "heading": "Preview, find and organize",
+      "paragraphs": [
+        "Space or Command-Y opens Quick Look, and Option-Command-Y starts a full-screen Quick Look slideshow of the selected files. Command-F starts a search in the current window, where you can add rules for Kind, date and size, and Option-Command-N creates a Smart Folder that keeps those rules saved.",
+        "To keep things tidy, Control-Command-A makes an alias of the selected item, Control-Command-T adds it to the sidebar, and Control-Shift-Command-T adds it to the Dock. Command-E ejects the selected disk. Shift-Command-Delete empties the Trash after asking you to confirm, and adding Option skips the confirmation, so use that one with care."
+      ]
+    },
+    {
+      "heading": "Finder shortcuts for Windows switchers",
+      "paragraphs": [
+        "Most File Explorer habits have a direct Finder match. Windows-E to open File Explorer becomes Command-N in Finder, or click Finder in the Dock. F2 to rename becomes Return. Delete to remove a file becomes Command-Delete. Alt-Up Arrow to go up a level becomes Command-Up Arrow, and Alt-Left Arrow to go back becomes Command-[.",
+        "Control-Shift-N for a new folder becomes Shift-Command-N, Alt-Enter for Properties becomes Command-I, and Control-X then Control-V becomes Command-C then Option-Command-V. Control-F to search becomes Command-F. Once those six or seven are in your fingers, Finder starts to feel quick rather than unfamiliar."
+      ]
+    },
+    {
+      "heading": "Get even more from the keyboard with MacEx",
+      "paragraphs": [
+        "Shortcuts make Finder faster, but you still have to know where a file is. MacEx is a file library for your Mac that keeps the same shortcuts you have just learned and adds the part Finder is missing: finding files from a description. Press Command-F and type something like pdfs from last week over 5 mb, and MacEx shows the matching files across your whole library. Press Shift-Command-Space from any app to bring up Quick Search without switching windows first.",
+        "The keyboard works everywhere in MacEx. Space previews files and the arrow keys move to the next one, Command-[ and Command-] go back and forward, Command-1 and Command-2 switch between grid and list, and Command-\\ opens Split View, where F5 copies and F6 moves files to the other pane, just like a classic two-pane file manager. Shift-Command-C copies text out of an image or PDF, Shift-Command-K opens Free Up Space and Shift-Command-J groups downloads by the website they came from. If you forget any of them, press Command-/ in MacEx to see the full list.",
+        "MacEx is a one-time purchase with no account and no subscription, it runs on macOS 14 or later, and everything it does stays on your Mac. If you like working from the keyboard, it is the quickest way to spend less time looking for files and more time using them."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Mac keyboard shortcuts",
+      "url": "https://support.apple.com/102650"
+    },
+    {
+      "title": "Apple Support: Go directly to a specific folder on Mac",
+      "url": "https://support.apple.com/guide/mac-help/go-directly-to-a-specific-folder-on-mac-mchlp1236/mac"
+    },
+    {
+      "title": "Apple Support: View and edit files with Quick Look on Mac",
+      "url": "https://support.apple.com/guide/mac-help/view-and-edit-files-with-quick-look-mh14119/mac"
+    },
+    {
+      "title": "MacEx documentation: Keyboard shortcuts",
+      "url": "https://macex.app/docs/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "MacEx vs Windows File Explorer",
+      "url": "https://macex.app/compare/windows-file-explorer-mac/",
+      "note": "How Windows file habits map to the Mac, including cut and paste."
+    },
+    {
+      "title": "File search in MacEx",
+      "url": "https://macex.app/features/file-search/",
+      "note": "Find files by describing them, from the keyboard."
+    }
+  ]
+}

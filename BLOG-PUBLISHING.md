@@ -74,7 +74,8 @@ Content is plain text, with HTML escaped. Markdown is not interpreted.
 Slugs `assets`, `index`, `404`, `robots`, `sitemap`, `feed`, `llms`, and `page`
 are reserved. Newest publication dates appear first, with slugs breaking
 ties. Archive pages contain 12 posts; each article links to two other posts,
-preferring posts in the same category.
+preferring posts in the same category, and to the previous (older) and next
+(newer) article by date, so every post is reachable from every other.
 
 Changing a published slug changes its URL. If unavoidable, add a permanent
 redirect to the root `_redirects` file before publishing, for example
@@ -113,6 +114,7 @@ publishing contract. Publishing frequency alone does not guarantee rankings.
 
 | 2026-12-03 | `/features/file-management/` | Batch rename files in Finder using Replace Text, Add Text and Format; protect extensions and avoid system folders | `batch-rename-files-finder-mac` | GitHub blog generation, unit tests, generator consistency, root/blog sitemaps, SEO checks and diff check passed; Cloudflare production deployment succeeded and public canonical article returned HTTP 200 with BlogPosting schema verified |
 | 2026-12-05 | `/features/file-search/` | Find files in Finder by Kind, creation or modification date, and file size; combine Boolean rules and save a Smart Folder | `find-files-by-date-type-size-mac` | GitHub blog generator, unit tests, generator consistency, root/blog sitemap, SEO checks and diff check passed; production deployment verification pending |
+| 2026-12-12 | `/compare/windows-file-explorer-mac/` | Finder keyboard shortcuts cheat sheet grouped by task, with Windows File Explorer equivalents and the Command-C / Option-Command-V move | `finder-keyboard-shortcuts-mac` | Unit tests, generator check, sitemap, SEO and diff checks passed. Same release adds previous/next article links to every post |
 
 ## SEO topic clusters and editorial sequence (from 15 November 2026)
 

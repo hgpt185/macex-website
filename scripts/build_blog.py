@@ -172,7 +172,7 @@ def build(posts, output):
         page_description = ("Practical Mac tips, file organization ideas, and everyday workflows from MacEx. Find your files and build a calmer digital workspace."
                             if number == 1 else f"More practical Mac tips and file organization ideas from the MacEx Journal, page {number}.")
         (target / "index.html").write_text(page("The MacEx Journal — Mac Tips & File Organization" + title_suffix, page_description, path, content, schema))
-    for post in posts:
+    for index, post in enumerate(posts):
         url = BASE + "/" + post["slug"] + "/"
         toc = ''.join(f'<li><a href="#section-{i}">{escape(s["heading"])}</a></li>' for i, s in enumerate(post["sections"], 1))
         body = ''.join(f'<section id="section-{i}"><h2>{escape(s["heading"])}</h2>' + ''.join(f'<p>{escape(p)}</p>' for p in s["paragraphs"]) + '</section>' for i, s in enumerate(post["sections"], 1))
@@ -193,12 +193,21 @@ def build(posts, output):
         # Related stories: same category first, then the newest of the rest.
         others = [p for p in posts if p["slug"] != post["slug"]]
         related = ''.join(card(p) for p in sorted(others, key=lambda p: p["category"] != post["category"])[:2])
+        # Previous/next links chain every article to its neighbours by date, so
+        # crawlers and readers can walk the whole journal from any post.
+        newer = posts[index - 1] if index > 0 else None
+        older = posts[index + 1] if index + 1 < len(posts) else None
+        post_nav = '<nav class="post-nav wrap" aria-label="More articles">'
+        post_nav += (f'<a class="post-nav-older" rel="prev" href="/{escape(older["slug"])}/"><span>← Previous article</span>{escape(older["title"])}</a>' if older else '<span></span>')
+        post_nav += (f'<a class="post-nav-newer" rel="next" href="/{escape(newer["slug"])}/"><span>Next article →</span>{escape(newer["title"])}</a>' if newer else '<span></span>')
+        post_nav += '</nav>'
         content = f'''<article class="article wrap"><header class="article-head"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Journal</a><span aria-hidden="true">/</span><span>{escape(post['category'])}</span></nav>
           <p class="eyebrow">{escape(post['category'])}</p><h1>{escape(post['title'])}</h1><p class="article-deck">{escape(post['description'])}</p>
           <p class="byline">By MacEx <span>·</span> <time datetime="{post['date']}">{human_date(post['date'])}</time><span>·</span>{reading_time(post)} min read</p></header>
           <div class="article-layout"><aside class="toc"><p>IN THIS ARTICLE</p><ol>{toc}<li><a href="#sources">Further reading</a></li></ol></aside>
           <div class="prose"><p class="lead">{escape(post['intro'])}</p>{image_html}<div class="takeaways"><h2>The quick take</h2><ul>{takeaways}</ul></div>{body}<section id="sources"><h2>Further reading</h2><ul>{sources}</ul></section>{pages_html}
           <div class="article-cta"><h2>Find your files in plain words.</h2><p>Explore MacEx, a native file library for your Mac.</p><a class="button" href="https://macex.app/#mac-stage">Try the live demo <span aria-hidden="true">↗</span></a></div></div></div></article>
+          {post_nav}
           <section class="stories wrap" aria-labelledby="related-title"><div class="section-label"><h2 id="related-title">Keep exploring</h2><a href="/">All stories ↗</a></div><div class="post-grid related">{related}</div></section>'''
         schema = [{"@type": "BlogPosting", "@id": url + "#article", "headline": post["title"], "description": post["description"], "url": url, "mainEntityOfPage": url, "datePublished": post["date"], "dateModified": post.get("updated", post["date"]), "author": {"@type": "Organization", "name": "MacEx", "url": "https://macex.app/"}, "publisher": {"@id": "https://macex.app/#organization"}, "isPartOf": {"@id": BASE + "/#blog"}, "image": "https://macex.app/assets/og-image.png", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Journal", "item": BASE + "/"}, {"@type": "ListItem", "position": 2, "name": post["title"], "item": url}]}]
         target = output / post["slug"]
