@@ -125,6 +125,7 @@
     {"href": "/compare/", "title": "All comparisons", "small": "Every MacEx comparison, with prices side by side"},
     {"href": "/compare/commander-one/", "title": "MacEx vs Commander One", "small": "Free dual-pane app against MacEx"},
     {"href": "/compare/windows-file-explorer-mac/", "title": "File Explorer for Mac", "small": "Windows Explorer habits on a Mac"},
+    {"href": "/compare/everything-for-mac/", "title": "Everything for Mac", "small": "Find files the way Everything does on Windows"},
     {"href": "/compare/forklift/", "title": "MacEx vs ForkLift", "small": "The transfer specialist against MacEx"},
     {"href": "/compare/best-finder-alternatives-mac/", "title": "Best Finder alternatives", "small": "Ten Mac file managers compared"},
     {"href": "/compare/finder/", "title": "MacEx vs Finder", "small": "Twenty-five tasks, fairly compared"},

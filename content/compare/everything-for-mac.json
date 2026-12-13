@@ -1,0 +1,158 @@
+{
+  "slug": "everything-for-mac",
+  "title": "Everything for Mac? The Best Alternatives (2026)",
+  "og_title": "Everything for Mac? What to use instead",
+  "description": "Everything by voidtools is Windows-only. Mac apps that find files by name across the whole disk: Find Any File, ProFind, EasyFind, HoudahSpot, Spotlight and MacEx.",
+  "h1": "Everything for Mac: <em>the alternatives</em>",
+  "crumb": "Everything for Mac",
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "checked": "Facts checked on each developer’s site or App Store page that day.",
+  "answer": "<b>There is no Everything for Mac.</b> voidtools lists only Windows versions. The closest Mac apps search by name across the whole disk, hidden and system folders included, without waiting for Spotlight: <b>Find Any File</b> ([[$6]]) and <b>ProFind</b> ([[$6.99]], with a disk cache for fast repeat searches). <b>EasyFind</b> is free on the newest versions of macOS, and <b>HoudahSpot</b> ([[$39]]) adds power filters on top of Spotlight. <b>MacEx</b> answers a different question: when you don’t remember the name, describe the file (“pdfs from last week over 5 mb”) and it searches your personal folders, for $9.99 once.",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "heading": "At a glance: Everything-style search on a Mac",
+      "table": {
+        "class": "data",
+        "corner": "App",
+        "columns": ["Price", "How it searches", "Best for"],
+        "highlight": "MacEx",
+        "rows": [
+          ["Find Any File", "[[$6]] shareware; try before buying", "Reads folders on any disk, including network and external volumes, without the Spotlight index", "Name, date and size searches anywhere, even System and Library folders"],
+          ["ProFind", "Free download; full version [[$6.99]] after a 14-day trial", "Reads the disk; an optional cache of names, sizes and dates speeds up later searches", "The closest feel to Everything, network disks included"],
+          ["EasyFind 6", "Free", "Reads the folders you point it to, without an index", "A free search that ignores Spotlight’s gaps ([[macOS 15]] or later)"],
+          ["HoudahSpot 6", "[[$39]]; free trial", "Builds on the Spotlight index", "Complex searches with many criteria and content matches"],
+          ["Spotlight and Finder", "Built in", "Spotlight’s index of names and contents", "Quick name and content searches in indexed folders"],
+          ["MacEx", "$9.99 once", "Its own library of your personal folders, plus Spotlight for file contents", "Finding a file by describing it when you don’t know the name"]
+        ],
+        "note": "Prices in US dollars for one user, from each developer’s site or the Mac App Store on December 13, 2026."
+      }
+    },
+    {
+      "id": "features",
+      "heading": "Everything’s strengths, and where to find them on a Mac",
+      "intro": "The left column lists what people usually use Everything for. Everything itself indexes only file and folder names, builds its database in a few seconds and keeps NTFS drives current from the USN Journal (voidtools FAQ). Macs use Apple’s APFS instead of NTFS, so Mac apps either use Spotlight’s index or read folders directly.",
+      "table": {
+        "class": "vs4",
+        "corner": "What you want",
+        "columns": ["MacEx", "Find Any File, ProFind, EasyFind", "Spotlight and Finder"],
+        "rows": [
+          ["Find a file by part of its name", {"tag": "yes", "text": "Words that aren’t a type, date, size or source match file names and tags."}, {"tag": "yes", "text": "All three."}, "Spotlight (<kbd>⌘</kbd><kbd>Space</kbd>) or Finder (<kbd>⌘</kbd><kbd>F</kbd>)."],
+          ["Search the whole disk, system folders included", {"tag": "no", "text": "Your personal folders, installed apps and up to eight folders you add. Hidden files are left out."}, {"tag": "yes", "text": "Find Any File and ProFind search hidden folders and packages."}, "Only what Spotlight indexes; some folders are excluded."],
+          ["Filter by size and date", {"tag": "yes", "text": "Typed in plain words: <code>zips bigger than 1gb older than 6 months</code>."}, {"tag": "yes", "text": "All three."}, "Finder’s Find window, criterion by criterion."],
+          ["Search inside documents", {"tag": "part", "text": "<code>containing …</code> uses Spotlight’s index of file contents."}, {"tag": "part", "text": "EasyFind reads contents directly; ProFind can add Spotlight metadata searches."}, "Spotlight indexes the contents of many file types."],
+          ["Find words inside screenshots and scanned PDFs", {"tag": "yes", "text": "Text Search reads images and PDFs on your Mac, once you turn it on."}, {"tag": "part", "text": "ProFind offers optional text recognition (OCR) for images and scanned files."}, "Live Text lets you copy text from an image you open, one image at a time."],
+          ["Find a download by the website it came from", {"tag": "yes", "text": "<code>pdfs from gmail</code>, or <kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd> for downloads grouped by site."}, {"tag": "no", "text": "Not offered as a search."}, "Get Info shows a file’s “Where from” line, one file at a time."],
+          ["Network and external drives", {"tag": "part", "text": "Folders you add to the library."}, {"tag": "yes", "text": "Find Any File and ProFind search any disk; ProFind can cache disconnected ones."}, "Drives that Spotlight indexes."],
+          ["Open search from any app", {"tag": "yes", "text": "Quick Search, <kbd>⇧</kbd><kbd>⌘</kbd><kbd>Space</kbd>."}, {"tag": "part", "text": "EasyFind 6 has a menu bar shortcut."}, "<kbd>⌘</kbd><kbd>Space</kbd>."]
+        ]
+      }
+    },
+    {
+      "id": "where-they-win",
+      "heading": "Where a disk search app is the better choice",
+      "html": [
+        "<p><b>Searching everything on the disk.</b> If you came from Everything because you want every file on the drive, system folders, app bundles and hidden files included, Find Any File and ProFind do that. MacEx deliberately searches a library of your own folders, up to 20,000 files.</p>",
+        "<p><b>Network shares and backup drives.</b> Find Any File and ProFind search network and external volumes directly, and ProFind can keep a cache so a disconnected disk is still searchable.</p>",
+        "<p><b>Price.</b> EasyFind is free and Spotlight is built in. Find Any File and ProFind cost less than MacEx.</p>",
+        "<p><b>Heavy-duty queries.</b> HoudahSpot builds detailed searches with many criteria on top of Spotlight. It needs Spotlight indexing to be on.</p>"
+      ]
+    },
+    {
+      "id": "where-macex-wins",
+      "heading": "Where MacEx is the better choice",
+      "html": [
+        "<p><b>When you don’t know the name.</b> Everything and the apps above are at their best when you remember part of the file name. MacEx starts from what you do remember: the kind of file, roughly when, how big and where it came from. It turns <code>videos from my iphone in august</code> into filters you can see and edit. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
+        "<p><b>Screenshots and scans.</b> With Text Search on, MacEx reads the words in your images and PDFs on your Mac, so <code>screenshots with wifi password</code> can find a file named <code>Screenshot 2026-03-02 at 10.14.27.png</code>.</p>",
+        "<p><b>It is also a file manager.</b> Open what you found in folders with one or two panes, batch rename it, tag it, zip it or move it, and free up space with a review step before anything goes to Trash. <a href=\"/features/\">Everything MacEx can do</a>.</p>"
+      ]
+    },
+    {
+      "id": "price",
+      "heading": "What each costs",
+      "intro": "List prices for one user, checked on the date above.",
+      "table": {
+        "class": "data",
+        "corner": "App",
+        "columns": ["Price", "Trial"],
+        "highlight": "MacEx",
+        "rows": [
+          ["Spotlight and Finder", "Free, part of macOS", "Not needed"],
+          ["EasyFind 6", "Free", "Not needed"],
+          ["Find Any File", "[[$6]] from the developer, or on the Mac App Store", "Shareware: try it first from the developer’s site"],
+          ["ProFind", "[[$6.99]] in-app purchase", "14 days"],
+          ["MacEx", "$9.99 once (launch price; regular $19.98)", "No trial; the in-browser demo shows how search reads a sentence"],
+          ["HoudahSpot 6", "[[$39]]", "Free trial"]
+        ]
+      }
+    },
+    {
+      "id": "switching",
+      "heading": "Moving from Everything on Windows to a Mac",
+      "html": [
+        "<ul><li><b>Quick name search:</b> <kbd>⌘</kbd><kbd>Space</kbd> opens Spotlight. In MacEx, <kbd>⇧</kbd><kbd>⌘</kbd><kbd>Space</kbd> opens Quick Search from any app.</li><li><b>Search with filters:</b> in Finder press <kbd>⌘</kbd><kbd>F</kbd>, choose This Mac and add criteria. In MacEx, type them: <code>pdfs from last week over 5 mb</code>.</li><li><b>From the command line:</b> <code>mdfind -name report</code> searches Spotlight’s index by name in Terminal.</li><li><b>A file Spotlight won’t find:</b> check whether its folder is excluded in Spotlight’s settings. See <a href=\"/blog/spotlight-not-finding-files-mac/\">Spotlight not finding files</a>.</li></ul>",
+        "<p>You can also run the Windows version of Everything inside a Windows virtual machine, but it is built around Windows drives, so a native Mac app is simpler. Moving from Windows in general? See <a href=\"/compare/windows-file-explorer-mac/\">File Explorer for Mac</a> and <a href=\"/compare/total-commander-mac/\">Total Commander for Mac</a>.</p>"
+      ]
+    }
+  ],
+  "verdict": {
+    "heading": "Verdict: what to use instead of Everything on a Mac",
+    "items": [
+      "<b>Choose Find Any File or ProFind</b> if you want Everything’s job on a Mac: any file on any disk by name, hidden and system files included, for a few dollars.",
+      "<b>Choose EasyFind</b> if you want a free search that doesn’t depend on Spotlight and you run macOS 15 or later.",
+      "<b>Choose HoudahSpot</b> if Spotlight already indexes what you need and you want complex saved searches.",
+      "<b>Choose MacEx</b> if your problem is files you can’t name: describe them, search the words inside screenshots, and manage and clean up what you find, for $9.99 once."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is there an Everything search app for Mac?",
+      "a": "No. voidtools makes Everything for Windows only. On a Mac, Find Any File and ProFind are the closest: they find files by name anywhere on the disk without relying on Spotlight."
+    },
+    {
+      "q": "What is the closest alternative to Everything on a Mac?",
+      "a": "ProFind and Find Any File. Both search every folder on a disk, including hidden folders and app packages, and work on external and network drives. ProFind can also cache disk contents so repeat searches are fast."
+    },
+    {
+      "q": "Is there a free Everything alternative for Mac?",
+      "a": "Yes. EasyFind from DEVONtechnologies is free and searches folders directly instead of using an index; version 6 needs macOS 15 or later. Spotlight and Finder search are built into every Mac."
+    },
+    {
+      "q": "Can I run Everything on a Mac?",
+      "a": "Only the Windows version, inside a Windows virtual machine. There is no native macOS version, and a Mac search app is simpler for searching your Mac’s own disks."
+    },
+    {
+      "q": "Why doesn’t Spotlight find all my files?",
+      "a": "Spotlight only returns what it has indexed. Folders on its privacy list are left out, so are folders it usually skips such as System and Library, and a damaged index can miss files until it is rebuilt. Apps such as Find Any File read the folders directly instead."
+    },
+    {
+      "q": "Does MacEx search the whole disk like Everything?",
+      "a": "No. MacEx searches a library of your personal folders, installed apps and up to eight folders you add, up to 20,000 files, and leaves hidden files out. For system folders, use Spotlight, the mdfind command or a disk search app."
+    },
+    {
+      "q": "Can MacEx find a file if I don’t remember its name?",
+      "a": "Yes. Describe it, for example “pdfs from last week over 5 mb” or “zips from github”, and MacEx turns your words into type, date, size and source filters you can see and edit. With Text Search on, it also matches words inside screenshots and scanned PDFs."
+    }
+  ],
+  "sources": [
+    {"title": "Everything FAQ: supported Windows versions and how indexing works (voidtools)", "url": "https://www.voidtools.com/faq/"},
+    {"title": "Find Any File (Thomas Tempelmann)", "url": "https://apps.tempel.org/FindAnyFile/"},
+    {"title": "ProFind on the Mac App Store (Ross Tulloch)", "url": "https://apps.apple.com/us/app/profind/id1441703569?mt=12"},
+    {"title": "EasyFind 6.0 release (DEVONtechnologies)", "url": "https://www.devontechnologies.com/blog/20261125-easyfind-6-0"},
+    {"title": "HoudahSpot 6 (Houdah Software)", "url": "https://www.houdah.com/houdahSpot/"},
+    {"title": "Search with Spotlight on Mac (Apple Support)", "url": "https://support.apple.com/guide/mac-help/find-what-you-need-with-spotlight-mchlp1008/mac"},
+    {"title": "Spotlight settings on Mac (Apple Support)", "url": "https://support.apple.com/guide/mac-help/spotlight-settings-on-mac-mchl54d95e8a/mac"}
+  ],
+  "related": [
+    {"href": "/compare/", "title": "All comparisons", "small": "Every MacEx comparison, with prices side by side"},
+    {"href": "/compare/windows-file-explorer-mac/", "title": "File Explorer for Mac", "small": "Windows Explorer habits on a Mac"},
+    {"href": "/compare/total-commander-mac/", "title": "Total Commander for Mac", "small": "There isn’t one. What to use instead"},
+    {"href": "/compare/finder/", "title": "MacEx vs Finder", "small": "Twenty-five tasks, fairly compared"},
+    {"href": "/compare/best-finder-alternatives-mac/", "title": "Best Finder alternatives", "small": "Ten Mac file managers compared"},
+    {"href": "/features/file-search/", "title": "Find files by describing them", "small": "How MacEx search reads a sentence"},
+    {"href": "/blog/spotlight-not-finding-files-mac/", "title": "Spotlight not finding files", "small": "What to check first"},
+    {"href": "/blog/find-files-on-mac-without-filename/", "title": "Find files without the file name", "small": "Built-in Mac search techniques"},
+    {"href": "/blog/find-files-by-date-type-size-mac/", "title": "Find files by date, type and size", "small": "Finder’s search filters, step by step"}
+  ]
+}

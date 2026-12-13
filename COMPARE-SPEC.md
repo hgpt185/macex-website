@@ -27,9 +27,14 @@ the first, so extend the existing page instead.
 | dorian file explorer mac, dorian vs | `compare/dorian/` |
 | total commander mac, total commander mac alternative | `compare/total-commander-mac/` |
 | file explorer for mac like windows, windows explorer for mac | `compare/windows-file-explorer-mac/` |
+| everything for mac, everything search alternative mac, voidtools everything mac | `compare/everything-for-mac/` |
 
 Cosmil and Dorian were added on 2026-12-04 because Bing’s AI answer for "best finder alternative
 for mac 2026" named both; Google autocomplete could not be checked that day.
+
+Everything for Mac was added on 2026-12-13: AlternativeTo has a Mac alternatives page for
+Everything, the voidtools forum has repeated "Everything on Mac" threads, and several Mac App Store
+apps use the name, so Windows switchers search for it. No volume data was available.
 
 The homepage targets the head term "Finder alternative for Mac" in its title and `<h1>`.
 

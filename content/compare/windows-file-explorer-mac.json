@@ -126,6 +126,7 @@
     {"href": "/compare/", "title": "All comparisons", "small": "Every MacEx comparison, with prices side by side"},
     {"href": "/compare/finder/", "title": "MacEx vs Finder", "small": "Twenty-five tasks, fairly compared"},
     {"href": "/compare/total-commander-mac/", "title": "Total Commander for Mac", "small": "What to use instead on a Mac"},
+    {"href": "/compare/everything-for-mac/", "title": "Everything for Mac", "small": "Find files the way Everything does on Windows"},
     {"href": "/compare/qspace/", "title": "MacEx vs QSpace", "small": "Layouts and extensions against one price"},
     {"href": "/compare/best-finder-alternatives-mac/", "title": "Best Finder alternatives", "small": "Ten Mac file managers compared"},
     {"href": "/features/file-management/", "title": "Split View and batch rename", "small": "Everyday file management in MacEx"},

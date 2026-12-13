@@ -47,6 +47,7 @@ Not supported (as of version 0.8.12): tabs, multiple windows, column view, built
 - [MacEx vs Dorian](https://macex.app/compare/dorian/): Dorian is a free beta for Mac and Windows with tabs, grid layouts and rich previews; MacEx adds search by description, SFTP and SMB, and cleanup
 - [Total Commander for Mac](https://macex.app/compare/total-commander-mac/): there is no Mac version; Double Commander, Commander One, Nimble Commander and MacEx compared
 - [File Explorer for Mac](https://macex.app/compare/windows-file-explorer-mac/): Windows Explorer tasks mapped to Finder shortcuts and MacEx
+- [Everything for Mac](https://macex.app/compare/everything-for-mac/): Everything (voidtools) is Windows-only; Find Any File, ProFind, EasyFind, HoudahSpot, Spotlight and MacEx compared for finding files on a Mac, and what MacEx search does not cover (whole-disk and hidden files)
 - [Find files on Mac by describing them](https://macex.app/features/file-search/): how plain-language search, text search in images and PDFs, and download sources work, and what search can't do
 - [Free up storage on Mac](https://macex.app/features/storage-management/): what Free Up Space lists, how each group is defined, and how cleanup stays reversible
 - [Find duplicate files on Mac](https://macex.app/guides/find-duplicate-files-mac/): how to find and remove duplicates safely
