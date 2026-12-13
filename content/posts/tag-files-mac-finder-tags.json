@@ -1,0 +1,105 @@
+{
+  "slug": "tag-files-mac-finder-tags",
+  "title": "How to Tag Files on Mac: The Complete Finder Tags Guide",
+  "description": "Tag files on a Mac in Finder: add, remove and rename tags, use the Control-1 to 7 shortcuts, find tagged files fast, and tag many files at once with MacEx.",
+  "date": "2026-12-13",
+  "category": "Finder tips",
+  "art": "folders",
+  "intro": "To tag a file on a Mac, select it in Finder, Control-click it and choose a colored tag, or choose Tags to type a new one. The tag then appears in the Finder sidebar, where one click lists every file that carries it, whatever folder it is in. This guide, checked against Apple's macOS user guide in December 2026, covers every way to add, remove, rename and find tags, the Control-number keyboard shortcuts most people never discover, and how to tag a large batch of files quickly with MacEx.",
+  "takeaways": [
+    "Control-click a file in Finder and pick a color, or choose Tags to add a custom tag; the Tag button in the Finder toolbar does the same.",
+    "You can tag a document while you save it: click the Tags field in the Save dialog.",
+    "Control-1 to Control-7 add or remove your favorite tags on the selected file, and Control-0 removes all of its tags.",
+    "Click a tag in the Finder sidebar, or type its name in the search field, to see every file that carries it.",
+    "Manage tag names, colors, the sidebar list and up to seven favorite tags in Finder > Settings > Tags.",
+    "MacEx shows the same Finder tags in its sidebar and tags many selected files at once from the right-click menu."
+  ],
+  "sections": [
+    {
+      "heading": "What Finder tags are, and why they beat extra folders",
+      "paragraphs": [
+        "A tag is a label you attach to a file or folder. Unlike a folder, it does not move anything: a contract can stay in Documents, its signed PDF in Downloads and the invoice on the Desktop, and all three can carry the same Client A tag. A file can carry several tags at once, so the same invoice can also be tagged Taxes 2026.",
+        "Apple notes that tags work with all your files and folders, whether they are stored on your Mac or in iCloud Drive. Tags come with seven colors (red, orange, yellow, green, blue, purple and gray), and you can create as many named tags as you like, with or without a color."
+      ]
+    },
+    {
+      "heading": "How to tag a file in Finder",
+      "paragraphs": [
+        "Select one or more files on the desktop or in a Finder window. Open the File menu, or Control-click (right-click) the selection, then click one of the colors above Tags to apply that tag. Choose Tags instead to open a field where you can pick any existing tag or type a new name and press Return.",
+        "In a Finder window you can also click the Tag button in the toolbar, which opens the same field. Selecting several files first tags them all in one go. To tag a document you are working on, hold the pointer to the right of the document's title in its window, click the Down arrow and click in the Tags field. When you save a new document, the Save dialog has its own Tags field, which is the easiest habit to build: name it, tag it, save it."
+      ]
+    },
+    {
+      "heading": "Keyboard shortcuts for tags: Control-1 to Control-7",
+      "paragraphs": [
+        "Finder has a fast shortcut that Apple documents but few people use. Select a file and press Control-1 through Control-7 to add one of your favorite tags. Press the same shortcut again to remove that tag. Control-0 (zero) removes all tags from the selected file.",
+        "The numbers follow the order of your Favorite Tags, the up to seven tags shown in the shortcut menu when you Control-click a file. To change which tags those are, open Finder > Settings > Tags and drag a tag onto one in the Favorite Tags area at the bottom of the window. Drag a tag out of that area to remove it from the menu."
+      ]
+    },
+    {
+      "heading": "How to find tagged files",
+      "paragraphs": [
+        "The fastest way is the Finder sidebar: click a tag under Tags to see every file and folder with that tag, across your Mac. You can also type a tag's name or color in the Finder search field and choose the tag from the suggestions that appear.",
+        "Inside any folder, click the Group button in the toolbar and choose Tags to group items by tag. To sort instead, choose View > Show View Options and set Sort By to Tags. In List view, Control-click a column heading, turn on Tags, then click the Tags column to sort by it. Tags also work as a criterion in a Finder Smart Folder, so a saved search can always list the files tagged, say, To review."
+      ]
+    },
+    {
+      "heading": "Rename, recolor, hide or delete a tag",
+      "paragraphs": [
+        "Open Finder > Settings (Finder > Preferences on older macOS) and click Tags. Select the checkbox next to a tag to show it in the sidebar, or clear it to hide it. Click the color next to a tag to change its color. Click a tag, then click its name to rename it. Click the Add button to create a tag.",
+        "To remove a tag from one file, select the file, open Tags from the File menu or toolbar, select the tag and press Delete. To delete a tag from your Mac altogether, select it in Finder > Settings > Tags, click the Remove button and then click Delete Tag. That removes the tag, not the files."
+      ]
+    },
+    {
+      "heading": "A simple tagging system that lasts",
+      "paragraphs": [
+        "Tags fail when there are too many of them. Start with a handful that answer a question folders cannot: status (To review, Waiting, Done), project or client names that cut across folders, and one-off collections such as Taxes 2026. Keep one spelling per idea, so To review does not compete with Needs review.",
+        "Use colors for the two or three tags you check most and make them your favorites, so Control-1 and Control-2 cover your daily work. Then pin those tags in the sidebar and let folders keep doing what they are good at: giving every file one home."
+      ]
+    },
+    {
+      "heading": "Tag files faster with MacEx",
+      "paragraphs": [
+        "MacEx is a Mac file manager built around a file library, and it uses the same Finder tags, in both directions: tags you add in Finder appear in the MacEx sidebar, and tags you add in MacEx show up in Finder. Nothing is locked into a separate database.",
+        "To tag a batch, select as many files as you like, right-click and choose Tags to add or remove a tag on all of them at once. Press Command-I to open the Inspector and type tags there, next to the file's size, dates, source website and recognized text. Click any tag in the MacEx sidebar to list every file that carries it.",
+        "Because MacEx also sorts your whole library by kind, you can open Documents or Images, narrow the list with a plain-language search such as pdfs from last week over 5 mb, select the results and tag them together, for example tagging every receipt for a tax return Taxes 2026. For a project that needs more than a label, a Workspace collects files from different folders on one sidebar page without moving them.",
+        "MacEx runs on macOS 14 or later, on Apple silicon and Intel. It is a one-time purchase of $9.99, with no account and no subscription, and you can try the live demo on macex.app before you buy. If you tag files regularly, it is the quickest way to keep those tags useful."
+      ]
+    },
+    {
+      "heading": "Frequently asked questions",
+      "paragraphs": [
+        "Do Finder tags sync to my other Macs? Apple says tags work with files stored on your Mac and in iCloud Drive, so files you keep in iCloud Drive carry their tags with them.",
+        "Can a file have more than one tag? Yes. Apple's guide says you can add multiple tags to any file or folder.",
+        "Why don't I see the Tags section in the sidebar? Open Finder > Settings > Sidebar and make sure Recent Tags is selected, then choose which tags appear in Finder > Settings > Tags.",
+        "Does deleting a tag delete my files? No. Deleting a tag removes the label from your Mac; the files stay where they are."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Use tags to organize files on Mac",
+      "url": "https://support.apple.com/guide/mac-help/mchlp15236/mac"
+    },
+    {
+      "title": "MacEx documentation: Tags and workspaces",
+      "url": "https://macex.app/docs/"
+    },
+    {
+      "title": "MacEx features: Finder tags",
+      "url": "https://macex.app/features/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "MacEx automation: tags and workspaces",
+      "url": "https://macex.app/features/automation/",
+      "note": "Finder tags in both directions, batch tagging and project workspaces."
+    },
+    {
+      "title": "File management in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "Split View, batch rename, zip and tags in one window."
+    }
+  ]
+}
