@@ -8,7 +8,7 @@
   "published": "2026-12-13",
   "updated": "2026-12-13",
   "checked": "Facts checked on each developer’s site or App Store page that day.",
-  "answer": "<b>There is no Everything for Mac.</b> voidtools lists only Windows versions. The closest Mac apps search by name across the whole disk, hidden and system folders included, without waiting for Spotlight: <b>Find Any File</b> ([[$6]]) and <b>ProFind</b> ([[$6.99]], with a disk cache for fast repeat searches). <b>EasyFind</b> is free on the newest versions of macOS, and <b>HoudahSpot</b> ([[$39]]) adds power filters on top of Spotlight. <b>MacEx</b> answers a different question: when you don’t remember the name, describe the file (“pdfs from last week over 5 mb”) and it searches your personal folders, for $9.99 once.",
+  "answer": "<b>There is no Everything for Mac.</b> voidtools lists only Windows versions. The closest Mac apps search by name across the whole disk, hidden and system folders included, without waiting for Spotlight: <b>Find Any File</b> ([[$6]]) and <b>ProFind</b> ([[$6.99]], with a disk cache for fast repeat searches). <b>EasyFind</b> is free (macOS 15 or later), and <b>HoudahSpot</b> ([[$39]]) adds power filters on top of Spotlight. <b>MacEx</b> answers a different question: when you don’t remember the name, describe the file (“pdfs from last week over 5 mb”) and it searches your personal folders, for $9.99 once.",
   "sections": [
     {
       "id": "at-a-glance",
