@@ -1051,3 +1051,25 @@ body.fs-lock{overflow:hidden}
 
 /* Product Hunt badge in the footer, under Ask AI */
 .ph-badge{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:7px 16px 7px 8px;border-radius:12px;color:var(--ink-2);background:#fff;box-shadow:0 0 0 1px #e1e7f0 inset;text-decoration:none;transition:transform .2s var(--ease),box-shadow .2s}.ph-badge:hover{transform:translateY(-1px);box-shadow:0 0 0 1px #c3d2e8 inset,0 8px 16px -10px #1b2b4a55}.ph-badge span{display:flex;flex-direction:column;line-height:1.1}.ph-badge small{font-size:9px;font-weight:700;letter-spacing:.08em;color:var(--soft)}.ph-badge b{font-size:17px;font-weight:700}
+
+/* ---------- Hero trust row: "Notarized by Apple" badge beside the owners count ---------- */
+.hero-trust{position:relative;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 20px;margin:22px auto 0;animation:fade-up .9s .65s var(--ease) both}
+.hero-trust .owners{margin:0;animation:none}
+.notarized{display:inline-flex;align-items:center;gap:10px;padding:4px 15px 4px 4px;border-radius:12px;background:#f1f2f4;box-shadow:0 0 0 1px #e4e6ea inset;color:#1c1c1e;font-size:14px;font-weight:600;line-height:1;letter-spacing:-.005em;white-space:nowrap}
+.notarized-icon{display:grid;place-items:center;width:28px;height:28px;border-radius:8.5px;background:#1c1c1e;color:#fff}
+.notarized-icon .ico{width:18px;height:18px;stroke-width:1.7}
+
+/* first screen: keep the search box and its "Understood as" chips inside the window */
+@media (min-width:701px){
+  .hero-title{font-size:clamp(46px,min(7.6vw,9.4svh),104px)}
+  .hero-trust{margin-top:clamp(10px,2.2svh,22px)}
+  .hero-facts{margin-top:clamp(8px,1.5svh,16px)}
+  .hero-stage{min-height:220px}
+  .mascot-wrap,.rings i{top:calc(50% - 56px)}
+  .hero-search{bottom:clamp(4px,1.6svh,16px)}
+  .hs-chips{margin-top:clamp(6px,1.2svh,12px)}
+}
+@media (min-width:701px) and (max-height:820px){
+  .hero-copy{font-size:16px;line-height:1.5}
+  .hs-field{padding-block:12px}
+}

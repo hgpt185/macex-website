@@ -329,7 +329,8 @@ function initHero() {
   })();
 
   // Shrink the mascot, rings and cards with the stage so the first screen fits the window
-  const fitStage = () => stage.style.setProperty('--k', clamp(stage.clientHeight / 480, .55, 1).toFixed(3));
+  // the mascot gets the room above the search box (about 112px), so a short window still shows the "Understood as" chips
+  const fitStage = () => { const h = stage.clientHeight; stage.style.setProperty('--k', clamp(Math.min(h / 480, (h - 112) / 280), .4, 1).toFixed(3)); };
   if ('ResizeObserver' in window) new ResizeObserver(fitStage).observe(stage); fitStage();
 
   // Gentle parallax
