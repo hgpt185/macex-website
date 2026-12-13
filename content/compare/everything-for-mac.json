@@ -147,7 +147,7 @@
   "related": [
     {"href": "/compare/", "title": "All comparisons", "small": "Every MacEx comparison, with prices side by side"},
     {"href": "/compare/windows-file-explorer-mac/", "title": "File Explorer for Mac", "small": "Windows Explorer habits on a Mac"},
-    {"href": "/compare/total-commander-mac/", "title": "Total Commander for Mac", "small": "There isn’t one. What to use instead"},
+    {"href": "/compare/total-commander-mac/", "title": "Total Commander for Mac", "small": "Two panes, F5 and F6 in MacEx"},
     {"href": "/compare/finder/", "title": "MacEx vs Finder", "small": "Twenty-five tasks, fairly compared"},
     {"href": "/compare/best-finder-alternatives-mac/", "title": "Best Finder alternatives", "small": "Ten Mac file managers compared"},
     {"href": "/features/file-search/", "title": "Find files by describing them", "small": "How MacEx search reads a sentence"},

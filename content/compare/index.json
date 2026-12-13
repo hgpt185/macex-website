@@ -77,7 +77,7 @@
         {"href": "/compare/marta/", "title": "MacEx vs Marta", "small": "Free keyboard-first beta against MacEx"},
         {"href": "/compare/cosmil/", "title": "MacEx vs Cosmil", "small": "Many panes and servers, or search, renaming and cleanup"},
         {"href": "/compare/dorian/", "title": "MacEx vs Dorian", "small": "A free beta with tabs and grids against MacEx"},
-        {"href": "/compare/total-commander-mac/", "title": "Total Commander for Mac", "small": "There isn’t one. What to use instead"},
+        {"href": "/compare/total-commander-mac/", "title": "Total Commander for Mac", "small": "Two panes, F5 and F6 in MacEx"},
         {"href": "/compare/everything-for-mac/", "title": "Everything for Mac", "small": "Windows’ instant file search has no Mac version. What to use instead"},
         {"href": "/compare/windows-file-explorer-mac/", "title": "File Explorer for Mac", "small": "Windows Explorer habits, keys and apps on macOS"}
       ]

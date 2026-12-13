@@ -59,7 +59,7 @@
       "html": [
         "<p><b>Free to start.</b> Two panels, unlimited tabs, custom hotkeys, regex and content search, a hex viewer and root access cost nothing.</p>",
         "<p><b>Servers, clouds and devices (PRO).</b> FTP, SFTP, FTPS, WebDAV, Dropbox, Google Drive, OneDrive, Amazon S3 and others, plus mounting iPhone, Android and MTP devices and a terminal emulator. MacEx has SFTP and SMB only.</p>",
-        "<p><b>Total Commander habits.</b> If you came from Total Commander on Windows, Commander One will feel familiar; Eltima says Total Commander’s author approved it as “Total Commander for Mac”. See <a href=\"/compare/total-commander-mac/\">Total Commander for Mac: the alternatives</a>.</p>"
+        "<p><b>Total Commander habits.</b> If you came from Total Commander on Windows, Commander One will feel familiar; Eltima says Total Commander’s author approved it as “Total Commander for Mac”. See <a href=\"/compare/total-commander-mac/\">Total Commander for Mac</a>.</p>"
       ]
     },
     {
@@ -119,7 +119,7 @@
   "related": [
     {"href": "/compare/", "title": "All comparisons", "small": "Every MacEx comparison, with prices side by side"},
     {"href": "/compare/marta/", "title": "MacEx vs Marta", "small": "A free, keyboard-first file manager"},
-    {"href": "/compare/total-commander-mac/", "title": "Total Commander for Mac", "small": "What to use instead on a Mac"},
+    {"href": "/compare/total-commander-mac/", "title": "Total Commander for Mac", "small": "Two panes, F5 and F6 in MacEx"},
     {"href": "/compare/best-finder-alternatives-mac/", "title": "Best Finder alternatives", "small": "Ten Mac file managers compared"},
     {"href": "/compare/forklift/", "title": "MacEx vs ForkLift", "small": "The transfer specialist against MacEx"},
     {"href": "/compare/path-finder/", "title": "MacEx vs Path Finder", "small": "A Path Finder alternative without a subscription"},

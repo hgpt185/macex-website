@@ -55,6 +55,23 @@ The homepage targets the head term "Finder alternative for Mac" in its title and
    - `related`: at least eight internal links (hub, other comparisons, feature pages, guides).
 4. Links: the page links to the hub, at least two other comparison pages and at least two feature pages.
 
+## Landing page (`"layout": "landing"`)
+
+For a search that names an app with no Mac version, such as "total commander mac". The visitor
+wants a Mac app that works that way, so the page sells MacEx and doesn't rank other apps. Used by
+`compare/total-commander-mac/`; styles and the playable demo are in `landing.css` and `landing.js`.
+
+1. Hero: the search in the `<h1>`, one short lead (class `answer`) that says the named app is not on
+   the Mac, the buy button with the price, and the playable Split View.
+2. `keys`: what people did in the named app, and the MacEx key for it. Only things MacEx really does.
+3. `more`: three feature cards with real screenshots, each linking to a feature page.
+4. `pricing`: the same ticket as the homepage, wired by `config.js`.
+5. `faq`: at least six questions. One must be "What is different from …?" and name what MacEx leaves
+   out, so nobody buys it for a feature it doesn't have. The generator checks this.
+6. `related`: at least four links, then a line saying MacEx is not connected to the named app's maker.
+
+Keep it short. Never say or imply that MacEx is the named app or is made by its developer.
+
 ## Hub (`compare/`)
 
 Short answer, a guide to choosing (`choose`), the original data table (`data`), every

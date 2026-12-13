@@ -45,7 +45,7 @@ Not supported (as of version 0.8.12): tabs, multiple windows, column view, built
 - [MacEx vs Marta](https://macex.app/compare/marta/): free keyboard-first beta with Lua plugins against MacEx
 - [MacEx vs Cosmil](https://macex.app/compare/cosmil/): Cosmil is stronger for multi-pane layouts and servers (SFTP, FTP, FTPS, SMB, WebDAV); MacEx for search, batch rename and cleanup
 - [MacEx vs Dorian](https://macex.app/compare/dorian/): Dorian is a free beta for Mac and Windows with tabs, grid layouts and rich previews; MacEx adds search by description, SFTP and SMB, and cleanup
-- [Total Commander for Mac](https://macex.app/compare/total-commander-mac/): there is no Mac version; Double Commander, Commander One, Nimble Commander and MacEx compared
+- [Total Commander for Mac](https://macex.app/compare/total-commander-mac/): Total Commander is Windows only; how MacEx gives Mac users two panes, F5 copy, F6 move and batch rename, and what it leaves out
 - [File Explorer for Mac](https://macex.app/compare/windows-file-explorer-mac/): Windows Explorer tasks mapped to Finder shortcuts and MacEx
 - [Everything for Mac](https://macex.app/compare/everything-for-mac/): Everything (voidtools) is Windows-only; Find Any File, ProFind, EasyFind, HoudahSpot, Spotlight and MacEx compared for finding files on a Mac, and what MacEx search does not cover (whole-disk and hidden files)
 - [Find files on Mac by describing them](https://macex.app/features/file-search/): how plain-language search, text search in images and PDFs, and download sources work, and what search can't do
