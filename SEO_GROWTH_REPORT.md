@@ -377,9 +377,9 @@ Baseline read before any further content change, so later changes can be compare
 | All Google web search, for comparison | Search Console, Performance (16 months) | 5.35k impressions, 32 clicks, average position 19.3 |
 | Google AI share | Search Console, Insights | Not shown for this property yet |
 | AI assistant visits | Umami, Overview, Sources, Channels, LLM (ChatGPT, Claude, Copilot, Gemini, Meta AI, Perplexity) | 2 visitors (last 90 days) |
-| ChatGPT | chatgpt.com/business-hub | Not claimed yet |
-| Copilot citations and competitor gaps | Bing Webmaster Tools, AI Performance, and its Topics Portfolio, Opportunity Queries | Not read yet |
-| Copilot share | Microsoft Clarity, AI Visibility, Citations | No project yet |
+| ChatGPT mentions that link to the site | chatgpt.com/business-hub | No data yet (claimed 14 December, profile is a draft) |
+| Copilot citations and competitor gaps | Bing Webmaster Tools, AI Performance, and its Topics Portfolio, Opportunity Queries | 0 citations (14 Nov to 12 Dec); Topics Portfolio not shown yet |
+| Copilot share | Microsoft Clarity, AI Visibility, Citations | Locked: the project exists, but Clarity asks for its tracking script first |
 
 Pages with the most Google AI impressions:
 
@@ -393,5 +393,6 @@ Pages with the most Google AI impressions:
 
 How to keep it going:
 
-- Umami does the job of a GA4 AI channel. Do not add GA4 or the Clarity tracking script: the about page says the website's analytics use no cookies. Clarity can verify the domain through Search Console or Bing Webmaster Tools instead of its script.
+- Umami does the job of a GA4 AI channel. Do not add GA4 or the Clarity tracking script: the about page says the website's analytics use no cookies. Clarity's blog says a domain can be verified through Search Console or Bing Webmaster Tools, but on 14 December a new project offered no such option. Bing's AI Performance report also lists a citation share per query, so use that.
+- Keep the `business-profile-verification` tag in the homepage head: it verifies the site for ChatGPT Business Hub.
 - Export both Search Console reports (Performance and Generative AI, 16 months, CSV) every month, because Google drops data older than 16 months. This repository is public, so keep the files out of it. The first export is dated 14 December 2026.
