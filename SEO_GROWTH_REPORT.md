@@ -366,3 +366,32 @@ Content that earns links honestly: the existing guides that answer a specific qu
 - The owner's accounts for AlternativeTo, Product Hunt and MacUpdate.
 - A signed-in Cloudflare session, to read Bot and AI Crawl Control settings.
 - Ahrefs or Semrush for Domain Rating and complete competitor profiles.
+
+## 11. AI visibility tracking (14 December 2026)
+
+Baseline read before any further content change, so later changes can be compared with it.
+
+| Source | Where | Baseline |
+|---|---|---|
+| Google AI Overviews and AI Mode | Search Console, Performance, Generative AI | 883 impressions, 6 clicks (10 Nov to 12 Dec) |
+| All Google web search, for comparison | Search Console, Performance (16 months) | 5.35k impressions, 32 clicks, average position 19.3 |
+| Google AI share | Search Console, Insights | Not shown for this property yet |
+| AI assistant visits | Umami, Overview, Sources, Channels, LLM (ChatGPT, Claude, Copilot, Gemini, Meta AI, Perplexity) | 2 visitors (last 90 days) |
+| ChatGPT | chatgpt.com/business-hub | Not claimed yet |
+| Copilot citations and competitor gaps | Bing Webmaster Tools, AI Performance, and its Topics Portfolio, Opportunity Queries | Not read yet |
+| Copilot share | Microsoft Clarity, AI Visibility, Citations | No project yet |
+
+Pages with the most Google AI impressions:
+
+| Page | Impressions | Clicks |
+|---|---|---|
+| `/blog/why-downloads-dont-show-in-finder-recents/` | 499 | 1 |
+| `/blog/icloud-drive-file-downloaded-on-mac/` | 103 | 2 |
+| `/blog/move-files-to-external-drive-mac/` | 63 | 1 |
+| `/blog/find-files-by-date-type-size-mac/` | 49 | 0 |
+| `/blog/finder-tabs-mac/` | 33 | 0 |
+
+How to keep it going:
+
+- Umami does the job of a GA4 AI channel. Do not add GA4 or the Clarity tracking script: the about page says the website's analytics use no cookies. Clarity can verify the domain through Search Console or Bing Webmaster Tools instead of its script.
+- Export both Search Console reports (Performance and Generative AI, 16 months, CSV) every month, because Google drops data older than 16 months. This repository is public, so keep the files out of it. The first export is dated 14 December 2026.
