@@ -107,6 +107,12 @@
       "title": "Finder Smart Folders: a project view without moving files",
       "url": "https://macex.app/blog/finder-smart-folders/",
       "note": "Build and maintain a saved Finder search without moving the original files."
+    },
+    {
+      "url": "https://macex.app/tools/spotlight-search-builder/",
+      "title": "Free Mac search builder",
+      "note": "copy a ready search for Spotlight or Terminal"
     }
-  ]
+  ],
+  "updated": "2026-12-14"
 }

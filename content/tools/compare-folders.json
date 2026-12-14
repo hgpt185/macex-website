@@ -1,0 +1,79 @@
+{
+  "slug": "compare-folders",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "tool": "compare",
+  "crumb": "Compare folders",
+  "title": "Compare Two Folders on Mac Online, Free | MacEx",
+  "description": "Compare two folders on your Mac before you merge them. See files that are missing, identical or different. Free, in your browser, nothing uploaded.",
+  "h1": "Compare two folders <em>before you merge them</em>",
+  "card": "See what is missing, identical or different in two folders.",
+  "answer": "Choose two folders and see which files are only in one of them, which are identical, and which share a name but have different contents. Those last ones are the files a careless merge can destroy.",
+  "sections": [
+    {
+      "heading": "How to use it",
+      "html": [
+        "<ol><li>Choose the first folder, then the second. Subfolders are included.</li><li>Look at <b>Different contents</b> first. Open both versions and rename the one you would lose.</li><li>If there are no differences, merging is safe: every shared file is identical.</li></ol>"
+      ]
+    },
+    {
+      "heading": "How to merge two folders on a Mac",
+      "html": [
+        "<p><b>In Finder:</b> if both folders have the same name, hold <kbd>⌥</kbd> and drag one onto the place that holds the other, then click <b>Merge</b> if Finder offers it. If it offers only <b>Stop</b> and <b>Replace</b>, choose Stop. Replace removes the folder that was there, with everything in it.</p>",
+        "<p><b>In Terminal:</b> this copies only the files that are missing and skips every name that already exists. Type the two folder paths, or drag the folders into the window, and keep the slash after each:</p>",
+        "<pre><code>rsync -av --ignore-existing First/ Second/</code></pre>",
+        "<p>Add <code>--dry-run</code> after <code>rsync</code> to see the list without copying. <a href=\"/blog/merge-folders-mac-without-losing-files/\">The full guide to merging folders</a>.</p>"
+      ]
+    },
+    {
+      "heading": "What it compares",
+      "html": [
+        "<p>Files are matched by their path inside each folder, ignoring upper and lower case as macOS normally does. Matching files are then compared byte by byte. A file that was moved to another subfolder counts as missing in one place and extra in the other.</p>"
+      ]
+    }
+  ],
+  "app": {
+    "heading": "Move files without losing any",
+    "text": "MacEx shows two folders side by side. F5 copies and F6 moves to the other pane, and when a name already exists it offers Keep Both or Skip, never Replace. ⌘Z undoes the move."
+  },
+  "faq": [
+    {
+      "q": "Does Finder have a compare folders feature?",
+      "a": "No. Finder can show two windows side by side, but it doesn’t mark what differs. In Terminal, diff -rq followed by the two folders lists differences."
+    },
+    {
+      "q": "Are my files uploaded?",
+      "a": "No. Both folders are read and compared on your Mac."
+    },
+    {
+      "q": "Can it merge the folders for me?",
+      "a": "No. A web page can’t write to your folders. It shows what would happen, and you merge in Finder or Terminal."
+    },
+    {
+      "q": "What happens if I click Replace in Finder?",
+      "a": "The folder at the destination is replaced by the one you are dragging. Files that existed only in the old folder are gone from it, so click Stop if you want to combine them."
+    }
+  ],
+  "related": [
+    {
+      "href": "/blog/merge-folders-mac-without-losing-files/",
+      "title": "Merge folders without losing files",
+      "small": "What Finder’s Merge button does"
+    },
+    {
+      "href": "/tools/duplicate-file-finder/",
+      "title": "Duplicate file finder",
+      "small": "Find identical files in a folder, in your browser"
+    },
+    {
+      "href": "/features/file-management/",
+      "title": "Split View and batch rename",
+      "small": "Two panes, previews and undo"
+    },
+    {
+      "href": "/tools/batch-rename/",
+      "title": "Batch rename tool",
+      "small": "Preview new names, then rename with Terminal"
+    }
+  ]
+}

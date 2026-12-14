@@ -146,6 +146,9 @@
   ],
   "related": [
     {"href": "/compare/", "title": "All comparisons", "small": "Every MacEx comparison, with prices side by side"},
+    {"href": "/compare/find-any-file/", "title": "MacEx vs Find Any File", "small": "Whole-disk search, or a description"},
+    {"href": "/compare/houdahspot/", "title": "MacEx vs HoudahSpot", "small": "Detailed Spotlight queries, or one sentence"},
+    {"href": "/tools/spotlight-search-builder/", "title": "Free Mac search builder", "small": "Copy a search for Spotlight or Terminal"},
     {"href": "/compare/windows-file-explorer-mac/", "title": "File Explorer for Mac", "small": "Windows Explorer habits on a Mac"},
     {"href": "/compare/total-commander-mac/", "title": "Total Commander for Mac", "small": "Two panes, F5 and F6 in MacEx"},
     {"href": "/compare/finder/", "title": "MacEx vs Finder", "small": "Twenty-five tasks, fairly compared"},

@@ -1,6 +1,6 @@
 {
   "slug": "merge-folders-mac-without-losing-files",
-  "title": "Merge Folders on Mac Without Losing Files",
+  "title": "How to Merge Two Folders on Mac Without Losing Files",
   "description": "Finder can merge two same-named folders, but only in specific cases. Learn the Option-drag method, when Merge disappears, and safer ways to combine files.",
   "date": "2026-11-28",
   "category": "Mac file management",
@@ -13,6 +13,13 @@
     "Use a Smart Folder when you only need one view across folders, not a physical merge."
   ],
   "sections": [
+    {
+      "heading": "How do I merge two folders on a Mac?",
+      "paragraphs": [
+        "If both folders have the same name, hold Option and drag one to the place that holds the other, then click Merge if Finder offers it. If it offers only Stop or Replace, click Stop: Replace removes the folder that is already there.",
+        "If the folders have different names, there is nothing to merge in Finder. Open one, press Command-A, and move the contents into the other. Finder asks about any file whose name is already taken."
+      ]
+    },
     {
       "heading": "Merge is different from Replace",
       "paragraphs": [
@@ -51,6 +58,13 @@
         "Open the first source folder and the new destination in separate Finder windows. Select the files and subfolders you want to bring across. To keep the originals in place while making copies, hold Option as you drag the selected items into the destination. Apple's folder guide documents Option-drag as the way to keep an item in its original location and put a copy in another folder.",
         "Repeat with the second source folder. If Finder reports that an item with the same name already exists, stop and compare the two versions before deciding what to keep. If both matter, cancel that copy and rename one version in its original folder with a useful date or project label, then copy it again. Do not choose Replace unless you have deliberately decided that the incoming version should take the place of the existing one.",
         "For subfolders with the same name, open the two subfolders and repeat the process inside them. Avoid replacing an entire nested folder just because one file inside it conflicts. Work in small batches if the folders are large, and keep both originals until the combined folder has been checked."
+      ]
+    },
+    {
+      "heading": "Merge two folders with Terminal",
+      "paragraphs": [
+        "The rsync command copies what is missing and leaves every existing file alone: rsync -av --ignore-existing, then the first folder, then the second folder. End both folder paths with a slash. Dragging a folder into the Terminal window types its path for you.",
+        "Add --dry-run straight after rsync to see what would be copied without changing anything. Because existing names are skipped, a file that differs between the folders is not merged. Compare the two folders first so you know which files those are."
       ]
     },
     {
@@ -102,7 +116,13 @@
       "title": "Finder Smart Folders: a project view without moving files",
       "url": "https://macex.app/blog/finder-smart-folders/",
       "note": "A saved search is a better fit when you only need one view across several folders."
+    },
+    {
+      "url": "https://macex.app/tools/compare-folders/",
+      "title": "Compare two folders, free",
+      "note": "see missing and different files before you merge"
     }
   ],
-  "art": "folders"
+  "art": "folders",
+  "updated": "2026-12-14"
 }

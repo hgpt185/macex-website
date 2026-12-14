@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mac File Search Builder: Spotlight and mdfind | MacEx</title>
+  <meta name="description" content="Build an exact Mac file search from what you remember: kind, size, date and words inside. Get a Spotlight search and an mdfind command to copy.">
+  <meta name="theme-color" content="#f7f9fc">
+  <link rel="canonical" href="https://macex.app/tools/spotlight-search-builder/">
+  <meta property="og:site_name" content="MacEx">
+  <meta property="og:url" content="https://macex.app/tools/spotlight-search-builder/">
+  <meta property="og:title" content="Mac File Search Builder: Spotlight and mdfind | MacEx">
+  <meta name="twitter:title" content="Mac File Search Builder: Spotlight and mdfind | MacEx">
+  <meta name="twitter:description" content="Build an exact Mac file search from what you remember: kind, size, date and words inside. Get a Spotlight search and an mdfind command to copy.">
+  <meta property="og:description" content="Build an exact Mac file search from what you remember: kind, size, date and words inside. Get a Spotlight search and an mdfind command to copy.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://macex.app/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://macex.app/assets/og-image.png">
+  <link rel="icon" href="../../assets/mascot.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../../site.webmanifest">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://macex.app/tools/spotlight-search-builder/#page",
+        "name": "Build a Mac file search from what you remember",
+        "description": "Build an exact Mac file search from what you remember: kind, size, date and words inside. Get a Spotlight search and an mdfind command to copy.",
+        "url": "https://macex.app/tools/spotlight-search-builder/",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://macex.app/#organization"
+        },
+        "dateModified": "2026-12-14",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any, in a web browser",
+        "isAccessibleForFree": true,
+        "datePublished": "2026-12-14"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://macex.app/#organization",
+        "name": "MacEx",
+        "url": "https://macex.app/",
+        "logo": "https://macex.app/assets/icon-512.png"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "MacEx",
+            "item": "https://macex.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Free tools",
+            "item": "https://macex.app/tools/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Mac search builder",
+            "item": "https://macex.app/tools/spotlight-search-builder/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is mdfind?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A command built into macOS that searches the Spotlight index from Terminal. It only looks things up; it never changes a file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I search for a PDF on a Mac?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose PDF as the kind, add a word from its name or text, and copy either search. In Spotlight you can also type kind:pdf followed by the word."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I search for words inside a document?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the field Words inside the file. Spotlight indexes the text of many formats, including PDFs with real text. A scanned PDF is a picture, so its words may not be found."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does the size use such long numbers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Spotlight reads sizes in bytes, and 5,000,000 bytes is 5 MB. The tool converts megabytes for you."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=Manrope:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="../../style.css?v=2026121401">
+  <link rel="stylesheet" href="../../docs/docs.css?v=20261118">
+  <script src="../../config.js" defer></script>
+  <link rel="stylesheet" href="../../article.css?v=20261214">
+  <link rel="stylesheet" href="../../tools/tools.css?v=20261214">
+  <script src="../../tools/tools.js?v=20261214" defer></script>
+  <script defer src="https://analytics.hemeshgupta.com/script.js" data-website-id="39604b49-3ffd-480a-bede-91caf13c1414"></script>
+</head>
+<body>
+<!-- Generated by scripts/build_tools.py from content/tools/spotlight-search-builder. Edit the source, not this file. -->
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+  </defs>
+</svg>
+
+<header class="docs-bar">
+  <div class="docs-bar-in">
+    <a class="brand" href="../../" aria-label="MacEx home"><img src="../../assets/mascot.svg" alt="" width="32" height="32">MacEx</a>
+    <a class="site-link" style="margin-left:auto" href="../../features/">Features</a>
+    <a class="site-link" href="../">Free tools</a>
+    <a class="site-link" href="../../docs/">Docs</a>
+    <a class="button small" href="../../#pricing"><span>Get MacEx · <span data-price-now>$9.99</span></span></a>
+  </div>
+</header>
+
+<main id="main" class="container cmp">
+  <nav class="crumbs-nav" aria-label="Breadcrumb"><a href="../../">MacEx</a> › <a href="../">Free tools</a> › Mac search builder</nav>
+  <h1>Build a Mac file search <em>from what you remember</em></h1>
+  <p class="updated">Free, no sign-up. Updated <time datetime="2026-12-14">December 14, 2026</time></p>
+  <div class="answer">Fill in what you remember about the file. You get a command for Terminal and a search you can paste into Spotlight or Finder, so you don’t have to learn either syntax.</div>
+
+  <section class="tool" id="tool" data-tool="search" aria-label="Build a Mac file search from what you remember">
+    <div class="tool-fields">
+      <label>Part of the name<input name="name" autocapitalize="off" spellcheck="false" placeholder="invoice"></label>
+      <label>Words inside the file<input name="text" autocapitalize="off" spellcheck="false" placeholder="deposit"></label>
+      <label>Kind<select name="kind"><option value="">Any kind</option><option value="pdf" selected>PDF</option><option value="image">Image</option><option value="movie">Video</option><option value="audio">Audio</option><option value="spreadsheet">Spreadsheet</option><option value="presentation">Presentation</option><option value="archive">Archive (zip, tar…)</option><option value="installer">Disk image (dmg)</option><option value="app">App</option><option value="folder">Folder</option></select></label>
+      <label>Look in<select name="folder"><option value="home">My home folder</option><option value="downloads">Downloads</option><option value="documents">Documents</option><option value="desktop">Desktop</option><option value="">The whole Mac</option></select></label>
+      <label>Larger than (MB)<input name="min" type="number" min="0" step="any" inputmode="decimal" placeholder="5"></label>
+      <label>Smaller than (MB)<input name="max" type="number" min="0" step="any" inputmode="decimal"></label>
+      <label>Date<select name="date"><option value="modified">Changed</option><option value="created">Created</option><option value="added">Added to its folder</option></select></label>
+      <label>When<select name="when"><option value="within">In the last…</option><option value="older">Longer ago than…</option></select></label>
+      <label>Days<input name="days" type="number" min="0" step="1" inputmode="numeric" value="7"></label>
+    </div>
+    <div data-results hidden>
+      <h3>For Terminal</h3>
+      <div class="tool-out"><pre data-terminal tabindex="0"></pre><button class="button small" type="button" data-copy-terminal>Copy</button></div>
+      <div data-field>
+        <h3>For the Spotlight or Finder search field</h3>
+        <div class="tool-out"><pre data-spotlight tabindex="0"></pre><button class="button small" type="button" data-copy-spotlight>Copy</button></div>
+      </div>
+    </div>
+    <p class="tool-status" role="status" data-status></p>
+    <p class="tool-privacy">Runs in your browser. What you type stays on this page.</p>
+    <noscript><p>This tool needs JavaScript.</p></noscript>
+  </section>
+
+  <h2>Which version to use</h2>
+  <p><b>Terminal</b> is the exact one. Open Terminal, paste the command and press Return. Each result is a full path; type <code>open -R</code>, a space and the path in quotes to show the file in Finder.</p>
+  <p><b>The search field</b> is handier. Press <kbd>⌘</kbd><kbd>Space</kbd>, or <kbd>⌘</kbd><kbd>F</kbd> in Finder, and paste. It has no words for a few things, such as the date a file was added, and dates follow your Mac’s region format.</p>
+
+  <h2>Three searches to try</h2>
+  <ul><li>PDFs larger than 5 MB that arrived in Downloads in the last 7 days.</li><li>Disk images added more than 90 days ago, which are often installers you no longer need.</li><li>Videos larger than 1,000 MB anywhere in your home folder.</li></ul>
+
+  <h2>If nothing comes up</h2>
+  <p>Both versions use the Spotlight index, so they miss folders that are excluded in Spotlight’s settings. <a href="../../blog/spotlight-not-finding-files-mac/">What to check when Spotlight misses files</a>.</p>
+
+  <aside class="tool-app" aria-label="MacEx for Mac">
+    <h2>Or type the sentence</h2>
+    <p>In MacEx you write “pdfs from last week over 5 mb” and it sets the same filters for you, where you can see and change them. It also searches words inside screenshots and scanned PDFs, and downloads by the website they came from. MacEx costs $9.99 once, with no subscription and no account. It needs macOS 14 or later.</p>
+    <div class="row-cta"><a class="button" href="../../#pricing" data-buy>Get MacEx · $9.99</a><a class="button ghost" href="../../#mac-stage">Try the live demo <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  </aside>
+
+  <h2 id="faq">Questions</h2>
+  <div class="faq-list">
+    <h3>What is mdfind?</h3>
+    <p>A command built into macOS that searches the Spotlight index from Terminal. It only looks things up; it never changes a file.</p>
+    <h3>How do I search for a PDF on a Mac?</h3>
+    <p>Choose PDF as the kind, add a word from its name or text, and copy either search. In Spotlight you can also type kind:pdf followed by the word.</p>
+    <h3>How do I search for words inside a document?</h3>
+    <p>Use the field Words inside the file. Spotlight indexes the text of many formats, including PDFs with real text. A scanned PDF is a picture, so its words may not be found.</p>
+    <h3>Why does the size use such long numbers?</h3>
+    <p>Spotlight reads sizes in bytes, and 5,000,000 bytes is 5 MB. The tool converts megabytes for you.</p>
+  </div>
+
+  <h2>Related</h2>
+  <ul class="related-links">
+    <li><a href="../../features/file-search/">Find files by describing them<small>How MacEx search reads a sentence</small></a></li>
+    <li><a href="../../blog/find-files-by-date-type-size-mac/">Find files by date, type and size<small>Finder’s search rules, explained</small></a></li>
+    <li><a href="../../blog/spotlight-not-finding-files-mac/">Spotlight not finding files<small>What to check first</small></a></li>
+    <li><a href="../../compare/everything-for-mac/">Everything for Mac<small>Whole-disk search apps compared</small></a></li>
+  </ul>
+</main>
+
+<footer class="docs-foot"><div><span>MacEx. Your Mac, explored.</span><span><a href="../../">MacEx home</a> · <a href="../">Free tools</a> · <a href="../../compare/">Compare</a> · <a href="../../docs/">Docs</a> · <a href="../../#pricing">Pricing</a></span></div></footer>
+</body>
+</html>

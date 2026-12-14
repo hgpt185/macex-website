@@ -1,0 +1,303 @@
+{
+  "slug": "double-commander",
+  "title": "MacEx vs Double Commander: An Alternative for Mac",
+  "og_title": "MacEx vs Double Commander on a Mac",
+  "description": "MacEx vs Double Commander on a Mac: two panes, F5 and F6, search, cleanup, duplicates, platforms and price. See which file manager fits the way you work.",
+  "h1": "MacEx vs Double Commander: <em>which to use on a Mac?</em>",
+  "crumb": "MacEx vs Double Commander",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "checked": "Double Commander facts checked on its GitHub project, releases and wiki that day.",
+  "answer": "<b>Double Commander</b> is a free, open source file manager inspired by Total Commander. It runs on Windows, Linux, macOS, FreeBSD and Haiku and shows two panels. <b>MacEx</b> is made only for the Mac: describe a file to find it, search words inside screenshots, see where downloads came from and free up space after a review. It keeps the two panes with <kbd>F5</kbd> and <kbd>F6</kbd>, for <b>$9.99 once</b>.",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "heading": "At a glance",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Double Commander"
+        ],
+        "rows": [
+          [
+            "Built for",
+            "Finding, organizing and cleaning up files on a Mac",
+            "Total Commander-style file work on any computer"
+          ],
+          [
+            "Price",
+            "$9.99 once (launch price)",
+            "Free, open source (GPL-2.0)"
+          ],
+          [
+            "Latest release",
+            "0.8.12, November 14, 2026",
+            "[[1.2.12]], December 12, 2026"
+          ],
+          [
+            "Runs on",
+            "macOS 14 or later, Apple silicon and Intel",
+            "Windows, Linux, macOS ([[macOS 11]] or later for the current Intel build), FreeBSD, Haiku"
+          ],
+          [
+            "Install",
+            "Signed and notarized DMG",
+            "Download from GitHub, or <code>brew install double-commander</code>"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "features",
+      "heading": "Feature by feature",
+      "intro": "<b>Partly</b> means the app can do it in a more limited way. “Not listed” means we didn’t find it in Double Commander’s own description.",
+      "table": {
+        "class": "vs4",
+        "corner": "Task",
+        "columns": [
+          "MacEx",
+          "Double Commander",
+          "What’s different"
+        ],
+        "rows": [
+          [
+            "Folders side by side",
+            {
+              "tag": "yes",
+              "text": "Two panes; <kbd>F5</kbd> copies, <kbd>F6</kbd> moves."
+            },
+            {
+              "tag": "yes",
+              "text": "Two panels, next to each other or stacked."
+            },
+            ""
+          ],
+          [
+            "Works on Windows",
+            {
+              "tag": "no",
+              "text": "Mac only."
+            },
+            {
+              "tag": "yes",
+              "text": "Also Linux, FreeBSD and Haiku."
+            },
+            ""
+          ],
+          [
+            "Find a file by describing it",
+            {
+              "tag": "yes",
+              "text": "“pdfs from last week over 5 mb” becomes filters you can see and edit."
+            },
+            {
+              "tag": "no",
+              "text": "Searches by rules you fill in."
+            },
+            ""
+          ],
+          [
+            "Words inside screenshots and scanned PDFs",
+            {
+              "tag": "yes",
+              "text": "Optional Text Search, on your Mac."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Downloads grouped by website",
+            {
+              "tag": "yes",
+              "text": "<kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd>."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Free up space, reviewed first",
+            {
+              "tag": "yes",
+              "text": "Old installers, forgotten downloads, big old videos, unused apps."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Undo and Trash history",
+            {
+              "tag": "yes",
+              "text": "<kbd>⌘</kbd><kbd>Z</kbd>; puts back any of the last 500 files it moved to Trash."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "where-they-win",
+      "heading": "Where Double Commander is the better choice",
+      "html": [
+        "<p><b>It is free.</b> Double Commander costs nothing and its code is open.</p>",
+        "<p><b>The same app on every computer.</b> If you switch between Windows, Linux and a Mac, you keep one set of habits. MacEx runs only on macOS.</p>",
+        "<p><b>Total Commander familiarity.</b> It follows Total Commander’s layout and way of working closely. MacEx borrows the two panes and the main keys.</p>"
+      ]
+    },
+    {
+      "id": "where-macex-wins",
+      "heading": "Where MacEx is the better choice",
+      "html": [
+        "<p><b>Finding files you can’t name.</b> Type what you remember, such as <code>pdfs from gmail last month</code>, and MacEx shows the filters it understood. Text Search also finds words inside screenshots and scanned PDFs. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
+        "<p><b>Clearing space.</b> MacEx lists old installers, forgotten downloads, big old videos, unused apps and exact duplicates. You choose what goes, and you can put it back. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>",
+        "<p><b>Made for macOS.</b> MacEx uses Finder tags, Spotlight’s index for file contents, Quick Look-style previews with <kbd>Space</kbd>, and Shortcuts actions.</p>",
+        "<p><b>Nothing is overwritten.</b> When a name already exists, MacEx offers Keep Both or Skip, and <kbd>⌘</kbd><kbd>Z</kbd> undoes the move.</p>"
+      ]
+    },
+    {
+      "id": "price",
+      "heading": "What each costs",
+      "intro": "Checked on the date above.",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Double Commander"
+        ],
+        "rows": [
+          [
+            "Today",
+            "$9.99 once",
+            "Free"
+          ],
+          [
+            "Updates",
+            "Included",
+            "Free"
+          ],
+          [
+            "Three years",
+            "$9.99",
+            "Free"
+          ]
+        ]
+      },
+      "html": [
+        "<p class=\"note\">MacEx’s $9.99 is a launch price until December 31, 2026; the regular price is $19.99.</p>"
+      ]
+    },
+    {
+      "id": "switching",
+      "heading": "Switching from Double Commander, or using both",
+      "html": [
+        "<p>MacEx reads your folders in place, so there is nothing to import. Press <kbd>⌘</kbd><kbd>\\</kbd> for Split View, <kbd>F5</kbd> to copy and <kbd>F6</kbd> to move to the other pane, and <kbd>⌘</kbd><kbd>/</kbd> to see every shortcut.</p>",
+        "<p>Coming from Total Commander itself? See <a href=\"/compare/total-commander-mac/\">Total Commander for Mac</a> for how the keys map. You can keep Double Commander installed; both apps read the same folders.</p>"
+      ]
+    }
+  ],
+  "verdict": {
+    "heading": "Verdict: MacEx or Double Commander?",
+    "items": [
+      "<b>Choose Double Commander</b> if you want a free app that works the same way on Windows, Linux and a Mac.",
+      "<b>Choose MacEx</b> if you work on a Mac and want files found from a description, duplicates checked and space cleared after a review, along with two panes, for $9.99 once."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does Double Commander work on a Mac?",
+      "a": "Yes. The project publishes macOS builds for Apple silicon and Intel on GitHub, and Homebrew installs it with brew install double-commander."
+    },
+    {
+      "q": "Is Double Commander free?",
+      "a": "Yes. It is free and open source under the GPL-2.0 licence."
+    },
+    {
+      "q": "Is Double Commander the same as Total Commander?",
+      "a": "No. It is a separate open source project inspired by Total Commander. Total Commander itself runs on Windows and has no Mac version."
+    },
+    {
+      "q": "Is MacEx a good Double Commander alternative?",
+      "a": "Yes, if you only need a Mac app and want help finding and clearing files. If you need the same file manager on Windows or Linux, stay with Double Commander."
+    },
+    {
+      "q": "Do F5 and F6 work in MacEx?",
+      "a": "Yes. In Split View, F5 copies and F6 moves the selected files to the other pane. On some Macs you hold Fn as well."
+    },
+    {
+      "q": "Does MacEx have tabs?",
+      "a": "No. MacEx shows one folder per pane."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Double Commander project (GitHub)",
+      "url": "https://github.com/doublecmd/doublecmd"
+    },
+    {
+      "title": "Double Commander releases",
+      "url": "https://github.com/doublecmd/doublecmd/releases"
+    },
+    {
+      "title": "Double Commander supported platforms",
+      "url": "https://github.com/doublecmd/doublecmd/wiki/Supported-platforms"
+    }
+  ],
+  "related": [
+    {
+      "href": "/compare/",
+      "title": "All comparisons",
+      "small": "Every MacEx comparison, with prices side by side"
+    },
+    {
+      "href": "/compare/total-commander-mac/",
+      "title": "Total Commander for Mac",
+      "small": "Two panes, F5 and F6 in MacEx"
+    },
+    {
+      "href": "/compare/best-finder-alternatives-mac/",
+      "title": "Best Finder alternatives",
+      "small": "Ten Mac file managers compared"
+    },
+    {
+      "href": "/compare/nimble-commander/",
+      "title": "MacEx vs Nimble Commander",
+      "small": "Open source two-pane manager against MacEx"
+    },
+    {
+      "href": "/compare/commander-one/",
+      "title": "MacEx vs Commander One",
+      "small": "Free dual-pane app against MacEx"
+    },
+    {
+      "href": "/compare/marta/",
+      "title": "MacEx vs Marta",
+      "small": "Free keyboard-first beta against MacEx"
+    },
+    {
+      "href": "/compare/windows-file-explorer-mac/",
+      "title": "File Explorer for Mac",
+      "small": "Windows habits on macOS"
+    },
+    {
+      "href": "/features/file-management/",
+      "title": "Split View and batch rename",
+      "small": "Everyday file management in MacEx"
+    },
+    {
+      "href": "/features/file-search/",
+      "title": "Find files by describing them",
+      "small": "How MacEx search reads a sentence"
+    }
+  ]
+}

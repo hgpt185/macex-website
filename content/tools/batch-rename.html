@@ -1,0 +1,25 @@
+    <div class="tool-drop">
+      <input type="file" multiple tabindex="-1" aria-label="Choose files to rename">
+      <button class="button" type="button">Choose files</button>
+      <p>or drop files here. Only their names are used.</p>
+    </div>
+    <div class="tool-fields" style="margin-top:18px">
+      <label class="wide">File names, one per line
+        <textarea name="names" spellcheck="false" autocapitalize="off">IMG_2041.HEIC
+IMG_2042.HEIC
+IMG_2043.HEIC</textarea></label>
+      <label>Find<input name="find" autocapitalize="off" spellcheck="false" placeholder="IMG_"></label>
+      <label>Replace with<input name="replace" autocapitalize="off" spellcheck="false" placeholder="leave empty to remove"></label>
+      <label class="wide">New name ({name} is the current name, {n} is a number)<input name="template" value="Lisbon {n}" autocapitalize="off" spellcheck="false"></label>
+      <label>Start numbering at<input name="start" type="number" min="0" value="1"></label>
+      <label>Digits<select name="digits"><option value="1">1, 2, 3</option><option value="2">01, 02, 03</option><option value="3" selected>001, 002, 003</option><option value="4">0001, 0002</option></select></label>
+      <label>Letters<select name="letters"><option value="">Leave as they are</option><option value="lower">lowercase</option><option value="upper">UPPERCASE</option></select></label>
+      <label class="check"><input name="trim" type="checkbox">Turn underscores and double spaces into one space</label>
+    </div>
+    <p class="tool-status" role="status" data-status></p>
+    <div class="tool-list" data-list tabindex="0" aria-label="Preview of new names" hidden></div>
+    <div data-results hidden>
+      <h3>Rename them with Terminal</h3>
+      <p>In Terminal, type <code>cd</code> and a space, drag the folder that holds the files into the window and press Return. Then paste this and press Return.</p>
+      <div class="tool-out"><pre data-script tabindex="0"></pre><button class="button small" type="button" data-copy>Copy</button></div>
+    </div>

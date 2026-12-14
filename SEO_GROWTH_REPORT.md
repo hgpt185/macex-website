@@ -396,3 +396,15 @@ How to keep it going:
 - Umami does the job of a GA4 AI channel. Do not add GA4 or the Clarity tracking script: the about page says the website's analytics use no cookies. Clarity's blog says a domain can be verified through Search Console or Bing Webmaster Tools, but on 14 December a new project offered no such option. Bing's AI Performance report also lists a citation share per query, so use that.
 - Keep the `business-profile-verification` tag in the homepage head: it verifies the site for ChatGPT Business Hub.
 - Export both Search Console reports (Performance and Generative AI, 16 months, CSV) every month, because Google drops data older than 16 months. This repository is public, so keep the files out of it. The first export is dated 14 December 2026.
+
+## Growth checklist of 14 December 2026
+
+What was done, so the next round can continue from here:
+
+- **Question queries.** Search Console, Performance, Query filter, Custom (regex): `^(how|what|why|which|can|is|does|should|best) `. Most question impressions already had a page. The gap was deleting downloads, now `/blog/delete-downloads-on-mac/`. The posts on merging folders, hidden files, Smart Folders and text in PDFs now open with the question people type. Run the filter monthly.
+- **"[Competitor] alternative" pages.** Added Nimble Commander, Double Commander, Fileside, HoudahSpot and Find Any File. `COMPARE-SPEC.md` lists every target.
+- **Free tools.** `/tools/`: duplicate finder, large file finder, batch rename, search builder and folder comparison. They run in the browser and upload nothing. Umami counts use as `tool-used` with the tool name.
+- **Price and buy button on every page.** Blog articles had neither. The header, the middle and the end of each article now carry both. `config.js` sets the price: `build_blog.py` and `build_tools.py` read it, and header buttons use `data-price-now`.
+- **"Best X" lists.** Pitches are kept outside this public repository and need the owner's approval before sending.
+
+Check after four weeks: impressions for `/tools/` and the five new comparisons, `checkout` events whose place starts with `blog-`, and `tool-used` events.

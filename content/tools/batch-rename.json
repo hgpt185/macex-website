@@ -1,0 +1,79 @@
+{
+  "slug": "batch-rename",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "tool": "rename",
+  "crumb": "Batch rename",
+  "title": "Free Batch Rename Tool for Mac: Preview First | MacEx",
+  "description": "Batch rename files on Mac for free: find and replace, add numbers, change case, preview every name and copy a Terminal command that never overwrites.",
+  "h1": "Batch rename files on Mac, <em>free</em>",
+  "card": "Preview every new name, then paste one safe command into Terminal.",
+  "answer": "Choose files or paste their names, set the pattern and check every new name. The page then gives you a command for Terminal that renames them and never overwrites an existing file.",
+  "privacy": "Runs in your browser. Only file names are used, and they stay on your Mac.",
+  "sections": [
+    {
+      "heading": "How to use it",
+      "html": [
+        "<ol><li>Choose the files, all from one folder. Their names fill the box in order.</li><li>Use <b>Find</b> and <b>Replace with</b> to change part of each name, or write a pattern such as <code>Lisbon {n}</code>.</li><li>Check the preview. Clashes and names macOS won’t accept are marked, and the command stays hidden until they are fixed.</li><li>Open Terminal, go to the folder as described above and paste the command.</li></ol>"
+      ]
+    },
+    {
+      "heading": "What you can put in the pattern",
+      "html": [
+        "<ul><li><code>{name}</code>: the current name, after find and replace.</li><li><code>{n}</code>: a number that counts up, with as many digits as you choose.</li></ul>",
+        "<p><code>2026 {name}</code> adds a year in front. <code>Invoice {n}</code> replaces the name. The extension, such as <code>.jpg</code>, always stays.</p>"
+      ]
+    },
+    {
+      "heading": "Why the command is safe to run",
+      "html": [
+        "<p>Every line uses <code>mv -n</code>, which skips a file instead of replacing one that already has the new name. When new names overlap with old ones, for example when 1, 2, 3 becomes 2, 3, 4, the files pass through temporary names so none is lost.</p>",
+        "<p>Terminal has no undo for this. Copy the list of old names first if you may want them back.</p>"
+      ]
+    }
+  ],
+  "app": {
+    "heading": "Rename without Terminal, and undo it",
+    "text": "MacEx renames up to 10,000 items at once with the same kind of live preview. It flags clashes, keeps extensions and puts everything back with ⌘Z."
+  },
+  "faq": [
+    {
+      "q": "Can Finder batch rename files?",
+      "a": "Yes. Select the files, Control-click and choose Rename. Finder can replace text, add text, or apply a name with a number or date. It shows one example name, not the full list."
+    },
+    {
+      "q": "Can this page rename the files itself?",
+      "a": "No. It only prepares the names and the command. Terminal does the renaming when you run it."
+    },
+    {
+      "q": "Will it overwrite files?",
+      "a": "No. The command uses mv -n, so a file is skipped if its new name is already taken."
+    },
+    {
+      "q": "Does it change file extensions?",
+      "a": "No. Everything after the last dot stays as it is."
+    }
+  ],
+  "related": [
+    {
+      "href": "/blog/batch-rename-files-finder-mac/",
+      "title": "Batch rename files in Finder",
+      "small": "Replace Text, Add Text and Format"
+    },
+    {
+      "href": "/features/file-management/",
+      "title": "Split View and batch rename",
+      "small": "Two panes, previews and undo"
+    },
+    {
+      "href": "/tools/compare-folders/",
+      "title": "Compare two folders",
+      "small": "Find missing and different files before a merge"
+    },
+    {
+      "href": "/tools/spotlight-search-builder/",
+      "title": "Mac search builder",
+      "small": "Turn what you remember into a search"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "delete-downloads-on-mac",
+  "title": "How to Delete Downloads on Mac and Clear the Folder",
+  "description": "Delete one download, a batch or everything on your Mac. Clear Safari and Chrome download lists, empty the Trash, and check what to keep before you start.",
+  "date": "2026-12-14",
+  "category": "Mac storage",
+  "art": "folders",
+  "intro": "To delete downloads on a Mac, open Finder, choose Go > Downloads, select the files and press Command-Delete. That moves them to the Trash. The space comes back only when you empty the Trash, and clearing the list in your browser doesn’t delete the files at all.",
+  "takeaways": [
+    "Go > Downloads opens the folder; Command-Delete moves selected files to the Trash.",
+    "Command-A selects everything, but check for documents you saved nowhere else first.",
+    "Empty the Trash to get the storage back.",
+    "Safari’s and Chrome’s download lists are only history. Clearing them leaves the files on your Mac."
+  ],
+  "sections": [
+    {
+      "heading": "How do I delete downloads on a Mac?",
+      "paragraphs": [
+        "Click Finder in the Dock and choose Go > Downloads from the menu bar, or press Option-Command-L. Click a file, or hold Command and click several. Press Command-Delete, or Control-click the selection and choose Move to Trash.",
+        "Control-click the Trash in the Dock and choose Empty Trash when you are sure. Apple warns that items emptied from the Trash are permanently deleted, so look through it once before you click."
+      ]
+    },
+    {
+      "heading": "How do I delete all downloads at once?",
+      "paragraphs": [
+        "Open Downloads, press Command-A to select everything and press Command-Delete. Until you empty the Trash, you can open it, select a file and choose File > Put Back.",
+        "Before you do that, switch to List view with Command-2 and sort by Kind. Contracts, tickets and photos that were sent to you often live only in Downloads. Move those to Documents or Pictures, then delete the rest."
+      ]
+    },
+    {
+      "heading": "What is safe to delete first?",
+      "paragraphs": [
+        "Start with installers. A .dmg or .pkg file has usually done its job once the app is in your Applications folder. Next come .zip files you have already opened, because the unpacked copy sits beside them.",
+        "Then look for repeats. Names that end in (1) or (2), or in “copy”, are often the same file downloaded twice. Compare them before you delete, since a newer version can have the same name. After that, sort by Size and check the largest files.",
+        "Leave a file alone if you don’t know what it is. Select it and press Space to preview it, or press Command-I and look at Where from to see which website it came from."
+      ]
+    },
+    {
+      "heading": "Does clearing the download list delete the files?",
+      "paragraphs": [
+        "No. In Safari, the downloads button shows a list with a Clear option. In Chrome, the list is at chrome://downloads. Both remove entries from a history. The files stay in your Downloads folder until you move them to the Trash.",
+        "The opposite also holds: if you delete a file in Finder, its entry can stay in the browser’s list, but it will no longer open."
+      ]
+    },
+    {
+      "heading": "Why didn’t I get any storage back?",
+      "paragraphs": [
+        "Files in the Trash still take up space. Apple’s storage guide says the space becomes available only after you empty the Trash.",
+        "Files that came from iCloud Drive behave a little differently: macOS empties them from the Trash after 30 days, whatever your Finder settings say."
+      ]
+    },
+    {
+      "heading": "How do I delete downloads automatically?",
+      "paragraphs": [
+        "In Finder, choose Finder > Settings > Advanced and turn on Remove items from the Trash after 30 days. This empties old items from the Trash, but you still choose what goes in it.",
+        "In Safari, open Settings > General and look at Remove download list items. That setting clears the list, not the files.",
+        "For a routine you can keep, sort Downloads by Date Added once a month and delete what you no longer recognise as useful. It takes a few minutes if you do it regularly."
+      ]
+    },
+    {
+      "heading": "What if a download won’t delete?",
+      "paragraphs": [
+        "If the Mac says the file is in use, quit the app that has it open and try again. For a disk image, eject it first by clicking the eject symbol next to its name in the Finder sidebar.",
+        "If the file is locked, select it, press Command-I and clear the Locked checkbox. An unfinished download disappears when you cancel it in the browser; after that you can delete the leftover file."
+      ]
+    },
+    {
+      "heading": "Review downloads before you delete them in MacEx",
+      "paragraphs": [
+        "MacEx groups downloads by the website they came from, so you can clear one source at a time. Free Up Space lists old installers and forgotten downloads for you to tick. Selected files go to the normal Trash, and you can put them back from MacEx’s history.",
+        "If you only want to know what is big or repeated, the free tools on macex.app check a folder in your browser without uploading anything."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Delete files and folders on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/delete-files-and-folders-on-mac-mchlp1093/mac"
+    },
+    {
+      "title": "Free up storage space on Mac (Apple)",
+      "url": "https://support.apple.com/en-us/102624"
+    },
+    {
+      "title": "Download items from the web using Safari on Mac (Apple)",
+      "url": "https://support.apple.com/guide/safari/download-items-from-the-web-sfri40598/mac"
+    }
+  ],
+  "related_pages": [
+    {
+      "url": "https://macex.app/guides/clean-up-downloads-folder-mac/",
+      "title": "Clean up your Downloads folder on Mac",
+      "note": "sort what you want to keep"
+    },
+    {
+      "url": "https://macex.app/tools/large-file-finder/",
+      "title": "Free large file finder",
+      "note": "see what takes the most space in Downloads"
+    },
+    {
+      "url": "https://macex.app/tools/duplicate-file-finder/",
+      "title": "Free duplicate file finder",
+      "note": "find files you downloaded twice"
+    }
+  ]
+}

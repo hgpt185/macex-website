@@ -1,0 +1,336 @@
+{
+  "slug": "fileside",
+  "title": "MacEx vs Fileside: A Fileside Alternative for Mac",
+  "og_title": "MacEx vs Fileside: which file manager?",
+  "description": "MacEx vs Fileside compared: tiled panes, saved layouts, search, previews, cleanup, batch rename, platforms and price. Who should choose each file manager.",
+  "h1": "MacEx vs Fileside: <em>which file manager?</em>",
+  "crumb": "MacEx vs Fileside",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "checked": "Fileside facts checked on fileside.app that day.",
+  "answer": "<b>Fileside</b> is a file manager for Mac and Windows built around layouts: tile as many panes as you want and save each arrangement. <b>MacEx</b> is built around finding and clearing: describe a file to find it, search words inside screenshots, and free up space after a review. MacEx shows two panes, runs only on the Mac and costs <b>$9.99 once</b>.",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "heading": "At a glance",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Fileside"
+        ],
+        "rows": [
+          [
+            "Built for",
+            "Finding, organizing and cleaning up files",
+            "Arranging many folders on one screen"
+          ],
+          [
+            "Price",
+            "$9.99 once (launch price)",
+            "One-time purchase; the price appears in your currency on its site"
+          ],
+          [
+            "Trial",
+            "No trial; live demo in the browser",
+            "Free trial"
+          ],
+          [
+            "Runs on",
+            "macOS 14 or later, Apple silicon and Intel",
+            "Mac and Windows"
+          ],
+          [
+            "License",
+            "One Mac",
+            "All your own computers"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "features",
+      "heading": "Feature by feature",
+      "intro": "<b>Partly</b> means the app can do it in a more limited way. “Not listed” means we didn’t find it in Fileside’s own description.",
+      "table": {
+        "class": "vs4",
+        "corner": "Task",
+        "columns": [
+          "MacEx",
+          "Fileside",
+          "What’s different"
+        ],
+        "rows": [
+          [
+            "Folders side by side",
+            {
+              "tag": "yes",
+              "text": "Two panes; <kbd>F5</kbd> copies, <kbd>F6</kbd> moves."
+            },
+            {
+              "tag": "yes",
+              "text": "Any number of tiled panes, with saved layouts."
+            },
+            ""
+          ],
+          [
+            "Works on Windows",
+            {
+              "tag": "no",
+              "text": "Mac only."
+            },
+            {
+              "tag": "yes",
+              "text": "Same app on Mac and Windows."
+            },
+            ""
+          ],
+          [
+            "Find a file by describing it",
+            {
+              "tag": "yes",
+              "text": "“pdfs from last week over 5 mb” becomes filters you can see and edit."
+            },
+            {
+              "tag": "part",
+              "text": "Search through a folder and its subfolders."
+            },
+            ""
+          ],
+          [
+            "Words inside screenshots and scanned PDFs",
+            {
+              "tag": "yes",
+              "text": "Optional Text Search, on your Mac."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Downloads grouped by website",
+            {
+              "tag": "yes",
+              "text": "<kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd>."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Free up space, reviewed first",
+            {
+              "tag": "yes",
+              "text": "Old installers, forgotten downloads, big old videos, unused apps."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Duplicate finder",
+            {
+              "tag": "yes",
+              "text": "Byte-for-byte check; similar photos listed separately."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Batch rename",
+            {
+              "tag": "yes",
+              "text": "Find and replace or a template, every name previewed."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Servers",
+            {
+              "tag": "part",
+              "text": "SFTP and SMB."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Undo and Trash history",
+            {
+              "tag": "yes",
+              "text": "<kbd>⌘</kbd><kbd>Z</kbd>; puts back any of the last 500 files it moved to Trash."
+            },
+            {
+              "tag": "part",
+              "text": "Undo for file operations."
+            },
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "where-they-win",
+      "heading": "Where Fileside is the better choice",
+      "html": [
+        "<p><b>More than two panes.</b> Fileside tiles as many folders as fit and switches between saved layouts. MacEx stops at two.</p>",
+        "<p><b>Mac and Windows.</b> One license covers all the computers you use, on both systems. A MacEx license covers one Mac.</p>",
+        "<p><b>Merging folders.</b> Fileside lets you choose how a merge treats files that exist in both folders. MacEx asks Keep Both or Skip.</p>",
+        "<p><b>A free trial.</b> You can use Fileside before you pay. MacEx offers a browser demo instead.</p>"
+      ]
+    },
+    {
+      "id": "where-macex-wins",
+      "heading": "Where MacEx is the better choice",
+      "html": [
+        "<p><b>Finding files you can’t name.</b> Type what you remember, such as <code>pdfs from gmail last month</code>, and MacEx shows the filters it understood. Text Search also finds words inside screenshots and scanned PDFs. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
+        "<p><b>Clearing space.</b> MacEx lists old installers, forgotten downloads, big old videos, unused apps and exact duplicates. You choose what goes, and you can put it back. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>",
+        "<p><b>Work on many files at once.</b> Batch rename with every new name previewed, zip and unzip, and Finder tags on a whole selection. <a href=\"/features/file-management/\">File management in MacEx</a>.</p>",
+        "<p><b>Servers.</b> MacEx opens SFTP servers and SMB shares in the same window. <a href=\"/features/remote-access/\">What it supports</a>.</p>"
+      ]
+    },
+    {
+      "id": "price",
+      "heading": "What each costs",
+      "intro": "Checked on the date above.",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Fileside"
+        ],
+        "rows": [
+          [
+            "Today",
+            "$9.99 once",
+            "One-time; shown in your currency"
+          ],
+          [
+            "Updates",
+            "Included",
+            "Duo license: all version 2 updates. Futuro license: every future version"
+          ],
+          [
+            "Computers",
+            "One Mac",
+            "All your own computers"
+          ]
+        ]
+      },
+      "html": [
+        "<p class=\"note\">MacEx’s $9.99 is a launch price until December 31, 2026; the regular price is $19.99. Fileside shows prices by region, so we don’t quote one here.</p>"
+      ]
+    },
+    {
+      "id": "switching",
+      "heading": "Switching from Fileside, or using both",
+      "html": [
+        "<p>MacEx reads your folders in place, so there is nothing to import. Press <kbd>⌘</kbd><kbd>\\</kbd> for Split View, <kbd>F5</kbd> to copy and <kbd>F6</kbd> to move to the other pane, and <kbd>⌘</kbd><kbd>/</kbd> to see every shortcut.</p>",
+        "<p>If you rely on layouts with three or more folders, keep Fileside for those and use MacEx to find and clear files. Both read the same folders.</p>"
+      ]
+    }
+  ],
+  "verdict": {
+    "heading": "Verdict: MacEx or Fileside?",
+    "items": [
+      "<b>Choose Fileside</b> if you want many folders on screen in saved layouts, or the same app on Mac and Windows.",
+      "<b>Choose MacEx</b> if you need to find files you can’t place, rename in bulk and free up space on one Mac, for $9.99 once."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Fileside free?",
+      "a": "No. Fileside has a free trial and is then a one-time purchase."
+    },
+    {
+      "q": "Is Fileside a subscription?",
+      "a": "No. Both of its licenses are paid once. Duo includes all version 2 updates and Futuro includes every future version."
+    },
+    {
+      "q": "Does Fileside work on Windows?",
+      "a": "Yes. It runs on Mac and Windows. MacEx runs only on macOS."
+    },
+    {
+      "q": "How many panes does MacEx show?",
+      "a": "Two. Split View puts two folders side by side, with F5 to copy and F6 to move between them."
+    },
+    {
+      "q": "Is MacEx a good Fileside alternative?",
+      "a": "Yes, if two panes are enough and you also want search from a description, duplicate checks and storage cleanup. If you want three or more panes, Fileside fits better."
+    },
+    {
+      "q": "Can I try MacEx before buying?",
+      "a": "There is no trial of the app. The MacEx website has a working demo you can use in the browser."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fileside features",
+      "url": "https://www.fileside.app/"
+    },
+    {
+      "title": "Fileside licenses",
+      "url": "https://www.fileside.app/buy/"
+    }
+  ],
+  "related": [
+    {
+      "href": "/compare/",
+      "title": "All comparisons",
+      "small": "Every MacEx comparison, with prices side by side"
+    },
+    {
+      "href": "/compare/best-finder-alternatives-mac/",
+      "title": "Best Finder alternatives",
+      "small": "Ten Mac file managers compared"
+    },
+    {
+      "href": "/compare/qspace/",
+      "title": "MacEx vs QSpace Pro",
+      "small": "Multi-pane layouts against one price"
+    },
+    {
+      "href": "/compare/bloom/",
+      "title": "MacEx vs Bloom",
+      "small": "Quad panes, or search and cleanup"
+    },
+    {
+      "href": "/compare/forklift/",
+      "title": "MacEx vs ForkLift",
+      "small": "The transfer specialist against MacEx"
+    },
+    {
+      "href": "/compare/windows-file-explorer-mac/",
+      "title": "File Explorer for Mac",
+      "small": "Windows habits on macOS"
+    },
+    {
+      "href": "/features/file-management/",
+      "title": "Split View and batch rename",
+      "small": "Everyday file management in MacEx"
+    },
+    {
+      "href": "/features/file-search/",
+      "title": "Find files by describing them",
+      "small": "How MacEx search reads a sentence"
+    },
+    {
+      "href": "/features/storage-management/",
+      "title": "Free up storage on Mac",
+      "small": "What’s safe to clear, reviewed by you"
+    }
+  ]
+}

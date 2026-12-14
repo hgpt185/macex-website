@@ -1,0 +1,324 @@
+{
+  "slug": "houdahspot",
+  "title": "MacEx vs HoudahSpot: A HoudahSpot Alternative",
+  "og_title": "MacEx vs HoudahSpot: which Mac file search?",
+  "description": "MacEx vs HoudahSpot compared: detailed Spotlight queries or searches in plain words, text in screenshots, file management, cleanup, trial and price.",
+  "h1": "MacEx vs HoudahSpot: <em>which Mac file search?</em>",
+  "crumb": "MacEx vs HoudahSpot",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "checked": "HoudahSpot facts checked on houdah.com that day.",
+  "answer": "<b>HoudahSpot</b> builds detailed file searches on top of Spotlight: many criteria, combined with and, or and not, saved as templates. <b>MacEx</b> lets you type what you remember in one sentence, finds words inside screenshots, and then manages the files: two panes, batch rename and storage cleanup. HoudahSpot is <b>[[$39]]</b> with a free trial. MacEx is <b>$9.99 once</b>.",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "heading": "At a glance",
+      "table": {
+        "columns": [
+          "MacEx",
+          "HoudahSpot"
+        ],
+        "rows": [
+          [
+            "Built for",
+            "Finding a file from a description, then managing and clearing files",
+            "Precise searches with many criteria"
+          ],
+          [
+            "Price",
+            "$9.99 once (launch price)",
+            "[[$39]]"
+          ],
+          [
+            "Trial",
+            "No trial; live demo in the browser",
+            "Free trial"
+          ],
+          [
+            "macOS",
+            "14 or later",
+            "[[macOS 10.14]] or later, with Spotlight indexing on"
+          ],
+          [
+            "License",
+            "One Mac",
+            "One person, all their Macs"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "features",
+      "heading": "Feature by feature",
+      "intro": "<b>Partly</b> means the app can do it in a more limited way. “Not listed” means we didn’t find it in HoudahSpot’s own description.",
+      "table": {
+        "class": "vs4",
+        "corner": "Task",
+        "columns": [
+          "MacEx",
+          "HoudahSpot",
+          "What’s different"
+        ],
+        "rows": [
+          [
+            "Find a file by describing it",
+            {
+              "tag": "yes",
+              "text": "“pdfs from last week over 5 mb” becomes filters you can see and edit."
+            },
+            {
+              "tag": "part",
+              "text": "You add criteria in a form: name, content, dates, size, tags and many more."
+            },
+            ""
+          ],
+          [
+            "Search inside documents",
+            {
+              "tag": "part",
+              "text": "<code>containing …</code> uses Spotlight’s index."
+            },
+            {
+              "tag": "yes",
+              "text": "Through Spotlight’s index, with matches highlighted in a preview."
+            },
+            ""
+          ],
+          [
+            "Words inside screenshots and scanned PDFs",
+            {
+              "tag": "yes",
+              "text": "Optional Text Search, on your Mac."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Saved searches",
+            {
+              "tag": "yes",
+              "text": "Kept in the sidebar."
+            },
+            {
+              "tag": "yes",
+              "text": "Saved searches and templates."
+            },
+            ""
+          ],
+          [
+            "Finder tags",
+            {
+              "tag": "yes",
+              "text": "Add or remove on many files at once."
+            },
+            {
+              "tag": "yes",
+              "text": "Search and refine by tag."
+            },
+            ""
+          ],
+          [
+            "Downloads grouped by website",
+            {
+              "tag": "yes",
+              "text": "<kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd>."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Copy, move and rename files",
+            {
+              "tag": "yes",
+              "text": "It is a file manager as well as a search."
+            },
+            {
+              "tag": "no",
+              "text": "Built for search; works alongside Finder."
+            },
+            ""
+          ],
+          [
+            "Free up space, reviewed first",
+            {
+              "tag": "yes",
+              "text": "Old installers, forgotten downloads, big old videos, unused apps."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Duplicate finder",
+            {
+              "tag": "yes",
+              "text": "Byte-for-byte check; similar photos listed separately."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "where-they-win",
+      "heading": "Where HoudahSpot is the better choice",
+      "html": [
+        "<p><b>Complex queries.</b> HoudahSpot searches metadata such as author, resolution and keywords, and groups criteria with any, all and none. MacEx understands kind, extension, size, dates, source and words.</p>",
+        "<p><b>Reading results.</b> Its text preview highlights your words and folds away the rest, and you can choose the columns.</p>",
+        "<p><b>Older Macs and several Macs.</b> It runs on [[macOS 10.14]] or later, and one license covers every Mac you use.</p>",
+        "<p><b>A free trial.</b> You can test it on your own files before paying.</p>"
+      ]
+    },
+    {
+      "id": "where-macex-wins",
+      "heading": "Where MacEx is the better choice",
+      "html": [
+        "<p><b>One sentence instead of a form.</b> Type <code>videos from my iphone in august</code> and the filters appear, ready to change. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
+        "<p><b>Screenshots and scans.</b> With Text Search on, MacEx reads words inside images and scanned PDFs on your Mac.</p>",
+        "<p><b>It is also the file manager.</b> Once you find the file you can move, rename, tag or zip it in the same window.</p>",
+        "<p><b>Clearing space.</b> MacEx lists old installers, forgotten downloads, big old videos, unused apps and exact duplicates. You choose what goes, and you can put it back. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>"
+      ]
+    },
+    {
+      "id": "price",
+      "heading": "What each costs",
+      "intro": "Checked on the date above.",
+      "table": {
+        "columns": [
+          "MacEx",
+          "HoudahSpot"
+        ],
+        "rows": [
+          [
+            "Today",
+            "$9.99 once",
+            "[[$39]]"
+          ],
+          [
+            "Updates",
+            "Included",
+            "Version 6; upgrades to a new major version have been paid"
+          ],
+          [
+            "Macs",
+            "One",
+            "All Macs of one person"
+          ]
+        ]
+      },
+      "html": [
+        "<p class=\"note\">MacEx’s $9.99 is a launch price until December 31, 2026; the regular price is $19.99.</p>"
+      ]
+    },
+    {
+      "id": "switching",
+      "heading": "Switching from HoudahSpot, or using both",
+      "html": [
+        "<p>Searches you type in HoudahSpot as criteria become a sentence in MacEx. For example, kind PDF, modified last week and larger than 5 MB becomes <code>pdfs from last week over 5 mb</code>. You can save it in the sidebar.</p>",
+        "<p>If you run long, precise metadata searches, keep HoudahSpot for those. MacEx doesn’t change Spotlight or your files, so the two work side by side. To build one exact search without installing anything, try the free <a href=\"/tools/spotlight-search-builder/\">Mac search builder</a>.</p>"
+      ]
+    }
+  ],
+  "verdict": {
+    "heading": "Verdict: MacEx or HoudahSpot?",
+    "items": [
+      "<b>Choose HoudahSpot</b> if you search by detailed metadata, need grouped criteria or use several Macs.",
+      "<b>Choose MacEx</b> if you want to type what you remember, search inside screenshots, and manage and clear files in the same app, for $9.99 once."
+    ]
+  },
+  "faq": [
+    {
+      "q": "How much does HoudahSpot cost?",
+      "a": "HoudahSpot 6 is [[$39]] for one person on all their Macs, with a free trial."
+    },
+    {
+      "q": "Is HoudahSpot better than Spotlight?",
+      "a": "It uses the same index but lets you add many criteria, save searches and see more detail in the results. If Spotlight hasn’t indexed a folder, HoudahSpot won’t find files in it."
+    },
+    {
+      "q": "Is MacEx a good HoudahSpot alternative?",
+      "a": "Yes, for everyday searches by kind, date, size, source and words, and it costs less. For searches on detailed metadata such as author or image resolution, HoudahSpot is stronger."
+    },
+    {
+      "q": "Does HoudahSpot find text in screenshots?",
+      "a": "Its feature page doesn’t list text recognition. MacEx has Text Search, which reads images and scanned PDFs on your Mac once you turn it on."
+    },
+    {
+      "q": "Does MacEx search my whole disk?",
+      "a": "No. It searches your personal folders, installed apps and up to eight folders you add, up to 20,000 files. Hidden files are left out."
+    },
+    {
+      "q": "Does either app need an internet connection to search?",
+      "a": "No. Both search on your Mac."
+    }
+  ],
+  "sources": [
+    {
+      "title": "HoudahSpot features and requirements",
+      "url": "https://www.houdah.com/houdahSpot/"
+    },
+    {
+      "title": "Houdah Software store",
+      "url": "https://www.houdah.com/store/"
+    }
+  ],
+  "related": [
+    {
+      "href": "/compare/",
+      "title": "All comparisons",
+      "small": "Every MacEx comparison, with prices side by side"
+    },
+    {
+      "href": "/compare/everything-for-mac/",
+      "title": "Everything for Mac",
+      "small": "Whole-disk search apps compared"
+    },
+    {
+      "href": "/compare/find-any-file/",
+      "title": "MacEx vs Find Any File",
+      "small": "Whole-disk search against MacEx"
+    },
+    {
+      "href": "/compare/best-finder-alternatives-mac/",
+      "title": "Best Finder alternatives",
+      "small": "Ten Mac file managers compared"
+    },
+    {
+      "href": "/features/file-search/",
+      "title": "Find files by describing them",
+      "small": "How MacEx search reads a sentence"
+    },
+    {
+      "href": "/features/storage-management/",
+      "title": "Free up storage on Mac",
+      "small": "What’s safe to clear, reviewed by you"
+    },
+    {
+      "href": "/features/file-management/",
+      "title": "Split View and batch rename",
+      "small": "Everyday file management in MacEx"
+    },
+    {
+      "href": "/compare/forklift/",
+      "title": "MacEx vs ForkLift",
+      "small": "The transfer specialist against MacEx"
+    },
+    {
+      "href": "/tools/",
+      "title": "Free file tools",
+      "small": "Five in-browser tools, nothing uploaded"
+    }
+  ]
+}

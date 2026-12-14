@@ -26,6 +26,10 @@ jobs:
       - run: python3 -B scripts/build_blog.py --check
       - name: Comparison pages match content/compare (COMPARE-SPEC.md)
         run: python3 -B scripts/build_compare.py --check
+      - name: Free tools match content/tools, and their logic works
+        run: |
+          python3 -B scripts/build_tools.py --check
+          node scripts/test_tools.mjs
       - run: python3 -B scripts/seo.py sitemap --check
       - run: python3 -B scripts/seo.py check
       - run: git diff --check

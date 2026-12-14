@@ -109,6 +109,12 @@
       "title": "Find duplicate files on Mac",
       "url": "https://macex.app/guides/find-duplicate-files-mac/",
       "note": "byte-for-byte checks before anything moves"
+    },
+    {
+      "url": "https://macex.app/tools/large-file-finder/",
+      "title": "Free large file finder",
+      "note": "measure any folder in your browser"
     }
-  ]
+  ],
+  "updated": "2026-12-14"
 }

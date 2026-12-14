@@ -25,6 +25,11 @@ the first, so extend the existing page instead.
 | marta file manager alternative | `compare/marta/` |
 | cosmil alternative, cosmil vs | `compare/cosmil/` |
 | dorian file explorer mac, dorian vs | `compare/dorian/` |
+| nimble commander alternative | `compare/nimble-commander/` |
+| double commander mac, double commander alternative | `compare/double-commander/` |
+| fileside alternative | `compare/fileside/` |
+| houdahspot alternative | `compare/houdahspot/` |
+| find any file alternative, find any file mac | `compare/find-any-file/` |
 | total commander mac, total commander mac alternative | `compare/total-commander-mac/` |
 | file explorer for mac like windows, windows explorer for mac | `compare/windows-file-explorer-mac/` |
 | everything for mac, everything search alternative mac, voidtools everything mac | `compare/everything-for-mac/` |

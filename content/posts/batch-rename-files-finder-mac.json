@@ -106,6 +106,12 @@
       "title": "A Mac file naming system you can actually keep using",
       "url": "https://macex.app/blog/mac-file-naming-system/",
       "note": "Choose a consistent pattern before renaming a large collection."
+    },
+    {
+      "url": "https://macex.app/tools/batch-rename/",
+      "title": "Free batch rename tool",
+      "note": "preview every name, then rename with Terminal"
     }
-  ]
+  ],
+  "updated": "2026-12-14"
 }

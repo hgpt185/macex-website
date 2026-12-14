@@ -122,6 +122,20 @@ def card(post, featured=False):
       </a></article>'''
 
 
+def offer():
+    """Price and checkout link from config.js, so every article can sell at the current price."""
+    plan = re.search(r"plans:\s*\[\s*\{([^}]*)", (ROOT / "config.js").read_text()).group(1)
+    price = float(re.search(r"price:\s*([\d.]+)", plan).group(1))
+    checkout = re.search(r"checkoutUrl:\s*'(https://[^']+)'", plan).group(1)
+    return f"${price:.2f}", checkout
+
+
+def buy_button(place, small=False):
+    price, checkout = offer()
+    return (f'<a class="button{" small" if small else ""}" href="{escape(checkout)}" target="_blank" rel="noopener" '
+            f'data-umami-event="checkout" data-umami-event-place="blog-{place}">Get MacEx · {price}</a>')
+
+
 def page(title, description, path, content, schema, article=None):
     template = Template((ROOT / "blog-theme/page.html").read_text())
     analytics = re.search(r'<script defer src="https://analytics[^>]+></script>', (ROOT / "index.html").read_text())
@@ -135,7 +149,8 @@ def page(title, description, path, content, schema, article=None):
     jsonld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("<", "\\u003c")
     html = template.substitute(title=escape(title), description=escape(description), canonical=BASE + path,
                                og_type="article" if article else "website", article_meta=article_meta,
-                               schema=jsonld, analytics=analytics.group(), content=content)
+                               schema=jsonld, analytics=analytics.group(), content=content,
+                               buy_header=buy_button("header", small=True), price=offer()[0])
     # Blog pages are served under /blog on the main site, not at the domain root.
     return re.sub(r'(?<=href=")/(?=[^/])|(?<=src=")/(?=[^/])', "/blog/", html)
 
@@ -163,7 +178,7 @@ def build(posts, output):
             if number < page_count:
                 content += f'<a href="/page/{number + 1}/">Older stories →</a>'
             content += '</nav>'
-        content += '</section><section class="journal-note wrap"><span class="note-icon" aria-hidden="true">↳</span><div><h2>Good habits. A better file library.</h2><p>MacEx helps you find, preview, and organize the files already on your Mac.</p></div><a class="button" href="https://macex.app/#mac-stage">Meet MacEx <span aria-hidden="true">↗</span></a></section>'
+        content += '</section><section class="journal-note wrap"><span class="note-icon" aria-hidden="true">↳</span><div><h2>Good habits. A better file library.</h2><p>MacEx helps you find, preview, and organize the files already on your Mac. Pay once, no subscription.</p></div><div class="cta-row">' + buy_button("index") + '<a class="text-link" href="https://macex.app/#mac-stage">Try the live demo</a></div></section>'
         schema = [{"@type": "Blog", "@id": BASE + "/#blog", "name": "The MacEx Journal", "url": BASE + "/", "dateModified": max(p.get("updated", p["date"]) for p in posts), "publisher": {"@id": "https://macex.app/#organization"}, "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": BASE + "/" + p["slug"] + "/", "datePublished": p["date"]} for p in visible]}]
         path = '/' if number == 1 else f'/page/{number}/'
         target = output if number == 1 else output / f'page/{number}'
@@ -175,7 +190,10 @@ def build(posts, output):
     for index, post in enumerate(posts):
         url = BASE + "/" + post["slug"] + "/"
         toc = ''.join(f'<li><a href="#section-{i}">{escape(s["heading"])}</a></li>' for i, s in enumerate(post["sections"], 1))
-        body = ''.join(f'<section id="section-{i}"><h2>{escape(s["heading"])}</h2>' + ''.join(f'<p>{escape(p)}</p>' for p in s["paragraphs"]) + '</section>' for i, s in enumerate(post["sections"], 1))
+        blocks = [f'<section id="section-{i}"><h2>{escape(s["heading"])}</h2>' + ''.join(f'<p>{escape(p)}</p>' for p in s["paragraphs"]) + '</section>' for i, s in enumerate(post["sections"], 1)]
+        # One short offer in the middle of the article, where a reader who stops early still sees the price.
+        blocks.insert((len(blocks) + 1) // 2, f'<aside class="inline-cta" aria-label="MacEx for Mac"><p><b>MacEx finds files from a description</b>, such as “pdfs from last week over 5 mb”. {offer()[0]} once, macOS 14 or later.</p>{buy_button("inline", small=True)}</aside>')
+        body = ''.join(blocks)
         takeaways = ''.join(f'<li>{escape(t)}</li>' for t in post["takeaways"])
         sources = ''.join(f'<li><a href="{escape(s["url"])}">{escape(s["title"])}</a></li>' for s in post["sources"])
         image_html = ""
@@ -206,7 +224,7 @@ def build(posts, output):
           <p class="byline">By MacEx <span>·</span> <time datetime="{post['date']}">{human_date(post['date'])}</time><span>·</span>{reading_time(post)} min read</p></header>
           <div class="article-layout"><aside class="toc"><p>IN THIS ARTICLE</p><ol>{toc}<li><a href="#sources">Further reading</a></li></ol></aside>
           <div class="prose"><p class="lead">{escape(post['intro'])}</p>{image_html}<div class="takeaways"><h2>The quick take</h2><ul>{takeaways}</ul></div>{body}<section id="sources"><h2>Further reading</h2><ul>{sources}</ul></section>{pages_html}
-          <div class="article-cta"><h2>Find your files in plain words.</h2><p>Explore MacEx, a native file library for your Mac.</p><a class="button" href="https://macex.app/#mac-stage">Try the live demo <span aria-hidden="true">↗</span></a></div></div></div></article>
+          <div class="article-cta"><h2>Find your files in plain words.</h2><p>MacEx is a native file manager for your Mac. {offer()[0]} once, with no subscription and no account.</p><div class="cta-row">{buy_button("end")}<a class="text-link" href="https://macex.app/#mac-stage">Try the live demo</a></div></div></div></div></article>
           {post_nav}
           <section class="stories wrap" aria-labelledby="related-title"><div class="section-label"><h2 id="related-title">Keep exploring</h2><a href="/">All stories ↗</a></div><div class="post-grid related">{related}</div></section>'''
         schema = [{"@type": "BlogPosting", "@id": url + "#article", "headline": post["title"], "description": post["description"], "url": url, "mainEntityOfPage": url, "datePublished": post["date"], "dateModified": post.get("updated", post["date"]), "author": {"@type": "Organization", "name": "MacEx", "url": "https://macex.app/"}, "publisher": {"@id": "https://macex.app/#organization"}, "isPartOf": {"@id": BASE + "/#blog"}, "image": "https://macex.app/assets/og-image.png", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Journal", "item": BASE + "/"}, {"@type": "ListItem", "position": 2, "name": post["title"], "item": url}]}]

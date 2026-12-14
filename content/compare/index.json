@@ -6,8 +6,8 @@
   "h1": "Finder alternatives for Mac: <em>compared side by side</em>",
   "crumb": "Compare",
   "published": "2026-11-20",
-  "updated": "2026-12-04",
-  "checked": "Prices, licence terms and versions checked on each developer’s site and the Mac App Store on November 20, 2026; Cosmil and Dorian added on December 4, 2026.",
+  "updated": "2026-12-14",
+  "checked": "Prices, licence terms and versions checked on each developer’s site and the Mac App Store on November 20, 2026; Cosmil and Dorian added on December 4, 2026; five more comparisons added on December 14, 2026.",
   "answer": "Finder alternatives fall into two groups. <b>Transfer-focused file managers</b> (ForkLift, Path Finder, Commander One, QSpace, Double Commander) add tabs, folder sync and many server types. <b>MacEx</b> adds what those don’t: describe a file to find it, search the words inside screenshots, see where downloads came from, and free up space with a review step, plus two panes, batch rename, SFTP and SMB. It is also the cheapest paid option to keep current: <b>$9.99 once</b>, updates included. The table below shows what each app costs over three years.",
   "sections": [
     {
@@ -38,21 +38,124 @@
       "table": {
         "class": "data",
         "corner": "App",
-        "columns": ["Price today", "How updates are sold", "3 years of updates", "Free trial", "Needs macOS", "Latest release"],
+        "columns": [
+          "Price today",
+          "How updates are sold",
+          "3 years of updates",
+          "Free trial",
+          "Needs macOS",
+          "Latest release"
+        ],
         "highlight": "MacEx",
         "rows": [
-          ["MacEx", "$9.99", "Included", "$9.99", "No; browser demo", "14", "0.8.12, Nov 14, 2026"],
-          ["ForkLift 4", "[[$19.95]]", "1 or 2 years per licence", "[[$54.90]]", "Yes", "[[14.6]]", "[[4.7.8]], Nov 17, 2026"],
-          ["Path Finder", "[[$29.95]] a year", "Subscription, or 1, 2 or 5 years per licence", "[[$88.90]]", "30 days", "[[13]]", "—"],
-          ["QSpace Pro, all extensions", "[[$54.95]]", "Paid once, “use forever”", "[[$54.95]]", "30 days", "[[10.15]]", "[[7.0.3]], Oct 9, 2026 (App Store)"],
-          ["Commander One PRO", "[[$29.99]]", "Mac App Store purchase", "[[$29.99]]", "PRO: 15 days", "[[10.13]]", "[[3.18]], Sep 25, 2026 (App Store)"],
-          ["Bloom", "[[$16]]", "Paid once, future updates included", "[[$16]]", "7 days", "14", "—"],
-          ["Cosmil", "[[$16.99]]", "Paid once; free updates through version 2", "Not known", "10 days", "14", "[[2.5.3]], Dec 1, 2026"],
-          ["Commander One (free)", "Free", "Free", "Free", "—", "[[10.13]]", "[[3.18]], Sep 25, 2026 (App Store)"],
-          ["Double Commander", "Free, open source", "Free", "Free", "—", "—", "[[1.2.11]], Nov 8, 2026"],
-          ["Nimble Commander", "Free, open source", "Free", "Free", "—", "—", "[[1.9.0]], Nov 1, 2026"],
-          ["Marta", "Free (beta)", "Free in beta; a paid licence planned after beta", "Not known", "—", "[[11]]", "[[0.8.2]], Aug 2024"],
-          ["Dorian", "Free (beta); optional licence [[€19.99]]", "A licence includes all future updates; the price rises after beta", "[[€19.99]] if bought during beta", "Free in beta; 30 days after 1.0", "14", "[[1.4.11]] (beta)"]
+          [
+            "MacEx",
+            "$9.99",
+            "Included",
+            "$9.99",
+            "No; browser demo",
+            "14",
+            "0.8.12, Nov 14, 2026"
+          ],
+          [
+            "ForkLift 4",
+            "[[$19.95]]",
+            "1 or 2 years per licence",
+            "[[$54.90]]",
+            "Yes",
+            "[[14.6]]",
+            "[[4.7.8]], Nov 17, 2026"
+          ],
+          [
+            "Path Finder",
+            "[[$29.95]] a year",
+            "Subscription, or 1, 2 or 5 years per licence",
+            "[[$88.90]]",
+            "30 days",
+            "[[13]]",
+            "—"
+          ],
+          [
+            "QSpace Pro, all extensions",
+            "[[$54.95]]",
+            "Paid once, “use forever”",
+            "[[$54.95]]",
+            "30 days",
+            "[[10.15]]",
+            "[[7.0.3]], Oct 9, 2026 (App Store)"
+          ],
+          [
+            "Commander One PRO",
+            "[[$29.99]]",
+            "Mac App Store purchase",
+            "[[$29.99]]",
+            "PRO: 15 days",
+            "[[10.13]]",
+            "[[3.18]], Sep 25, 2026 (App Store)"
+          ],
+          [
+            "Bloom",
+            "[[$16]]",
+            "Paid once, future updates included",
+            "[[$16]]",
+            "7 days",
+            "14",
+            "—"
+          ],
+          [
+            "Cosmil",
+            "[[$16.99]]",
+            "Paid once; free updates through version 2",
+            "Not known",
+            "10 days",
+            "14",
+            "[[2.5.3]], Dec 1, 2026"
+          ],
+          [
+            "Commander One (free)",
+            "Free",
+            "Free",
+            "Free",
+            "—",
+            "[[10.13]]",
+            "[[3.18]], Sep 25, 2026 (App Store)"
+          ],
+          [
+            "Double Commander",
+            "Free, open source",
+            "Free",
+            "Free",
+            "—",
+            "—",
+            "[[1.2.12]], Dec 12, 2026"
+          ],
+          [
+            "Nimble Commander",
+            "Free, open source",
+            "Free",
+            "Free",
+            "—",
+            "—",
+            "[[1.9.0]], Nov 1, 2026"
+          ],
+          [
+            "Marta",
+            "Free (beta)",
+            "Free in beta; a paid licence planned after beta",
+            "Not known",
+            "—",
+            "[[11]]",
+            "[[0.8.2]], Aug 2024"
+          ],
+          [
+            "Dorian",
+            "Free (beta); optional licence [[€19.99]]",
+            "A licence includes all future updates; the price rises after beta",
+            "[[€19.99]] if bought during beta",
+            "Free in beta; 30 days after 1.0",
+            "14",
+            "[[1.4.11]] (beta)"
+          ]
         ],
         "note": "Three-year figures assume the cheapest licences that keep you on the newest version: ForkLift, a two-year licence then a one-year licence; Path Finder, the same (a yearly subscription costs [[$89.85]]); QSpace, list price with all four extensions (it is often on sale). Cosmil’s licence covers version 2 and the developer hasn’t priced version 3, so its three-year cost is not known. Dorian sells in euros, and a licence is optional while it is in beta. “—” means the developer doesn’t publish it where we looked. MacEx’s $9.99 is a launch price; the regular price is $19.99."
       },
@@ -67,19 +170,96 @@
       "toc": "All comparisons",
       "intro": "Each page has a feature table, where the other app is better, a three-year price, a verdict and an FAQ.",
       "cards": [
-        {"href": "/compare/best-finder-alternatives-mac/", "title": "Best Finder alternative for Mac (2026)", "small": "Ten apps ranked: MacEx, ForkLift, Path Finder, Commander One, QSpace, Bloom, Cosmil, Marta, Nimble Commander, Dorian"},
-        {"href": "/compare/finder/", "title": "MacEx vs Finder", "small": "Twenty-five everyday tasks, and when Finder alone is enough"},
-        {"href": "/compare/forklift/", "title": "MacEx vs ForkLift 4", "small": "The transfer specialist against search and cleanup"},
-        {"href": "/compare/path-finder/", "title": "MacEx vs Path Finder", "small": "A Path Finder alternative without a subscription"},
-        {"href": "/compare/commander-one/", "title": "MacEx vs Commander One", "small": "Free two-panel manager, PRO pack, or MacEx"},
-        {"href": "/compare/qspace/", "title": "MacEx vs QSpace Pro", "small": "Twelve layouts and extensions against one price"},
-        {"href": "/compare/bloom/", "title": "MacEx vs Bloom", "small": "Quad panes and themes, or search and cleanup"},
-        {"href": "/compare/marta/", "title": "MacEx vs Marta", "small": "Free keyboard-first beta against MacEx"},
-        {"href": "/compare/cosmil/", "title": "MacEx vs Cosmil", "small": "Many panes and servers, or search, renaming and cleanup"},
-        {"href": "/compare/dorian/", "title": "MacEx vs Dorian", "small": "A free beta with tabs and grids against MacEx"},
-        {"href": "/compare/total-commander-mac/", "title": "Total Commander for Mac", "small": "Two panes, F5 and F6 in MacEx"},
-        {"href": "/compare/everything-for-mac/", "title": "Everything for Mac", "small": "Windows’ instant file search has no Mac version. What to use instead"},
-        {"href": "/compare/windows-file-explorer-mac/", "title": "File Explorer for Mac", "small": "Windows Explorer habits, keys and apps on macOS"}
+        {
+          "href": "/compare/best-finder-alternatives-mac/",
+          "title": "Best Finder alternative for Mac (2026)",
+          "small": "Ten apps ranked: MacEx, ForkLift, Path Finder, Commander One, QSpace, Bloom, Cosmil, Marta, Nimble Commander, Dorian"
+        },
+        {
+          "href": "/compare/finder/",
+          "title": "MacEx vs Finder",
+          "small": "Twenty-five everyday tasks, and when Finder alone is enough"
+        },
+        {
+          "href": "/compare/forklift/",
+          "title": "MacEx vs ForkLift 4",
+          "small": "The transfer specialist against search and cleanup"
+        },
+        {
+          "href": "/compare/path-finder/",
+          "title": "MacEx vs Path Finder",
+          "small": "A Path Finder alternative without a subscription"
+        },
+        {
+          "href": "/compare/commander-one/",
+          "title": "MacEx vs Commander One",
+          "small": "Free two-panel manager, PRO pack, or MacEx"
+        },
+        {
+          "href": "/compare/qspace/",
+          "title": "MacEx vs QSpace Pro",
+          "small": "Twelve layouts and extensions against one price"
+        },
+        {
+          "href": "/compare/bloom/",
+          "title": "MacEx vs Bloom",
+          "small": "Quad panes and themes, or search and cleanup"
+        },
+        {
+          "href": "/compare/marta/",
+          "title": "MacEx vs Marta",
+          "small": "Free keyboard-first beta against MacEx"
+        },
+        {
+          "href": "/compare/cosmil/",
+          "title": "MacEx vs Cosmil",
+          "small": "Many panes and servers, or search, renaming and cleanup"
+        },
+        {
+          "href": "/compare/dorian/",
+          "title": "MacEx vs Dorian",
+          "small": "A free beta with tabs and grids against MacEx"
+        },
+        {
+          "href": "/compare/nimble-commander/",
+          "title": "MacEx vs Nimble Commander",
+          "small": "Free, open source and keyboard-first, against MacEx"
+        },
+        {
+          "href": "/compare/double-commander/",
+          "title": "MacEx vs Double Commander",
+          "small": "One commander for Windows, Linux and Mac, or a Mac app"
+        },
+        {
+          "href": "/compare/fileside/",
+          "title": "MacEx vs Fileside",
+          "small": "Many tiled panes, or search and cleanup"
+        },
+        {
+          "href": "/compare/houdahspot/",
+          "title": "MacEx vs HoudahSpot",
+          "small": "Detailed Spotlight queries, or one sentence"
+        },
+        {
+          "href": "/compare/find-any-file/",
+          "title": "MacEx vs Find Any File",
+          "small": "Whole-disk search by name, or a description"
+        },
+        {
+          "href": "/compare/total-commander-mac/",
+          "title": "Total Commander for Mac",
+          "small": "Two panes, F5 and F6 in MacEx"
+        },
+        {
+          "href": "/compare/everything-for-mac/",
+          "title": "Everything for Mac",
+          "small": "Windows’ instant file search has no Mac version. What to use instead"
+        },
+        {
+          "href": "/compare/windows-file-explorer-mac/",
+          "title": "File Explorer for Mac",
+          "small": "Windows Explorer habits, keys and apps on macOS"
+        }
       ]
     }
   ],
@@ -93,35 +273,121 @@
     ]
   },
   "faq": [
-    {"q": "What is the best Finder alternative for Mac?", "a": "For most people, MacEx: it is the only one that finds files from a description, searches words inside screenshots and frees up space with a review step, and it has two panes, batch rename, SFTP and SMB for $9.99 once. For heavy server work, ForkLift is stronger."},
-    {"q": "Is there a free Finder alternative for Mac?", "a": "Yes. Commander One’s basic version, Double Commander, Nimble Commander and Marta are free. They are two-pane file managers; none of them finds files from a description or suggests what is safe to delete."},
-    {"q": "Can I replace Finder completely on a Mac?", "a": "No app fully replaces Finder: macOS still uses it for the Desktop and for Open and Save dialogs. Finder alternatives run alongside it, and MacEx works with the same folders, Finder tags and Trash."},
-    {"q": "Which Finder alternative has no subscription?", "a": "MacEx ($9.99 once, updates included), Commander One PRO and QSpace are paid once. ForkLift and Path Finder licences include a fixed period of updates, and Path Finder also sells a subscription."},
-    {"q": "Which Finder alternative is best for SFTP and cloud storage?", "a": "ForkLift, which connects to SFTP, FTP, WebDAV, Amazon S3, Google Drive, Dropbox, OneDrive and more and can sync folders. Commander One PRO and QSpace’s Server Connections extension also cover clouds. MacEx supports SFTP and SMB only."},
-    {"q": "Is there a Mac file manager like Windows File Explorer?", "a": "Finder is the Mac’s File Explorer, and most Explorer tasks have a Finder shortcut. MacEx adds two panes, F5 and F6, and folder sizes; QSpace offers Windows key bindings."},
-    {"q": "How did you work out the three-year cost?", "a": "From each developer’s own store page on November 20, 2026: the cheapest single-user licences that keep you on the newest version for three years. We don’t include sale prices, taxes or volume discounts."}
+    {
+      "q": "What is the best Finder alternative for Mac?",
+      "a": "For most people, MacEx: it is the only one that finds files from a description, searches words inside screenshots and frees up space with a review step, and it has two panes, batch rename, SFTP and SMB for $9.99 once. For heavy server work, ForkLift is stronger."
+    },
+    {
+      "q": "Is there a free Finder alternative for Mac?",
+      "a": "Yes. Commander One’s basic version, Double Commander, Nimble Commander and Marta are free. They are two-pane file managers; none of them finds files from a description or suggests what is safe to delete."
+    },
+    {
+      "q": "Can I replace Finder completely on a Mac?",
+      "a": "No app fully replaces Finder: macOS still uses it for the Desktop and for Open and Save dialogs. Finder alternatives run alongside it, and MacEx works with the same folders, Finder tags and Trash."
+    },
+    {
+      "q": "Which Finder alternative has no subscription?",
+      "a": "MacEx ($9.99 once, updates included), Commander One PRO and QSpace are paid once. ForkLift and Path Finder licences include a fixed period of updates, and Path Finder also sells a subscription."
+    },
+    {
+      "q": "Which Finder alternative is best for SFTP and cloud storage?",
+      "a": "ForkLift, which connects to SFTP, FTP, WebDAV, Amazon S3, Google Drive, Dropbox, OneDrive and more and can sync folders. Commander One PRO and QSpace’s Server Connections extension also cover clouds. MacEx supports SFTP and SMB only."
+    },
+    {
+      "q": "Is there a Mac file manager like Windows File Explorer?",
+      "a": "Finder is the Mac’s File Explorer, and most Explorer tasks have a Finder shortcut. MacEx adds two panes, F5 and F6, and folder sizes; QSpace offers Windows key bindings."
+    },
+    {
+      "q": "How did you work out the three-year cost?",
+      "a": "From each developer’s own store page on November 20, 2026: the cheapest single-user licences that keep you on the newest version for three years. We don’t include sale prices, taxes or volume discounts."
+    }
   ],
   "sources": [
-    {"title": "ForkLift 4 store and licence terms (Binarynights)", "url": "https://binarynights.com/store"},
-    {"title": "Path Finder pricing (Cocoatech)", "url": "https://cocoatech.io/pricing/"},
-    {"title": "QSpace pricing and extensions (awehunt)", "url": "https://qspace.awehunt.com/en-us/pricing.html"},
-    {"title": "Commander One PRO on the Mac App Store", "url": "https://apps.apple.com/us/app/id1035237815"},
-    {"title": "Bloom pricing and features", "url": "https://bloomapp.club/"},
-    {"title": "Double Commander releases (GitHub)", "url": "https://github.com/doublecmd/doublecmd/releases"},
-    {"title": "Nimble Commander releases (GitHub)", "url": "https://github.com/mikekazakov/nimble-commander/releases"},
-    {"title": "Marta download and requirements", "url": "https://marta.sh/download/"},
-    {"title": "Cosmil pricing and FAQ", "url": "https://cosmil.app/pricing"},
-    {"title": "Cosmil changelog", "url": "https://cosmil.app/changelog"},
-    {"title": "Dorian pricing and licence terms", "url": "https://dorianexplorer.com/pricing"}
+    {
+      "title": "ForkLift 4 store and licence terms (Binarynights)",
+      "url": "https://binarynights.com/store"
+    },
+    {
+      "title": "Path Finder pricing (Cocoatech)",
+      "url": "https://cocoatech.io/pricing/"
+    },
+    {
+      "title": "QSpace pricing and extensions (awehunt)",
+      "url": "https://qspace.awehunt.com/en-us/pricing.html"
+    },
+    {
+      "title": "Commander One PRO on the Mac App Store",
+      "url": "https://apps.apple.com/us/app/id1035237815"
+    },
+    {
+      "title": "Bloom pricing and features",
+      "url": "https://bloomapp.club/"
+    },
+    {
+      "title": "Double Commander releases (GitHub)",
+      "url": "https://github.com/doublecmd/doublecmd/releases"
+    },
+    {
+      "title": "Nimble Commander releases (GitHub)",
+      "url": "https://github.com/mikekazakov/nimble-commander/releases"
+    },
+    {
+      "title": "Marta download and requirements",
+      "url": "https://marta.sh/download/"
+    },
+    {
+      "title": "Cosmil pricing and FAQ",
+      "url": "https://cosmil.app/pricing"
+    },
+    {
+      "title": "Cosmil changelog",
+      "url": "https://cosmil.app/changelog"
+    },
+    {
+      "title": "Dorian pricing and licence terms",
+      "url": "https://dorianexplorer.com/pricing"
+    }
   ],
   "related": [
-    {"href": "/features/", "title": "Everything MacEx can do", "small": "Every feature, with its limits"},
-    {"href": "/features/file-search/", "title": "Find files by describing them", "small": "How MacEx search reads a sentence"},
-    {"href": "/features/storage-management/", "title": "Free up storage on Mac", "small": "What’s safe to clear, reviewed by you"},
-    {"href": "/features/file-management/", "title": "Split View and batch rename", "small": "Everyday file management in MacEx"},
-    {"href": "/features/remote-access/", "title": "SFTP and SMB in MacEx", "small": "Network drives and servers"},
-    {"href": "/guides/find-duplicate-files-mac/", "title": "Find duplicate files on Mac", "small": "Byte for byte, nothing lost"},
-    {"href": "/guides/clean-up-downloads-folder-mac/", "title": "Clean up your Downloads folder", "small": "One click, with undo"},
-    {"href": "/about/", "title": "About MacEx", "small": "Product facts, requirements and price"}
+    {
+      "href": "/features/",
+      "title": "Everything MacEx can do",
+      "small": "Every feature, with its limits"
+    },
+    {
+      "href": "/features/file-search/",
+      "title": "Find files by describing them",
+      "small": "How MacEx search reads a sentence"
+    },
+    {
+      "href": "/features/storage-management/",
+      "title": "Free up storage on Mac",
+      "small": "What’s safe to clear, reviewed by you"
+    },
+    {
+      "href": "/features/file-management/",
+      "title": "Split View and batch rename",
+      "small": "Everyday file management in MacEx"
+    },
+    {
+      "href": "/features/remote-access/",
+      "title": "SFTP and SMB in MacEx",
+      "small": "Network drives and servers"
+    },
+    {
+      "href": "/guides/find-duplicate-files-mac/",
+      "title": "Find duplicate files on Mac",
+      "small": "Byte for byte, nothing lost"
+    },
+    {
+      "href": "/guides/clean-up-downloads-folder-mac/",
+      "title": "Clean up your Downloads folder",
+      "small": "One click, with undo"
+    },
+    {
+      "href": "/about/",
+      "title": "About MacEx",
+      "small": "Product facts, requirements and price"
+    }
   ]
 }

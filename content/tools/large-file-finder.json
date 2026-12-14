@@ -1,0 +1,77 @@
+{
+  "slug": "large-file-finder",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "tool": "large",
+  "crumb": "Large file finder",
+  "title": "Find Large Files on Mac: Free Folder Size Tool | MacEx",
+  "description": "See the largest files in any Mac folder, plus size by subfolder and by kind. Free, works in your browser, uploads nothing and needs no install.",
+  "h1": "Find large files on your Mac, <em>free</em>",
+  "card": "See the 100 largest files in a folder, and size by subfolder and kind.",
+  "answer": "Choose a folder to see its 100 largest files, how much each subfolder takes, and whether videos, images, archives or installers use the most space.",
+  "sections": [
+    {
+      "heading": "How to use it",
+      "html": [
+        "<ol><li>Choose a folder. Downloads, Movies and Documents are good places to start.</li><li>Read the top of the list first. A few files often take most of the space.</li><li>Open <b>Size by subfolder</b> to see where the rest sits, then choose that folder to look inside it.</li><li>Save the list as a CSV if you want to work through it later.</li></ol>"
+      ]
+    },
+    {
+      "heading": "What is usually safe to remove",
+      "html": [
+        "<ul><li><b>Installers</b> (<code>.dmg</code> and <code>.pkg</code>) for apps you have already installed.</li><li><b>Archives</b> you have already unpacked.</li><li><b>Old screen recordings and exported videos</b> you can make again or have stored elsewhere.</li></ul>",
+        "<p>Keep anything you don’t recognise until you know what made it. <a href=\"/blog/can-you-delete-dmg-files-on-mac/\">When DMG files are safe to delete</a>.</p>"
+      ]
+    },
+    {
+      "heading": "Why the total can differ from Finder",
+      "html": [
+        "<p>This tool adds up the size of each file’s contents. Finder’s “on disk” figure can be lower, because macOS stores copies of the same file once and keeps some iCloud files off the disk. Hidden folders and files your browser isn’t allowed to read are not counted.</p>"
+      ]
+    }
+  ],
+  "app": {
+    "heading": "Let the list come to you",
+    "text": "MacEx gathers old installers, forgotten downloads, big old videos, unused apps and duplicates into one review. You tick what should go, and it moves to the normal Trash."
+  },
+  "faq": [
+    {
+      "q": "How do I find the largest files on my Mac without an app?",
+      "a": "Open Finder, press ⌘F, choose This Mac, set the rule to File Size is greater than 500 MB, and sort by size. System Settings › General › Storage also lists large documents. This page is quicker when you want one folder measured."
+    },
+    {
+      "q": "Can this tool scan my whole Mac?",
+      "a": "No. A browser can read only the folder you choose, and it blocks some system folders. Choose your larger folders one at a time."
+    },
+    {
+      "q": "Are my files uploaded?",
+      "a": "No. The page reads file names and sizes on your Mac and sends nothing."
+    },
+    {
+      "q": "Does it delete anything?",
+      "a": "No. It only shows sizes. You remove files in Finder, or review them in MacEx."
+    }
+  ],
+  "related": [
+    {
+      "href": "/blog/find-large-files-on-mac/",
+      "title": "How to find large files on your Mac",
+      "small": "With Finder and System Settings"
+    },
+    {
+      "href": "/tools/duplicate-file-finder/",
+      "title": "Duplicate file finder",
+      "small": "Find identical files in a folder, in your browser"
+    },
+    {
+      "href": "/features/storage-management/",
+      "title": "Free up storage on Mac",
+      "small": "Old installers, big videos and more, reviewed first"
+    },
+    {
+      "href": "/guides/clean-up-downloads-folder-mac/",
+      "title": "Clean up your Downloads folder",
+      "small": "Sort it, trim it and undo it"
+    }
+  ]
+}

@@ -13,6 +13,13 @@
   ],
   "sections": [
     {
+      "heading": "How do I search a PDF on a Mac?",
+      "paragraphs": [
+        "Open it in Preview and press Command-F, then type a word. To find a PDF when you don’t know which file holds the words, press Command-Space and type kind:pdf followed by the word. Spotlight looks inside PDFs that contain real text.",
+        "If neither finds a word you can see on the page, the PDF is probably a scan. Its pages are pictures, and you need text recognition, covered below."
+      ]
+    },
+    {
       "heading": "First, choose the job you actually need done",
       "paragraphs": [
         "There are three different tasks that often get mixed together. You might want to copy a phone number from one screenshot. You might need to find a word inside one PDF. Or you might want to search a whole collection of receipts, screenshots and scanned documents for a phrase you remember.",
@@ -101,6 +108,11 @@
       "title": "Where Mac screenshots are saved",
       "url": "https://macex.app/blog/where-mac-screenshots-are-saved/",
       "note": "change the screenshot destination and keep the Desktop tidy"
+    },
+    {
+      "url": "https://macex.app/tools/spotlight-search-builder/",
+      "title": "Free Mac search builder",
+      "note": "search by kind, date, size and words inside"
     }
   ],
   "image": {
@@ -109,5 +121,6 @@
     "height": 560,
     "alt": "A three-part guide showing Preview Live Text for one image, Preview Find for one text PDF, and MacEx Text Search for recognized words across many images and PDFs.",
     "caption": "Use Preview for a single file; use a searchable text index when you need to find words across a library."
-  }
+  },
+  "updated": "2026-12-14"
 }

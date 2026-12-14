@@ -1,0 +1,16 @@
+    <div class="tool-drop">
+      <input type="file" webkitdirectory multiple tabindex="-1" aria-label="Choose a folder to measure">
+      <button class="button" type="button">Choose a folder</button>
+      <p>or drop a folder here, such as Downloads or Movies.</p>
+    </div>
+    <p class="tool-status" role="status" data-status></p>
+    <div class="tool-sum" data-sum hidden></div>
+    <div data-results hidden>
+      <h3>Largest files</h3>
+      <div class="tool-list" data-files tabindex="0" aria-label="Largest files"></div>
+      <h3>Size by subfolder</h3>
+      <div class="tool-list" data-folders tabindex="0" aria-label="Size by subfolder"></div>
+      <h3>Size by kind</h3>
+      <div class="tool-list" data-kinds tabindex="0" aria-label="Size by kind"></div>
+      <div class="tool-actions"><button class="button ghost" type="button" data-csv>Save every file (CSV)</button></div>
+    </div>

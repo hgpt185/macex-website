@@ -1,0 +1,331 @@
+{
+  "slug": "find-any-file",
+  "title": "MacEx vs Find Any File: Which Mac Search to Use",
+  "og_title": "MacEx vs Find Any File: which Mac file search?",
+  "description": "MacEx vs Find Any File compared: search a whole disk by name, or describe a file you can’t name. Speed, hidden files, text in images, cleanup and price.",
+  "h1": "MacEx vs Find Any File: <em>which Mac search?</em>",
+  "crumb": "MacEx vs Find Any File",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "checked": "Find Any File facts checked on findanyfile.app and the Mac App Store that day.",
+  "answer": "<b>Find Any File</b> reads your disks directly, so it finds files Spotlight misses, including hidden ones, inside packages and on network drives. <b>MacEx</b> is for files you can’t name: describe one, or search the words inside a screenshot, then move, rename or clear what you find. Find Any File is <b>[[$6]]</b> shareware. MacEx is <b>$9.99 once</b>.",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "heading": "At a glance",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Find Any File"
+        ],
+        "rows": [
+          [
+            "Built for",
+            "Finding a file from a description, then managing and clearing files",
+            "Finding any file on any disk by name, date or size"
+          ],
+          [
+            "Price",
+            "$9.99 once (launch price)",
+            "[[$6]] from its site or [[$8.00]] on the Mac App Store"
+          ],
+          [
+            "Trial",
+            "No trial; live demo in the browser",
+            "Shareware: try it first"
+          ],
+          [
+            "macOS",
+            "14 or later",
+            "[[macOS 10.11]] or later"
+          ],
+          [
+            "How it searches",
+            "Its own library of your folders, plus Spotlight for file contents",
+            "Reads the disk, without an index"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "features",
+      "heading": "Feature by feature",
+      "intro": "<b>Partly</b> means the app can do it in a more limited way. “Not listed” means we didn’t find it in Find Any File’s own description.",
+      "table": {
+        "class": "vs4",
+        "corner": "Task",
+        "columns": [
+          "MacEx",
+          "Find Any File",
+          "What’s different"
+        ],
+        "rows": [
+          [
+            "Search the whole disk",
+            {
+              "tag": "no",
+              "text": "Your personal folders, installed apps and up to eight folders you add."
+            },
+            {
+              "tag": "yes",
+              "text": "Any disk or folder."
+            },
+            ""
+          ],
+          [
+            "Hidden and system files",
+            {
+              "tag": "no",
+              "text": "Left out of search."
+            },
+            {
+              "tag": "yes",
+              "text": "Hidden files, packages and a root mode."
+            },
+            ""
+          ],
+          [
+            "Network and external drives",
+            {
+              "tag": "part",
+              "text": "Folders you add to the library."
+            },
+            {
+              "tag": "yes",
+              "text": "Including a NAS."
+            },
+            ""
+          ],
+          [
+            "Find a file by describing it",
+            {
+              "tag": "yes",
+              "text": "“pdfs from last week over 5 mb” becomes filters you can see and edit."
+            },
+            {
+              "tag": "no",
+              "text": "Rules for name, date, size and more."
+            },
+            ""
+          ],
+          [
+            "Search inside documents",
+            {
+              "tag": "part",
+              "text": "<code>containing …</code> uses Spotlight’s index."
+            },
+            {
+              "tag": "part",
+              "text": "Text, zip, docx and xlsx contents."
+            },
+            ""
+          ],
+          [
+            "Words inside screenshots and scanned PDFs",
+            {
+              "tag": "yes",
+              "text": "Optional Text Search, on your Mac."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Saved searches",
+            {
+              "tag": "yes",
+              "text": "Kept in the sidebar."
+            },
+            {
+              "tag": "yes",
+              "text": "Saved searches."
+            },
+            ""
+          ],
+          [
+            "Copy, move and rename files",
+            {
+              "tag": "yes",
+              "text": "It is a file manager as well as a search."
+            },
+            {
+              "tag": "no",
+              "text": "Built for search."
+            },
+            ""
+          ],
+          [
+            "Free up space, reviewed first",
+            {
+              "tag": "yes",
+              "text": "Old installers, forgotten downloads, big old videos, unused apps."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Duplicate finder",
+            {
+              "tag": "yes",
+              "text": "Byte-for-byte check; similar photos listed separately."
+            },
+            {
+              "tag": "part",
+              "text": "A script its developer provides."
+            },
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "where-they-win",
+      "heading": "Where Find Any File is the better choice",
+      "html": [
+        "<p><b>Files that other searches miss.</b> It reads folders directly, so Spotlight’s gaps don’t matter. It can look in hidden folders, inside app packages and, with your password, in protected ones.</p>",
+        "<p><b>Any disk.</b> External drives and network volumes work without adding them to a library first.</p>",
+        "<p><b>Where files sit.</b> Results can be shown as a tree of folders, which helps when an app has left files in many places.</p>",
+        "<p><b>Price and older Macs.</b> It costs less than MacEx and runs on much older systems.</p>"
+      ]
+    },
+    {
+      "id": "where-macex-wins",
+      "heading": "Where MacEx is the better choice",
+      "html": [
+        "<p><b>When the name is the problem.</b> Type <code>screenshots from last week</code> or <code>zips bigger than 1gb</code>. MacEx turns it into filters you can change. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
+        "<p><b>Words inside pictures.</b> Text Search reads screenshots and scanned PDFs on your Mac.</p>",
+        "<p><b>Work on the results.</b> Two panes, batch rename, tags, zip, and undo for moves and renames, in the same window.</p>",
+        "<p><b>Clearing space.</b> MacEx lists old installers, forgotten downloads, big old videos, unused apps and exact duplicates. You choose what goes, and you can put it back. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>"
+      ]
+    },
+    {
+      "id": "price",
+      "heading": "What each costs",
+      "intro": "Checked on the date above.",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Find Any File"
+        ],
+        "rows": [
+          [
+            "Today",
+            "$9.99 once",
+            "[[$6]] direct or [[$8.00]] on the Mac App Store"
+          ],
+          [
+            "Trial",
+            "Browser demo",
+            "Shareware"
+          ]
+        ]
+      },
+      "html": [
+        "<p class=\"note\">MacEx’s $9.99 is a launch price until December 31, 2026; the regular price is $19.99.</p>"
+      ]
+    },
+    {
+      "id": "switching",
+      "heading": "Switching from Find Any File, or using both",
+      "html": [
+        "<p>The two cover different gaps, so many people can use both. Reach for Find Any File when you know part of the name and the file may be anywhere, and for MacEx when you remember only the kind, the time or where it came from.</p>",
+        "<p>MacEx needs no import: it builds a library from your personal folders, and you can add up to eight more in its settings.</p>"
+      ]
+    }
+  ],
+  "verdict": {
+    "heading": "Verdict: MacEx or Find Any File?",
+    "items": [
+      "<b>Choose Find Any File</b> if you need to search whole disks, system folders or a NAS by name.",
+      "<b>Choose MacEx</b> if you describe files rather than name them, and want to organize and clear them in the same app, for $9.99 once."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Find Any File free?",
+      "a": "It is shareware. You can try it first, then pay [[$6]] to the developer, or buy it for [[$8.00]] on the Mac App Store."
+    },
+    {
+      "q": "Why does Find Any File find files Spotlight doesn’t?",
+      "a": "It reads the folders on the disk instead of asking Spotlight’s index, so folders Spotlight skips are included."
+    },
+    {
+      "q": "Is MacEx a good Find Any File alternative?",
+      "a": "For everyday searches in your own folders, yes. For hidden files, system folders or a whole network drive, no: MacEx leaves hidden files out and searches up to 20,000 files in the folders it knows."
+    },
+    {
+      "q": "Can Find Any File search inside documents?",
+      "a": "Yes, in text, zip, docx and xlsx files. MacEx uses Spotlight’s index for text in documents and its own Text Search for images and scanned PDFs."
+    },
+    {
+      "q": "Which one finds duplicates?",
+      "a": "MacEx has a duplicate finder that compares files byte for byte. Find Any File’s developer offers a script for it."
+    },
+    {
+      "q": "Is there a free way to search by kind, size and date?",
+      "a": "Yes. Finder’s search can do it, and the free Mac search builder on this site writes the query for Spotlight or Terminal."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Find Any File",
+      "url": "https://findanyfile.app/"
+    },
+    {
+      "title": "Find Any File on the Mac App Store",
+      "url": "https://apps.apple.com/app/find-any-file/id402569179"
+    }
+  ],
+  "related": [
+    {
+      "href": "/compare/",
+      "title": "All comparisons",
+      "small": "Every MacEx comparison, with prices side by side"
+    },
+    {
+      "href": "/compare/everything-for-mac/",
+      "title": "Everything for Mac",
+      "small": "Whole-disk search apps compared"
+    },
+    {
+      "href": "/compare/houdahspot/",
+      "title": "MacEx vs HoudahSpot",
+      "small": "Power search on Spotlight against MacEx"
+    },
+    {
+      "href": "/compare/best-finder-alternatives-mac/",
+      "title": "Best Finder alternatives",
+      "small": "Ten Mac file managers compared"
+    },
+    {
+      "href": "/features/file-search/",
+      "title": "Find files by describing them",
+      "small": "How MacEx search reads a sentence"
+    },
+    {
+      "href": "/features/storage-management/",
+      "title": "Free up storage on Mac",
+      "small": "What’s safe to clear, reviewed by you"
+    },
+    {
+      "href": "/features/file-management/",
+      "title": "Split View and batch rename",
+      "small": "Everyday file management in MacEx"
+    },
+    {
+      "href": "/compare/forklift/",
+      "title": "MacEx vs ForkLift",
+      "small": "The transfer specialist against MacEx"
+    },
+    {
+      "href": "/tools/",
+      "title": "Free file tools",
+      "small": "Five in-browser tools, nothing uploaded"
+    }
+  ]
+}

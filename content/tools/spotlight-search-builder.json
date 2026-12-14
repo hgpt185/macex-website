@@ -1,0 +1,78 @@
+{
+  "slug": "spotlight-search-builder",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "tool": "search",
+  "crumb": "Mac search builder",
+  "title": "Mac File Search Builder: Spotlight and mdfind | MacEx",
+  "description": "Build an exact Mac file search from what you remember: kind, size, date and words inside. Get a Spotlight search and an mdfind command to copy.",
+  "h1": "Build a Mac file search <em>from what you remember</em>",
+  "card": "Pick kind, size and date, and copy a ready search for Spotlight or Terminal.",
+  "answer": "Fill in what you remember about the file. You get a command for Terminal and a search you can paste into Spotlight or Finder, so you don’t have to learn either syntax.",
+  "privacy": "Runs in your browser. What you type stays on this page.",
+  "sections": [
+    {
+      "heading": "Which version to use",
+      "html": [
+        "<p><b>Terminal</b> is the exact one. Open Terminal, paste the command and press Return. Each result is a full path; type <code>open -R</code>, a space and the path in quotes to show the file in Finder.</p>",
+        "<p><b>The search field</b> is handier. Press <kbd>⌘</kbd><kbd>Space</kbd>, or <kbd>⌘</kbd><kbd>F</kbd> in Finder, and paste. It has no words for a few things, such as the date a file was added, and dates follow your Mac’s region format.</p>"
+      ]
+    },
+    {
+      "heading": "Three searches to try",
+      "html": [
+        "<ul><li>PDFs larger than 5 MB that arrived in Downloads in the last 7 days.</li><li>Disk images added more than 90 days ago, which are often installers you no longer need.</li><li>Videos larger than 1,000 MB anywhere in your home folder.</li></ul>"
+      ]
+    },
+    {
+      "heading": "If nothing comes up",
+      "html": [
+        "<p>Both versions use the Spotlight index, so they miss folders that are excluded in Spotlight’s settings. <a href=\"/blog/spotlight-not-finding-files-mac/\">What to check when Spotlight misses files</a>.</p>"
+      ]
+    }
+  ],
+  "app": {
+    "heading": "Or type the sentence",
+    "text": "In MacEx you write “pdfs from last week over 5 mb” and it sets the same filters for you, where you can see and change them. It also searches words inside screenshots and scanned PDFs, and downloads by the website they came from."
+  },
+  "faq": [
+    {
+      "q": "What is mdfind?",
+      "a": "A command built into macOS that searches the Spotlight index from Terminal. It only looks things up; it never changes a file."
+    },
+    {
+      "q": "How do I search for a PDF on a Mac?",
+      "a": "Choose PDF as the kind, add a word from its name or text, and copy either search. In Spotlight you can also type kind:pdf followed by the word."
+    },
+    {
+      "q": "How do I search for words inside a document?",
+      "a": "Use the field Words inside the file. Spotlight indexes the text of many formats, including PDFs with real text. A scanned PDF is a picture, so its words may not be found."
+    },
+    {
+      "q": "Why does the size use such long numbers?",
+      "a": "Spotlight reads sizes in bytes, and 5,000,000 bytes is 5 MB. The tool converts megabytes for you."
+    }
+  ],
+  "related": [
+    {
+      "href": "/features/file-search/",
+      "title": "Find files by describing them",
+      "small": "How MacEx search reads a sentence"
+    },
+    {
+      "href": "/blog/find-files-by-date-type-size-mac/",
+      "title": "Find files by date, type and size",
+      "small": "Finder’s search rules, explained"
+    },
+    {
+      "href": "/blog/spotlight-not-finding-files-mac/",
+      "title": "Spotlight not finding files",
+      "small": "What to check first"
+    },
+    {
+      "href": "/compare/everything-for-mac/",
+      "title": "Everything for Mac",
+      "small": "Whole-disk search apps compared"
+    }
+  ]
+}

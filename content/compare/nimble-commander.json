@@ -1,0 +1,360 @@
+{
+  "slug": "nimble-commander",
+  "title": "MacEx vs Nimble Commander: A Simpler Alternative",
+  "og_title": "MacEx vs Nimble Commander: which Mac file manager?",
+  "description": "MacEx vs Nimble Commander compared: two panes, shortcuts, terminal, archives, servers, search, cleanup and price. See which Mac file manager suits you.",
+  "h1": "MacEx vs Nimble Commander: <em>which Mac file manager?</em>",
+  "crumb": "MacEx vs Nimble Commander",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "checked": "Nimble Commander facts checked on magnumbytes.com and its GitHub releases that day.",
+  "answer": "<b>Nimble Commander</b> is a free, open source two-pane file manager for people who work from the keyboard. It has tabs, a built-in terminal, archive browsing and FTP, SFTP and WebDAV. <b>MacEx</b> is for people who lose files and run out of space: describe a file to find it, search the words inside screenshots, and clear old files after reviewing them. It also has two panes, batch rename, SFTP and SMB, for <b>$9.99 once</b>.",
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "heading": "At a glance",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Nimble Commander"
+        ],
+        "rows": [
+          [
+            "Built for",
+            "Finding, organizing and cleaning up files, plus everyday two-pane work",
+            "Fast keyboard-driven file work"
+          ],
+          [
+            "Price",
+            "$9.99 once (launch price)",
+            "Free, open source (GPL-3.0)"
+          ],
+          [
+            "Latest release",
+            "0.8.12, November 14, 2026",
+            "[[1.9.0]], November 1, 2026"
+          ],
+          [
+            "Macs",
+            "macOS 14 or later, Apple silicon and Intel",
+            "See its site or the Mac App Store"
+          ],
+          [
+            "Learning curve",
+            "Sidebar, search box and menus",
+            "More than 100 actions with shortcuts"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "features",
+      "heading": "Feature by feature",
+      "intro": "<b>Partly</b> means the app can do it in a more limited way. “Not listed” means we didn’t find it in Nimble Commander’s own description.",
+      "table": {
+        "class": "vs4",
+        "corner": "Task",
+        "columns": [
+          "MacEx",
+          "Nimble Commander",
+          "What’s different"
+        ],
+        "rows": [
+          [
+            "Folders side by side",
+            {
+              "tag": "yes",
+              "text": "Two panes; <kbd>F5</kbd> copies, <kbd>F6</kbd> moves."
+            },
+            {
+              "tag": "yes",
+              "text": "Classic two-pane layout."
+            },
+            ""
+          ],
+          [
+            "Tabs",
+            {
+              "tag": "no",
+              "text": "Not supported."
+            },
+            {
+              "tag": "yes",
+              "text": "Tabbed panes."
+            },
+            ""
+          ],
+          [
+            "Find a file by describing it",
+            {
+              "tag": "yes",
+              "text": "“pdfs from last week over 5 mb” becomes filters you can see and edit."
+            },
+            {
+              "tag": "part",
+              "text": "Search by attributes and contents, or through Spotlight."
+            },
+            ""
+          ],
+          [
+            "Words inside screenshots and scanned PDFs",
+            {
+              "tag": "yes",
+              "text": "Optional Text Search, on your Mac."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Downloads grouped by website",
+            {
+              "tag": "yes",
+              "text": "<kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd>."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Free up space, reviewed first",
+            {
+              "tag": "yes",
+              "text": "Old installers, forgotten downloads, big old videos, unused apps."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Duplicate finder",
+            {
+              "tag": "yes",
+              "text": "Byte-for-byte check; similar photos listed separately."
+            },
+            {
+              "tag": "no",
+              "text": "Not listed."
+            },
+            ""
+          ],
+          [
+            "Batch rename",
+            {
+              "tag": "yes",
+              "text": "Find and replace or a template, every name previewed."
+            },
+            {
+              "tag": "yes",
+              "text": "Patterns, counters, dates, search and replace, letter case."
+            },
+            ""
+          ],
+          [
+            "Archives",
+            {
+              "tag": "part",
+              "text": "Zip and unzip only."
+            },
+            {
+              "tag": "yes",
+              "text": "Browses zip, 7z, RAR, tar and gzip like folders; creates zip."
+            },
+            ""
+          ],
+          [
+            "Built-in terminal",
+            {
+              "tag": "no",
+              "text": "Not supported."
+            },
+            {
+              "tag": "yes",
+              "text": "Terminal emulator that follows the panel."
+            },
+            ""
+          ],
+          [
+            "Servers",
+            {
+              "tag": "part",
+              "text": "SFTP and SMB."
+            },
+            {
+              "tag": "yes",
+              "text": "FTP, SFTP, WebDAV and network shares."
+            },
+            ""
+          ],
+          [
+            "Finder tags",
+            {
+              "tag": "yes",
+              "text": "Add or remove on many files at once."
+            },
+            {
+              "tag": "yes",
+              "text": "Create, edit and search tags."
+            },
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "where-they-win",
+      "heading": "Where Nimble Commander is the better choice",
+      "html": [
+        "<p><b>It is free and open source.</b> There is nothing to buy, and the code is on GitHub.</p>",
+        "<p><b>Keyboard work.</b> More than a hundred actions have shortcuts, and the keys, colors and layout can be changed.</p>",
+        "<p><b>Technical tools.</b> A terminal that follows the panel, an admin mode, a viewer for text and hex, symbolic links and external tools. MacEx has none of these.</p>",
+        "<p><b>Archives and servers.</b> It opens 7z, RAR and tar as folders and connects to FTP and WebDAV. MacEx handles zip, SFTP and SMB.</p>"
+      ]
+    },
+    {
+      "id": "where-macex-wins",
+      "heading": "Where MacEx is the better choice",
+      "html": [
+        "<p><b>Finding files you can’t name.</b> Type what you remember, such as <code>pdfs from gmail last month</code>, and MacEx shows the filters it understood. Text Search also finds words inside screenshots and scanned PDFs. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
+        "<p><b>Clearing space.</b> MacEx lists old installers, forgotten downloads, big old videos, unused apps and exact duplicates. You choose what goes, and you can put it back. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>",
+        "<p><b>Less to learn.</b> MacEx opens on a library sorted by kind. The two-pane view is there when you want it, not the starting point.</p>",
+        "<p><b>Downloads you can trace.</b> Files are grouped by the website they came from, and Tidy Downloads sorts loose ones into folders in one step.</p>"
+      ]
+    },
+    {
+      "id": "price",
+      "heading": "What each costs",
+      "intro": "Checked on the date above.",
+      "table": {
+        "columns": [
+          "MacEx",
+          "Nimble Commander"
+        ],
+        "rows": [
+          [
+            "Today",
+            "$9.99 once",
+            "Free"
+          ],
+          [
+            "Updates",
+            "Included",
+            "Free"
+          ],
+          [
+            "Three years",
+            "$9.99",
+            "Free"
+          ]
+        ]
+      },
+      "html": [
+        "<p class=\"note\">MacEx’s $9.99 is a launch price until December 31, 2026; the regular price is $19.99.</p>"
+      ]
+    },
+    {
+      "id": "switching",
+      "heading": "Switching from Nimble Commander, or using both",
+      "html": [
+        "<p>MacEx reads your folders in place, so there is nothing to import. Press <kbd>⌘</kbd><kbd>\\</kbd> for Split View, <kbd>F5</kbd> to copy and <kbd>F6</kbd> to move to the other pane, and <kbd>⌘</kbd><kbd>/</kbd> to see every shortcut.</p>",
+        "<p>Both apps work on the same folders, so you can keep Nimble Commander for terminal and archive work and use MacEx for search and cleanup.</p>"
+      ]
+    }
+  ],
+  "verdict": {
+    "heading": "Verdict: MacEx or Nimble Commander?",
+    "items": [
+      "<b>Choose Nimble Commander</b> if you want a free two-pane manager with a terminal, tabs and wide archive support, and you like working from the keyboard.",
+      "<b>Choose MacEx</b> if your trouble is finding files and freeing space, and you want two panes and batch rename without much setup, for $9.99 once."
+    ]
+  },
+  "faq": [
+    {
+      "q": "Is Nimble Commander free?",
+      "a": "Yes. It is free and open source under the GPL-3.0 licence, from its website or the Mac App Store."
+    },
+    {
+      "q": "Is Nimble Commander still maintained?",
+      "a": "Yes. Version [[1.9.0]] was released on November 1, 2026."
+    },
+    {
+      "q": "Is MacEx a good Nimble Commander alternative?",
+      "a": "Yes, if you want help finding and clearing files in a simpler app. It is not a match if you depend on a built-in terminal, tabs, 7z or RAR archives, FTP or WebDAV."
+    },
+    {
+      "q": "Does MacEx have the same shortcuts?",
+      "a": "Some. F5 copies and F6 moves to the other pane, as in commander-style apps. MacEx has fewer shortcuts overall and they can’t be remapped one by one."
+    },
+    {
+      "q": "Can Nimble Commander find duplicate files?",
+      "a": "Its feature list doesn’t mention a duplicate finder. MacEx has one that compares files byte for byte."
+    },
+    {
+      "q": "Does MacEx open RAR or 7z files?",
+      "a": "No. MacEx compresses and extracts zip only."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nimble Commander features",
+      "url": "https://magnumbytes.com/"
+    },
+    {
+      "title": "Nimble Commander releases (GitHub)",
+      "url": "https://github.com/mikekazakov/nimble-commander/releases"
+    }
+  ],
+  "related": [
+    {
+      "href": "/compare/",
+      "title": "All comparisons",
+      "small": "Every MacEx comparison, with prices side by side"
+    },
+    {
+      "href": "/compare/best-finder-alternatives-mac/",
+      "title": "Best Finder alternatives",
+      "small": "Ten Mac file managers compared"
+    },
+    {
+      "href": "/compare/double-commander/",
+      "title": "MacEx vs Double Commander",
+      "small": "A cross-platform commander against MacEx"
+    },
+    {
+      "href": "/compare/marta/",
+      "title": "MacEx vs Marta",
+      "small": "Free keyboard-first beta against MacEx"
+    },
+    {
+      "href": "/compare/commander-one/",
+      "title": "MacEx vs Commander One",
+      "small": "Free dual-pane app against MacEx"
+    },
+    {
+      "href": "/compare/total-commander-mac/",
+      "title": "Total Commander for Mac",
+      "small": "Two panes, F5 and F6 in MacEx"
+    },
+    {
+      "href": "/features/file-management/",
+      "title": "Split View and batch rename",
+      "small": "Everyday file management in MacEx"
+    },
+    {
+      "href": "/features/file-search/",
+      "title": "Find files by describing them",
+      "small": "How MacEx search reads a sentence"
+    },
+    {
+      "href": "/features/storage-management/",
+      "title": "Free up storage on Mac",
+      "small": "What’s safe to clear, reviewed by you"
+    }
+  ]
+}

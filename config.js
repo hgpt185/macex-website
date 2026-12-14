@@ -209,6 +209,7 @@ window.umamiConfig = Object.assign({}, window.umamiConfig, {
       all('[data-offer]').forEach(el => { el.hidden = over; });
       all('[data-offer-owners]').forEach(el => { el.textContent = o.owners; });
     }
+    all('[data-price-now]').forEach(el => { el.textContent = money(plans[0].price); });
     all('[data-version]').forEach(el => { el.textContent = C.version; });
     all('[data-support]').forEach(a => { if (C.supportEmail) { a.href = 'mailto:' + C.supportEmail; a.hidden = false; } else a.hidden = true; });
 

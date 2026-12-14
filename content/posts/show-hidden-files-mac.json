@@ -1,6 +1,6 @@
 {
   "slug": "show-hidden-files-mac",
-  "title": "Show Hidden Files on Mac in Finder",
+  "title": "How to Show Hidden Files and Folders on Mac",
   "description": "Reveal hidden files in Finder with a quick shortcut, open your user Library directly, and learn what showing hidden items does—and does not do on your Mac.",
   "date": "2026-11-29",
   "category": "Finder tips",
@@ -13,6 +13,13 @@
     "Names that begin with a period, such as .zshrc, are hidden by default in macOS."
   ],
   "sections": [
+    {
+      "heading": "How do I see hidden files on a Mac?",
+      "paragraphs": [
+        "Open the folder in Finder and press Shift-Command-Period. Hidden files and folders appear dimmed. Press the same keys again to hide them.",
+        "The shortcut works in Finder windows and in Open and Save dialogs, so you can also pick a hidden file when an app asks for one."
+      ]
+    },
     {
       "heading": "Show hidden files with the Finder shortcut",
       "paragraphs": [
@@ -86,5 +93,6 @@
       "url": "https://macex.app/features/file-management/",
       "note": "Browse folders, show hidden files, and use the path bar and Split View."
     }
-  ]
+  ],
+  "updated": "2026-12-14"
 }

@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Free Batch Rename Tool for Mac: Preview First | MacEx</title>
+  <meta name="description" content="Batch rename files on Mac for free: find and replace, add numbers, change case, preview every name and copy a Terminal command that never overwrites.">
+  <meta name="theme-color" content="#f7f9fc">
+  <link rel="canonical" href="https://macex.app/tools/batch-rename/">
+  <meta property="og:site_name" content="MacEx">
+  <meta property="og:url" content="https://macex.app/tools/batch-rename/">
+  <meta property="og:title" content="Free Batch Rename Tool for Mac: Preview First | MacEx">
+  <meta name="twitter:title" content="Free Batch Rename Tool for Mac: Preview First | MacEx">
+  <meta name="twitter:description" content="Batch rename files on Mac for free: find and replace, add numbers, change case, preview every name and copy a Terminal command that never overwrites.">
+  <meta property="og:description" content="Batch rename files on Mac for free: find and replace, add numbers, change case, preview every name and copy a Terminal command that never overwrites.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://macex.app/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://macex.app/assets/og-image.png">
+  <link rel="icon" href="../../assets/mascot.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../../site.webmanifest">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://macex.app/tools/batch-rename/#page",
+        "name": "Batch rename files on Mac, free",
+        "description": "Batch rename files on Mac for free: find and replace, add numbers, change case, preview every name and copy a Terminal command that never overwrites.",
+        "url": "https://macex.app/tools/batch-rename/",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://macex.app/#organization"
+        },
+        "dateModified": "2026-12-14",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any, in a web browser",
+        "isAccessibleForFree": true,
+        "datePublished": "2026-12-14"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://macex.app/#organization",
+        "name": "MacEx",
+        "url": "https://macex.app/",
+        "logo": "https://macex.app/assets/icon-512.png"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "MacEx",
+            "item": "https://macex.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Free tools",
+            "item": "https://macex.app/tools/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Batch rename",
+            "item": "https://macex.app/tools/batch-rename/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can Finder batch rename files?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Select the files, Control-click and choose Rename. Finder can replace text, add text, or apply a name with a number or date. It shows one example name, not the full list."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can this page rename the files itself?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It only prepares the names and the command. Terminal does the renaming when you run it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will it overwrite files?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The command uses mv -n, so a file is skipped if its new name is already taken."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it change file extensions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Everything after the last dot stays as it is."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=Manrope:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="../../style.css?v=2026121401">
+  <link rel="stylesheet" href="../../docs/docs.css?v=20261118">
+  <script src="../../config.js" defer></script>
+  <link rel="stylesheet" href="../../article.css?v=20261214">
+  <link rel="stylesheet" href="../../tools/tools.css?v=20261214">
+  <script src="../../tools/tools.js?v=20261214" defer></script>
+  <script defer src="https://analytics.hemeshgupta.com/script.js" data-website-id="39604b49-3ffd-480a-bede-91caf13c1414"></script>
+</head>
+<body>
+<!-- Generated by scripts/build_tools.py from content/tools/batch-rename. Edit the source, not this file. -->
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+  </defs>
+</svg>
+
+<header class="docs-bar">
+  <div class="docs-bar-in">
+    <a class="brand" href="../../" aria-label="MacEx home"><img src="../../assets/mascot.svg" alt="" width="32" height="32">MacEx</a>
+    <a class="site-link" style="margin-left:auto" href="../../features/">Features</a>
+    <a class="site-link" href="../">Free tools</a>
+    <a class="site-link" href="../../docs/">Docs</a>
+    <a class="button small" href="../../#pricing"><span>Get MacEx · <span data-price-now>$9.99</span></span></a>
+  </div>
+</header>
+
+<main id="main" class="container cmp">
+  <nav class="crumbs-nav" aria-label="Breadcrumb"><a href="../../">MacEx</a> › <a href="../">Free tools</a> › Batch rename</nav>
+  <h1>Batch rename files on Mac, <em>free</em></h1>
+  <p class="updated">Free, no sign-up. Updated <time datetime="2026-12-14">December 14, 2026</time></p>
+  <div class="answer">Choose files or paste their names, set the pattern and check every new name. The page then gives you a command for Terminal that renames them and never overwrites an existing file.</div>
+
+  <section class="tool" id="tool" data-tool="rename" aria-label="Batch rename files on Mac, free">
+    <div class="tool-drop">
+      <input type="file" multiple tabindex="-1" aria-label="Choose files to rename">
+      <button class="button" type="button">Choose files</button>
+      <p>or drop files here. Only their names are used.</p>
+    </div>
+    <div class="tool-fields" style="margin-top:18px">
+      <label class="wide">File names, one per line
+        <textarea name="names" spellcheck="false" autocapitalize="off">IMG_2041.HEIC
+IMG_2042.HEIC
+IMG_2043.HEIC</textarea></label>
+      <label>Find<input name="find" autocapitalize="off" spellcheck="false" placeholder="IMG_"></label>
+      <label>Replace with<input name="replace" autocapitalize="off" spellcheck="false" placeholder="leave empty to remove"></label>
+      <label class="wide">New name ({name} is the current name, {n} is a number)<input name="template" value="Lisbon {n}" autocapitalize="off" spellcheck="false"></label>
+      <label>Start numbering at<input name="start" type="number" min="0" value="1"></label>
+      <label>Digits<select name="digits"><option value="1">1, 2, 3</option><option value="2">01, 02, 03</option><option value="3" selected>001, 002, 003</option><option value="4">0001, 0002</option></select></label>
+      <label>Letters<select name="letters"><option value="">Leave as they are</option><option value="lower">lowercase</option><option value="upper">UPPERCASE</option></select></label>
+      <label class="check"><input name="trim" type="checkbox">Turn underscores and double spaces into one space</label>
+    </div>
+    <p class="tool-status" role="status" data-status></p>
+    <div class="tool-list" data-list tabindex="0" aria-label="Preview of new names" hidden></div>
+    <div data-results hidden>
+      <h3>Rename them with Terminal</h3>
+      <p>In Terminal, type <code>cd</code> and a space, drag the folder that holds the files into the window and press Return. Then paste this and press Return.</p>
+      <div class="tool-out"><pre data-script tabindex="0"></pre><button class="button small" type="button" data-copy>Copy</button></div>
+    </div>
+    <p class="tool-privacy">Runs in your browser. Only file names are used, and they stay on your Mac.</p>
+    <noscript><p>This tool needs JavaScript.</p></noscript>
+  </section>
+
+  <h2>How to use it</h2>
+  <ol><li>Choose the files, all from one folder. Their names fill the box in order.</li><li>Use <b>Find</b> and <b>Replace with</b> to change part of each name, or write a pattern such as <code>Lisbon {n}</code>.</li><li>Check the preview. Clashes and names macOS won’t accept are marked, and the command stays hidden until they are fixed.</li><li>Open Terminal, go to the folder as described above and paste the command.</li></ol>
+
+  <h2>What you can put in the pattern</h2>
+  <ul><li><code>{name}</code>: the current name, after find and replace.</li><li><code>{n}</code>: a number that counts up, with as many digits as you choose.</li></ul>
+  <p><code>2026 {name}</code> adds a year in front. <code>Invoice {n}</code> replaces the name. The extension, such as <code>.jpg</code>, always stays.</p>
+
+  <h2>Why the command is safe to run</h2>
+  <p>Every line uses <code>mv -n</code>, which skips a file instead of replacing one that already has the new name. When new names overlap with old ones, for example when 1, 2, 3 becomes 2, 3, 4, the files pass through temporary names so none is lost.</p>
+  <p>Terminal has no undo for this. Copy the list of old names first if you may want them back.</p>
+
+  <aside class="tool-app" aria-label="MacEx for Mac">
+    <h2>Rename without Terminal, and undo it</h2>
+    <p>MacEx renames up to 10,000 items at once with the same kind of live preview. It flags clashes, keeps extensions and puts everything back with ⌘Z. MacEx costs $9.99 once, with no subscription and no account. It needs macOS 14 or later.</p>
+    <div class="row-cta"><a class="button" href="../../#pricing" data-buy>Get MacEx · $9.99</a><a class="button ghost" href="../../#mac-stage">Try the live demo <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+  </aside>
+
+  <h2 id="faq">Questions</h2>
+  <div class="faq-list">
+    <h3>Can Finder batch rename files?</h3>
+    <p>Yes. Select the files, Control-click and choose Rename. Finder can replace text, add text, or apply a name with a number or date. It shows one example name, not the full list.</p>
+    <h3>Can this page rename the files itself?</h3>
+    <p>No. It only prepares the names and the command. Terminal does the renaming when you run it.</p>
+    <h3>Will it overwrite files?</h3>
+    <p>No. The command uses mv -n, so a file is skipped if its new name is already taken.</p>
+    <h3>Does it change file extensions?</h3>
+    <p>No. Everything after the last dot stays as it is.</p>
+  </div>
+
+  <h2>Related</h2>
+  <ul class="related-links">
+    <li><a href="../../blog/batch-rename-files-finder-mac/">Batch rename files in Finder<small>Replace Text, Add Text and Format</small></a></li>
+    <li><a href="../../features/file-management/">Split View and batch rename<small>Two panes, previews and undo</small></a></li>
+    <li><a href="../../tools/compare-folders/">Compare two folders<small>Find missing and different files before a merge</small></a></li>
+    <li><a href="../../tools/spotlight-search-builder/">Mac search builder<small>Turn what you remember into a search</small></a></li>
+  </ul>
+</main>
+
+<footer class="docs-foot"><div><span>MacEx. Your Mac, explored.</span><span><a href="../../">MacEx home</a> · <a href="../">Free tools</a> · <a href="../../compare/">Compare</a> · <a href="../../docs/">Docs</a> · <a href="../../#pricing">Pricing</a></span></div></footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
   "slug": "finder-smart-folders",
-  "title": "Finder Smart Folders: a project view without moving files",
+  "title": "What Is a Smart Folder on Mac, and How Do You Use One?",
   "description": "Build a saved Finder search for active work, understand what Smart Folders actually store, and choose rules that stay useful as your projects grow.",
   "date": "2026-11-14",
   "category": "Mac workflows",
@@ -12,6 +12,13 @@
     "Treat files in search results as originals: moving or deleting a result affects the actual file."
   ],
   "sections": [
+    {
+      "heading": "What is a Smart Folder on a Mac?",
+      "paragraphs": [
+        "A Smart Folder is a saved search that looks like a folder. You set rules, such as PDFs opened this month, and Finder lists every file that matches. The list updates by itself as files change.",
+        "The files stay where they are. Deleting the Smart Folder removes the saved search, not the files in it. Moving a file you see in the list to the Trash does delete that file, so be careful with Command-A."
+      ]
+    },
     {
       "heading": "Choose a question you ask more than once",
       "paragraphs": [
@@ -73,6 +80,12 @@
       "title": "Saved searches in MacEx",
       "url": "https://macex.app/features/file-search/",
       "note": "plain-word searches you can keep in the sidebar"
+    },
+    {
+      "url": "https://macex.app/tools/spotlight-search-builder/",
+      "title": "Free Mac search builder",
+      "note": "turn what you remember into a Finder search"
     }
-  ]
+  ],
+  "updated": "2026-12-14"
 }

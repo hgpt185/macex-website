@@ -45,6 +45,11 @@ Not supported (as of version 0.8.12): tabs, multiple windows, column view, built
 - [MacEx vs Marta](https://macex.app/compare/marta/): free keyboard-first beta with Lua plugins against MacEx
 - [MacEx vs Cosmil](https://macex.app/compare/cosmil/): Cosmil is stronger for multi-pane layouts and servers (SFTP, FTP, FTPS, SMB, WebDAV); MacEx for search, batch rename and cleanup
 - [MacEx vs Dorian](https://macex.app/compare/dorian/): Dorian is a free beta for Mac and Windows with tabs, grid layouts and rich previews; MacEx adds search by description, SFTP and SMB, and cleanup
+- [MacEx vs Nimble Commander](https://macex.app/compare/nimble-commander/): Nimble Commander is free and open source with a terminal, tabs, archives and FTP, SFTP and WebDAV; MacEx adds search by description and cleanup
+- [MacEx vs Double Commander](https://macex.app/compare/double-commander/): Double Commander is free and runs on Windows, Linux and macOS; MacEx is Mac only
+- [MacEx vs Fileside](https://macex.app/compare/fileside/): Fileside tiles any number of panes on Mac and Windows; MacEx has two panes, search by description and cleanup
+- [MacEx vs HoudahSpot](https://macex.app/compare/houdahspot/): HoudahSpot builds detailed Spotlight queries; MacEx reads one sentence and also manages files
+- [MacEx vs Find Any File](https://macex.app/compare/find-any-file/): Find Any File searches whole disks without an index, hidden files included; MacEx finds files you can't name
 - [Total Commander for Mac](https://macex.app/compare/total-commander-mac/): Total Commander is Windows only; how MacEx gives Mac users two panes, F5 copy, F6 move and batch rename, and what it leaves out
 - [File Explorer for Mac](https://macex.app/compare/windows-file-explorer-mac/): Windows Explorer tasks mapped to Finder shortcuts and MacEx
 - [Everything for Mac](https://macex.app/compare/everything-for-mac/): Everything (voidtools) is Windows-only; Find Any File, ProFind, EasyFind, HoudahSpot, Spotlight and MacEx compared for finding files on a Mac, and what MacEx search does not cover (whole-disk and hidden files)
@@ -52,6 +57,12 @@ Not supported (as of version 0.8.12): tabs, multiple windows, column view, built
 - [Free up storage on Mac](https://macex.app/features/storage-management/): what Free Up Space lists, how each group is defined, and how cleanup stays reversible
 - [Find duplicate files on Mac](https://macex.app/guides/find-duplicate-files-mac/): how to find and remove duplicates safely
 - [Clean up your Downloads folder](https://macex.app/guides/clean-up-downloads-folder-mac/): Tidy Downloads, download sources, undo
+- [Free file tools for Mac](https://macex.app/tools/): five free in-browser tools; files are read on the Mac and never uploaded
+- [Duplicate file finder](https://macex.app/tools/duplicate-file-finder/): lists byte-for-byte identical files in a chosen folder
+- [Large file finder](https://macex.app/tools/large-file-finder/): 100 largest files, and size by subfolder and kind
+- [Batch rename](https://macex.app/tools/batch-rename/): previews new names and writes a Terminal command that never overwrites
+- [Mac file search builder](https://macex.app/tools/spotlight-search-builder/): builds Spotlight and mdfind searches by kind, size, date and words
+- [Compare two folders](https://macex.app/tools/compare-folders/): missing, identical and different files before a merge
 - [The MacEx Journal](https://macex.app/blog/): Mac file organization, search tips, and everyday workflows
 - [MacEx Journal article index](https://macex.app/blog/llms.txt): every Journal article with its description
 - [MacEx press and directory kit](https://macex.app/press/): concise verified product description, license and compatibility facts, real app screenshots and contact information

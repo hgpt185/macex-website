@@ -1,0 +1,19 @@
+    <div class="tool-pair">
+    <div class="tool-drop" data-side="a">
+      <input type="file" webkitdirectory multiple tabindex="-1" aria-label="Choose the first folder">
+      <button class="button" type="button">Choose the first folder</button>
+      <p>or drop it here</p>
+    </div>
+    <div class="tool-drop" data-side="b">
+      <input type="file" webkitdirectory multiple tabindex="-1" aria-label="Choose the second folder">
+      <button class="button" type="button">Choose the second folder</button>
+      <p>or drop it here</p>
+    </div>
+    </div>
+    <progress hidden></progress>
+    <p class="tool-status" role="status" data-status></p>
+    <div class="tool-sum" data-sum hidden></div>
+    <div data-results hidden>
+      <div class="tool-list" data-list tabindex="0" aria-label="Comparison of both folders"></div>
+      <div class="tool-actions"><button class="button ghost" type="button" data-csv>Save the list (CSV)</button></div>
+    </div>

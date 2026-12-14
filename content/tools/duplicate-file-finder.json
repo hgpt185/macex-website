@@ -1,0 +1,81 @@
+{
+  "slug": "duplicate-file-finder",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "tool": "duplicates",
+  "crumb": "Duplicate file finder",
+  "title": "Free Duplicate File Finder for Mac, Online | MacEx",
+  "description": "Find duplicate files in any folder on your Mac, free and in your browser. Compares files byte for byte, shows the space they take and uploads nothing.",
+  "h1": "Free duplicate file finder <em>for Mac</em>",
+  "card": "Choose a folder and see identical files, compared byte for byte.",
+  "answer": "Choose a folder and this page lists every set of identical files in it, with the space the extra copies take. Files count as duplicates only if every byte matches, whatever they are called.",
+  "sections": [
+    {
+      "heading": "How to use it",
+      "html": [
+        "<ol><li>Choose a folder, such as Downloads or an old backup. Subfolders are included.</li><li>Wait for the check. Only files of exactly the same size are read, so most folders finish quickly.</li><li>Look at each group and decide which copy to keep.</li><li>In Finder, press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd> or search by name to reach the extra copies, and move them to the Trash.</li></ol>"
+      ]
+    },
+    {
+      "heading": "How it decides two files are the same",
+      "html": [
+        "<p>It groups files by size, compares the first 64 KB, then compares the rest byte by byte. A matching name is not enough, and a different name doesn’t hide a copy. Empty files are skipped.</p>",
+        "<p>Two photos that only look alike are not duplicates here: a resized or edited picture has different bytes.</p>"
+      ]
+    },
+    {
+      "heading": "Before you delete anything",
+      "html": [
+        "<ul><li>Check where each copy lives. A file inside a project, an app’s folder or a photo library may be needed where it is.</li><li>Leave anything inside the Library or System folders alone.</li><li>Move files to the Trash instead of deleting them at once, so you can put them back.</li></ul>"
+      ]
+    }
+  ],
+  "app": {
+    "heading": "Find duplicates across your whole library",
+    "text": "MacEx checks your folders together, suggests which copy to keep, groups similar photos separately, and moves only the files you select to the Trash. You can restore them later from its history."
+  },
+  "faq": [
+    {
+      "q": "Are my files uploaded?",
+      "a": "No. The page reads them on your Mac with your browser and sends nothing. Once the page has loaded, the check also works with Wi-Fi off."
+    },
+    {
+      "q": "Why does Chrome ask to upload files to this site?",
+      "a": "That is Chrome’s standard wording whenever a page asks to read a folder. Accepting lets the page read the files; this page doesn’t send them anywhere."
+    },
+    {
+      "q": "Can it delete the duplicates for me?",
+      "a": "No. A web page can’t remove files from your Mac. You get the list, and you delete the copies in Finder. MacEx can move selected copies to the Trash."
+    },
+    {
+      "q": "Can Finder find duplicate files?",
+      "a": "No. Finder has no duplicate finder. The Photos app has a Duplicates album, but it covers only your photo library."
+    },
+    {
+      "q": "Why were some files not read?",
+      "a": "Usually because they are stored only in iCloud. Download them in Finder first, then run the check again."
+    }
+  ],
+  "related": [
+    {
+      "href": "/guides/find-duplicate-files-mac/",
+      "title": "Find duplicate files on Mac",
+      "small": "What is safe to remove, and how to check"
+    },
+    {
+      "href": "/tools/large-file-finder/",
+      "title": "Large file finder",
+      "small": "See the biggest files and folders"
+    },
+    {
+      "href": "/tools/compare-folders/",
+      "title": "Compare two folders",
+      "small": "Find missing and different files before a merge"
+    },
+    {
+      "href": "/features/storage-management/",
+      "title": "Free up storage on Mac",
+      "small": "Old installers, big videos and more, reviewed first"
+    }
+  ]
+}

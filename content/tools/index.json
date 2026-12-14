@@ -1,0 +1,45 @@
+{
+  "slug": "index",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "title": "Free File Tools for Mac: No Install, No Upload | MacEx",
+  "description": "Free tools for everyday Mac file jobs: find duplicates, spot large files, batch rename, build a Spotlight search and compare folders. Nothing is uploaded.",
+  "h1": "Free file tools <em>for your Mac</em>",
+  "answer": "Five small tools for jobs Finder makes awkward. They run in your browser, read files on your Mac and upload nothing. There is no account and no limit.",
+  "order": [
+    "duplicate-file-finder",
+    "large-file-finder",
+    "batch-rename",
+    "spotlight-search-builder",
+    "compare-folders"
+  ],
+  "sections": [
+    {
+      "heading": "What a web page can and can’t do",
+      "html": [
+        "<p>A browser can read the folder you choose, so these tools can list, measure and compare files. It can’t move or delete them, search your whole Mac, or keep watching a folder. That makes the tools safe to try: the most they can do is show you something.</p>"
+      ]
+    }
+  ],
+  "app": {
+    "heading": "Want this without choosing a folder each time?",
+    "text": "MacEx is a Mac file manager that does these jobs on your whole library: it finds files from a description, checks duplicates byte for byte, previews batch renames, and moves what you select to the normal Trash."
+  },
+  "related": [
+    {
+      "href": "/features/file-search/",
+      "title": "Find files by describing them",
+      "small": "How MacEx search reads a sentence"
+    },
+    {
+      "href": "/features/storage-management/",
+      "title": "Free up storage on Mac",
+      "small": "Old installers, big videos and more, reviewed first"
+    },
+    {
+      "href": "/guides/find-duplicate-files-mac/",
+      "title": "Find duplicate files on Mac",
+      "small": "What is safe to remove, and how to check"
+    }
+  ]
+}

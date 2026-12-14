@@ -1,0 +1,12 @@
+    <div class="tool-drop">
+      <input type="file" webkitdirectory multiple tabindex="-1" aria-label="Choose a folder to check">
+      <button class="button" type="button">Choose a folder</button>
+      <p>or drop a folder here. Nothing is deleted.</p>
+    </div>
+    <progress hidden></progress>
+    <p class="tool-status" role="status" data-status></p>
+    <div class="tool-sum" data-sum hidden></div>
+    <div data-results hidden>
+      <div class="tool-list" data-list tabindex="0" aria-label="Groups of identical files"></div>
+      <div class="tool-actions"><button class="button ghost" type="button" data-csv>Save the list (CSV)</button></div>
+    </div>

@@ -1,0 +1,20 @@
+    <div class="tool-fields">
+      <label>Part of the name<input name="name" autocapitalize="off" spellcheck="false" placeholder="invoice"></label>
+      <label>Words inside the file<input name="text" autocapitalize="off" spellcheck="false" placeholder="deposit"></label>
+      <label>Kind<select name="kind"><option value="">Any kind</option><option value="pdf" selected>PDF</option><option value="image">Image</option><option value="movie">Video</option><option value="audio">Audio</option><option value="spreadsheet">Spreadsheet</option><option value="presentation">Presentation</option><option value="archive">Archive (zip, tar…)</option><option value="installer">Disk image (dmg)</option><option value="app">App</option><option value="folder">Folder</option></select></label>
+      <label>Look in<select name="folder"><option value="home">My home folder</option><option value="downloads">Downloads</option><option value="documents">Documents</option><option value="desktop">Desktop</option><option value="">The whole Mac</option></select></label>
+      <label>Larger than (MB)<input name="min" type="number" min="0" step="any" inputmode="decimal" placeholder="5"></label>
+      <label>Smaller than (MB)<input name="max" type="number" min="0" step="any" inputmode="decimal"></label>
+      <label>Date<select name="date"><option value="modified">Changed</option><option value="created">Created</option><option value="added">Added to its folder</option></select></label>
+      <label>When<select name="when"><option value="within">In the last…</option><option value="older">Longer ago than…</option></select></label>
+      <label>Days<input name="days" type="number" min="0" step="1" inputmode="numeric" value="7"></label>
+    </div>
+    <div data-results hidden>
+      <h3>For Terminal</h3>
+      <div class="tool-out"><pre data-terminal tabindex="0"></pre><button class="button small" type="button" data-copy-terminal>Copy</button></div>
+      <div data-field>
+        <h3>For the Spotlight or Finder search field</h3>
+        <div class="tool-out"><pre data-spotlight tabindex="0"></pre><button class="button small" type="button" data-copy-spotlight>Copy</button></div>
+      </div>
+    </div>
+    <p class="tool-status" role="status" data-status></p>
