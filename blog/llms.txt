@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [How to Recover Deleted Files on Mac: 6 Ways That Work](https://macex.app/blog/recover-deleted-files-mac/): Recover deleted files on a Mac: Put Back from Trash, undo, iCloud Drive Recently Deleted, Time Machine and older versions, plus one-click restore in MacEx.
 - [How to Tag Files on Mac: The Complete Finder Tags Guide](https://macex.app/blog/tag-files-mac-finder-tags/): Tag files on a Mac in Finder: add, remove and rename tags, use the Control-1 to 7 shortcuts, find tagged files fast, and tag many files at once with MacEx.
 - [Finder Keyboard Shortcuts on Mac: The Complete Cheat Sheet](https://macex.app/blog/finder-keyboard-shortcuts-mac/): Every Finder keyboard shortcut worth learning, grouped by task, with Windows File Explorer equivalents, safe cut-and-paste moves and quick ways to open folders.
 - [Find Files on Mac by Date, Type and Size](https://macex.app/blog/find-files-by-date-type-size-mac/): Use Finder search filters to find files by kind, creation or modification date, and size. Combine rules and save repeat searches as Smart Folders.

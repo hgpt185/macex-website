@@ -1,0 +1,128 @@
+{
+  "slug": "recover-deleted-files-mac",
+  "title": "How to Recover Deleted Files on Mac: 6 Ways That Work",
+  "description": "Recover deleted files on a Mac: Put Back from Trash, undo, iCloud Drive Recently Deleted, Time Machine and older versions, plus one-click restore in MacEx.",
+  "date": "2026-12-14",
+  "category": "Mac storage",
+  "art": "search",
+  "intro": "To recover a deleted file on a Mac, open the Trash in the Dock, select the file and choose File > Put Back: it returns to the folder it came from. If the Trash has been emptied, the file is gone from your Mac, and you need a copy elsewhere: iCloud Drive's Recently Deleted (kept for 30 days), a Time Machine backup, or an older version saved by the app. This guide, checked against Apple's macOS documentation on 14 December 2026, goes through all six ways in the order you should try them, and shows how MacEx makes cleanup undoable with a Trash history that restores files to their original folders.",
+  "takeaways": [
+    "Check the Trash first: select the file and choose File > Put Back, or Control-click it and choose Put Back, to return it to its original folder.",
+    "Deleted it seconds ago? Choose Edit > Undo in Finder straight away to reverse the move to Trash.",
+    "Make sure the file is really deleted, not just moved: search by kind and date before you go further.",
+    "Files deleted from iCloud Drive stay in Recently Deleted on iCloud.com for 30 days.",
+    "After the Trash is emptied, Apple says items are permanently deleted; restore them from Time Machine or another backup.",
+    "MacEx keeps a history of the last 500 files it moved to Trash and puts any of them back in their original folder, without replacing anything."
+  ],
+  "sections": [
+    {
+      "heading": "Quick answer: which method to try first",
+      "paragraphs": [
+        "Work through these in order, because each one is faster and safer than the next. 1. The Trash: Put Back restores the file to its original folder. 2. Undo: Edit > Undo in Finder, right after the mistake. 3. Search: the file may have been moved, not deleted. 4. iCloud Drive Recently Deleted: for files in iCloud Drive or on the Desktop and in Documents when those sync to iCloud, for 30 days. 5. Time Machine: for anything that was backed up before you deleted it. 6. Older versions inside the app: for a document you overwrote rather than deleted.",
+        "If none of these has the file, the only remaining options are a copy somewhere else (an email attachment, a USB drive, a colleague) or data recovery software, which can't promise results. Stop saving large files to the same disk in the meantime, so new data has less chance of overwriting what's left."
+      ]
+    },
+    {
+      "heading": "1. Put Back a file from the Trash",
+      "paragraphs": [
+        "When you delete a file in Finder with Command-Delete or by dragging it to the Trash, macOS moves it into the Trash rather than erasing it. Click the Trash icon in the Dock to open it. Select the file, then choose File > Put Back, or Control-click it and choose Put Back. The file returns to the folder it was deleted from. You can also simply drag it out of the Trash to any folder you like.",
+        "If the Trash is full, type the file's name in the search field of the Trash window and click Trash in the search bar so you only search there. Select several files to put them back at once. Put Back needs to know where an item came from; when it isn't offered, drag the file to a folder instead.",
+        "Check one setting while you are here. In Finder > Settings > Advanced, the option Remove items from the Trash after 30 days empties old items automatically. Apple notes that items deleted from iCloud Drive are removed from the Trash after 30 days regardless of this setting. If you rely on the Trash as a safety net, know how long that net is."
+      ]
+    },
+    {
+      "heading": "2. Undo the deletion straight away",
+      "paragraphs": [
+        "If you have just moved something to the Trash by mistake, choose Edit > Undo in Finder (Command-Z) before you do anything else. Finder reverses the last action, so the file goes back where it was. This only works for the most recent Finder actions, so use Put Back if you have done other things since.",
+        "Undo also covers the near-misses that feel like deletions: a file dragged into the wrong folder, or a rename you regret. Command-Z right after the action reverses it."
+      ]
+    },
+    {
+      "heading": "3. Make sure the file is really gone",
+      "paragraphs": [
+        "Many lost files were moved, not deleted: dropped into the wrong folder during a drag, saved to Downloads instead of Documents, or renamed by an app. Before restoring a backup, search for it. Press Command-Space and type part of its name in Spotlight, or in a Finder window search This Mac and add Kind and Last modified date criteria to narrow the results.",
+        "If you can't remember the name, describe the file instead. In MacEx you can type a plain search such as pdfs from last week or spreadsheets modified yesterday, and MacEx turns it into kind and date filters you can adjust. Searches like images from gmail find downloads by the site they came from, which often surfaces a file you thought you had deleted."
+      ]
+    },
+    {
+      "heading": "4. Recover files deleted from iCloud Drive",
+      "paragraphs": [
+        "Files you delete from iCloud Drive on a Mac go to the Trash first, so try Put Back there. If the Trash has already been emptied, go to icloud.com/iclouddrive in a browser, sign in, click Recently Deleted in the sidebar, select the files and click Recover, or click Recover All. Apple says files are removed from Recently Deleted after 30 days.",
+        "Apple also lists two more places to look: an iCloud Drive (Archive) folder in your home folder, and icloud.com/recovery, where you click Restore Files, select the files listed and click Restore. Avoid changing iCloud Drive while a data recovery is running; Apple warns that it can interrupt the process. Photos has its own Recently Deleted album in the Photos app for pictures and videos."
+      ]
+    },
+    {
+      "heading": "5. Restore from a Time Machine backup",
+      "paragraphs": [
+        "Once the Trash is emptied, Apple is clear that the items are permanently deleted and no longer available on your Mac. A backup is then the reliable way back. With your Time Machine disk connected (or your network backup reachable), open a Finder window for the folder the file was in; for a file that was on the Desktop, you can skip this.",
+        "Open Time Machine with Spotlight: press Command-Space and type Time Machine. A message may appear while your Mac connects to the backup disk. Use the arrows next to the Finder windows to step back through backups; the selected backup is highlighted in red in the timeline on the right. When you see the file, select it and click Restore. Apple says restored items return to their original location. You can restore several items, whole folders or the entire disk this way."
+      ]
+    },
+    {
+      "heading": "6. Get back an older version of a document",
+      "paragraphs": [
+        "Sometimes the file is still there but its content is wrong: you deleted pages from a document, or saved over the version you needed. Many Mac apps, such as TextEdit, Preview and Pages, keep versions as you work. Open the document and choose File > Revert To > Browse All Versions. Pick the version you want and click Restore, or hold Option to restore a copy alongside the current one.",
+        "Apple's Time Machine guide points to the same Browse All Versions command, which can also show versions from your Time Machine backup. For apps that don't support versions, use Time Machine to restore a copy of the file from before the change."
+      ]
+    },
+    {
+      "heading": "Make cleanup undoable with MacEx",
+      "paragraphs": [
+        "Most accidental deletions happen during a cleanup: clearing Downloads, deleting duplicates, removing old videos to free space. Finder's Put Back works until the Trash is emptied, but when hundreds of files went to the Trash at once it is hard to see what came from where. MacEx is a Mac file manager built around a library of all your files, and it is designed so that cleanup can be undone.",
+        "Every file MacEx moves to Trash is recorded. Click the Trash icon at the bottom of the MacEx sidebar to see the last 500 files it moved there, with the folder each one came from. Choose a file and restore it: it goes back to its original folder, and restoring never replaces a file that is already there. Right after an action, Command-Z also undoes moves, renames and moves to Trash, and Tidy Downloads can be undone in one step.",
+        "Deleting is careful in the first place. Free Up Space (Shift-Command-K) groups old installers, forgotten downloads, old screenshots, large files and big old videos, but nothing is ticked for you: you open each group, pick files and review the list before anything moves to Trash. The duplicate finder only groups exact copies after a byte-for-byte check, and you choose which copy to keep. MacEx never deletes a file for good; files sit in the normal Trash until you empty it.",
+        "To try it: download MacEx from macex.app, open it and let it build your library. Run a cleanup with Free Up Space or Duplicates, then open the Trash page in the sidebar to see every file listed with its original folder, ready to restore. MacEx is a one-time purchase of $9.99 with no account or subscription, and it runs on macOS 14 or later. Search and text recognition run on your Mac."
+      ]
+    },
+    {
+      "heading": "Which recovery method fits your situation?",
+      "paragraphs": [
+        "File still in the Trash: File > Put Back, or restore it from the MacEx Trash page if MacEx moved it. Deleted a moment ago: Edit > Undo (Command-Z). Not sure it was deleted: Spotlight, Finder search, or a plain-language search in MacEx. Deleted from iCloud Drive and the Trash is empty: Recently Deleted on iCloud.com within 30 days. Trash emptied, file was on your Mac: Time Machine or another backup. File exists but the content changed: File > Revert To > Browse All Versions.",
+        "The best recovery is the one you never need. Turn on Time Machine with an external disk, keep important folders in iCloud Drive or another synced service, and do your cleanups in a tool that shows you what goes before it goes and lets you put it back afterwards."
+      ]
+    },
+    {
+      "heading": "Frequently asked questions",
+      "paragraphs": [
+        "Can I recover files after emptying the Trash on a Mac? Not from the Mac itself through macOS: Apple says emptied items are permanently deleted. Restore them from Time Machine or another backup, or from Recently Deleted on iCloud.com if they were in iCloud Drive.",
+        "How long do files stay in the Mac Trash? Until you empty it, unless Remove items from the Trash after 30 days is turned on in Finder > Settings > Advanced. Items deleted from iCloud Drive are removed from the Trash after 30 days regardless.",
+        "Why is Put Back missing for some files? Put Back needs a record of where the item came from. If it isn't offered, drag the file out of the Trash to the folder you want.",
+        "Does MacEx delete files permanently? No. MacEx moves files to the normal macOS Trash, keeps a history of the last 500 it moved, and can restore each one to its original folder until you empty the Trash."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Apple Support: Delete files and folders on Mac",
+      "url": "https://support.apple.com/guide/mac-help/delete-files-and-folders-on-mac-mchlp1093/mac"
+    },
+    {
+      "title": "Apple Support: If you're missing files in iCloud Drive",
+      "url": "https://support.apple.com/en-gb/111763"
+    },
+    {
+      "title": "Apple Support: Restore items backed up with Time Machine on Mac",
+      "url": "https://support.apple.com/guide/mac-help/restore-files-mh11422/mac"
+    },
+    {
+      "title": "MacEx documentation: Trash and restore",
+      "url": "https://macex.app/docs/"
+    },
+    {
+      "title": "MacEx features: Trash history and Free Up Space",
+      "url": "https://macex.app/features/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "Free up storage on your Mac without deleting the wrong thing",
+      "url": "https://macex.app/features/storage-management/",
+      "note": "Reviewed cleanup, duplicates and the Trash history that puts files back."
+    },
+    {
+      "title": "Find duplicate files on Mac safely",
+      "url": "https://macex.app/guides/find-duplicate-files-mac/",
+      "note": "Remove exact copies with a byte-for-byte check and choose which one to keep."
+    }
+  ]
+}
