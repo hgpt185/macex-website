@@ -86,7 +86,7 @@
           ["Three years of updates", "$9.99", "Not known yet"]
         ]
       },
-      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.98.</p>"]
+      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.99.</p>"]
     },
     {
       "id": "switching",

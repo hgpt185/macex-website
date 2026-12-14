@@ -84,7 +84,7 @@
           ["Search by description, text in images, cleanup, duplicates", "$9.99", "Not available"]
         ]
       },
-      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.98. Eltima says the Mac App Store edition of Commander One differs from the edition on its site.</p>"]
+      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.99. Eltima says the Mac App Store edition of Commander One differs from the edition on its site.</p>"]
     },
     {
       "id": "switching",

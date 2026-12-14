@@ -85,7 +85,7 @@
           ["Refunds and trial", "No trial; live demo", "30-day trial; returns within 3 days"]
         ]
       },
-      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.98. The QSpace App Store edition has no trial and no refunds, according to its pricing page.</p>"]
+      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.99. The QSpace App Store edition has no trial and no refunds, according to its pricing page.</p>"]
     },
     {
       "id": "switching",

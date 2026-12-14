@@ -86,7 +86,7 @@
           ["Try before you buy", "Live demo in the browser", "7-day free trial"]
         ]
       },
-      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.98. Bloom advertised a 25% discount code on its site that day.</p>"]
+      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.99. Bloom advertised a 25% discount code on its site that day.</p>"]
     },
     {
       "id": "switching",

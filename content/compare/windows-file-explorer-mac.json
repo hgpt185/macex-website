@@ -85,7 +85,7 @@
         "highlight": "MacEx",
         "rows": [
           ["Finder", "Free, built in", "It is the Mac’s file manager"],
-          ["MacEx", "$9.99 once (launch price; regular $19.98)", "Two panes, F5 and F6, folder sizes, SMB"],
+          ["MacEx", "$9.99 once (launch price; regular $19.99)", "Two panes, F5 and F6, folder sizes, SMB"],
           ["QSpace", "Pro [[$29.99]] list, plus extensions", "Windows key bindings, an address bar you type in"],
           ["Commander One", "Free; PRO [[$29.99]]", "Total Commander-style panels"]
         ]
