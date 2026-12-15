@@ -305,11 +305,22 @@
       },
       {
         "@type": "VideoObject",
-        "name": "MacEx Smart Downloads",
-        "description": "Downloads grouped by the website they came from, then tidied into folders and undone with Command-Z.",
-        "thumbnailUrl": "https://macex.app/assets/video/downloads.jpg",
-        "contentUrl": "https://macex.app/assets/video/downloads.mp4",
-        "uploadDate": "2026-11-10",
+        "name": "MacEx Tidy Downloads",
+        "description": "Reviewing the tidy plan for a cluttered Downloads folder, pressing Tidy Up, and opening the new Images folder.",
+        "thumbnailUrl": "https://macex.app/assets/video/downloads-tidy.jpg",
+        "contentUrl": "https://macex.app/assets/video/downloads-tidy.mp4",
+        "uploadDate": "2026-12-15",
+        "publisher": {
+          "@id": "https://macex.app/#organization"
+        }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "MacEx Downloaded From",
+        "description": "Downloads grouped by the website they came from, then the files from mail.google.com and chatgpt.com.",
+        "thumbnailUrl": "https://macex.app/assets/video/downloads-sources.jpg",
+        "contentUrl": "https://macex.app/assets/video/downloads-sources.mp4",
+        "uploadDate": "2026-12-15",
         "publisher": {
           "@id": "https://macex.app/#organization"
         }
@@ -602,7 +613,8 @@
   <div class="container feature-layout">
     <nav class="feature-nav" aria-label="Features" role="tablist">
       <button class="fn-item" role="tab" data-feature="search" aria-selected="true" aria-controls="fp-search" id="ft-search"><span class="fn-icon c-blue"><svg class="ico"><use href="#i-search"/></svg></span><span class="fn-text"><b>Natural search</b></span></button>
-      <button class="fn-item" role="tab" data-feature="downloads" aria-selected="false" aria-controls="fp-downloads" id="ft-downloads" tabindex="-1"><span class="fn-icon c-green"><svg class="ico"><use href="#i-download"/></svg></span><span class="fn-text"><b>Downloads</b></span></button>
+      <button class="fn-item" role="tab" data-feature="tidy" aria-selected="false" aria-controls="fp-tidy" id="ft-tidy" tabindex="-1"><span class="fn-icon c-green"><svg class="ico"><use href="#i-wand"/></svg></span><span class="fn-text"><b>Tidy Downloads</b></span></button>
+      <button class="fn-item" role="tab" data-feature="sources" aria-selected="false" aria-controls="fp-sources" id="ft-sources" tabindex="-1"><span class="fn-icon c-orange"><svg class="ico"><use href="#i-globe"/></svg></span><span class="fn-text"><b>Where from</b></span></button>
       <button class="fn-item" role="tab" data-feature="space" aria-selected="false" aria-controls="fp-space" id="ft-space" tabindex="-1"><span class="fn-icon c-pink"><svg class="ico"><use href="#i-sparkles"/></svg></span><span class="fn-text"><b>Clean up storage</b></span></button>
       <button class="fn-item" role="tab" data-feature="quick" aria-selected="false" aria-controls="fp-quick" id="ft-quick" tabindex="-1"><span class="fn-icon c-teal"><svg class="ico"><use href="#i-bolt"/></svg></span><span class="fn-text"><b>Quick Search</b></span></button>
       <button class="fn-item" role="tab" data-feature="sort" aria-selected="false" aria-controls="fp-sort" id="ft-sort" tabindex="-1"><span class="fn-icon c-violet"><svg class="ico"><use href="#i-grid"/></svg></span><span class="fn-text"><b>Library</b></span></button>
@@ -618,9 +630,13 @@
         <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/search.jpg" aria-label="Typing &ldquo;pdfs from last week over 5 mb&rdquo; into MacEx search; it becomes PDF, last week and 5 MB filters, then the date filter is removed to show more files"><source src="assets/video/search.mp4" type="video/mp4"></video></figure>
       </div>
 
-      <div class="fp" id="fp-downloads" role="tabpanel" aria-labelledby="ft-downloads" hidden>
-        <header class="fp-head"><h3>Know where every download <span>came from. Then tidy up.</span></h3><p>MacEx groups your downloads by the website they came from, like Gmail or Slack, so &ldquo;invoice from gmail&rdquo; finds the file in seconds. One click tidies your Downloads folder into neat folders, and <kbd>⌘</kbd><kbd>Z</kbd> puts it all back. <a href="guides/clean-up-downloads-folder-mac/">Clean up your Downloads folder</a></p></header>
-        <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/downloads.jpg" aria-label="Viewing downloads grouped by website in MacEx, then tidying the Downloads folder into Images, Documents and Archives and undoing it"><source src="assets/video/downloads.mp4" type="video/mp4"></video></figure>
+      <div class="fp" id="fp-tidy" role="tabpanel" aria-labelledby="ft-tidy" hidden>
+        <header class="fp-head"><h3>Tidy Downloads <span>in one click.</span></h3><p>MacEx shows the plan first: every file and the folder it will go to, like Images, Documents or Installers. Press Tidy Up and the mess is sorted. Existing files are never replaced, and <kbd>⌘</kbd><kbd>Z</kbd> moves every file back. <a href="guides/clean-up-downloads-folder-mac/">Clean up your Downloads folder</a></p></header>
+        <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/downloads-tidy.jpg" aria-label="Tidying a cluttered Downloads folder in MacEx: reviewing the plan, pressing Tidy Up, then opening the new Images folder"><source src="assets/video/downloads-tidy.mp4" type="video/mp4"></video></figure>
+      </div>
+      <div class="fp" id="fp-sources" role="tabpanel" aria-labelledby="ft-sources" hidden>
+        <header class="fp-head"><h3>Know where every download <span>came from.</span></h3><p>MacEx groups your downloads by the website they came from, like Gmail, Slack or ChatGPT. Press <kbd>⇧</kbd><kbd>⌘</kbd><kbd>J</kbd> to see them all, or search &ldquo;invoice from gmail&rdquo;. It reads the source macOS saved with each file, so no website is contacted. <a href="guides/clean-up-downloads-folder-mac/#where-from">See where a download came from</a></p></header>
+        <figure class="shot"><video muted loop playsinline preload="none" width="1440" height="952" data-poster="assets/video/downloads-sources.jpg" aria-label="Opening Downloaded From in MacEx: downloads grouped by website, then the files from mail.google.com and chatgpt.com"><source src="assets/video/downloads-sources.mp4" type="video/mp4"></video></figure>
       </div>
 
       <div class="fp" id="fp-space" role="tabpanel" aria-labelledby="ft-space" hidden>
