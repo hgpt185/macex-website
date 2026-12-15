@@ -1,0 +1,130 @@
+{
+  "slug": "sftp-on-mac",
+  "title": "How to Use SFTP on a Mac: Finder, Terminal and Apps",
+  "description": "Use SFTP on a Mac without guesswork: what Finder can and can’t open, Terminal commands to upload and download files, and a faster way in a file manager.",
+  "date": "2026-12-15",
+  "category": "Finder",
+  "art": "folders",
+  "intro": "Every Mac can use SFTP, but not from Finder. Finder’s Connect to Server window opens SMB, NFS, WebDAV and FTP servers, and Apple’s list doesn’t include SFTP. Use the sftp command in Terminal, which is already installed, or a file manager with SFTP built in, such as MacEx: press Command-K, enter the host and username, and the server’s files open in the same window as your own. Checked on 15 December 2026.",
+  "takeaways": [
+    "Finder has no SFTP option. Its Connect to Server window is for SMB, NFS, WebDAV and read-only FTP.",
+    "In Terminal, sftp username@server connects; get downloads, put uploads and bye disconnects.",
+    "In MacEx, press Command-K, sign in with a password, private key or SSH agent, then browse, preview and transfer files.",
+    "Compare the server’s fingerprint with the one your host gives you before you accept it."
+  ],
+  "sections": [
+    {
+      "heading": "What you need before you connect",
+      "paragraphs": [
+        "Ask your web host, school or IT team for four things: the host name or IP address, your username, the port, and how you sign in. The default SFTP port is 22, the same as SSH, and some hosts use a different one. You sign in with a password or with a private key.",
+        "Also ask for the server’s host-key fingerprint. It is a short code that proves you have reached the right server, and you will be asked to confirm it the first time you connect.",
+        "SFTP stands for SSH File Transfer Protocol. It sends your sign-in and your files through an encrypted SSH connection. It is not the same as FTP, which has no encryption of its own, or FTPS, which is FTP with TLS added. An address or app meant for one won’t work with the others."
+      ]
+    },
+    {
+      "heading": "Can Finder connect to an SFTP server?",
+      "paragraphs": [
+        "No. In Finder you can choose Go > Connect to Server, or press Command-K, and type an address. Apple’s Mac User Guide lists SMB (smb://), NFS (nfs://), WebDAV (http://) and FTP servers for that window. SFTP isn’t on the list, so an address that starts with sftp:// has nothing in Finder to open it.",
+        "FTP in Finder is not a substitute. Apple notes that FTP access is read-only: you can copy files from the server, but you may need another app to copy files to it.",
+        "If the server is a NAS or an office file server, check whether it also offers SMB. An smb:// address works in Finder and in MacEx, and the share then behaves like an ordinary folder. For a web host or a Linux server that only offers SFTP, use one of the two methods below."
+      ]
+    },
+    {
+      "heading": "Method 1: Use SFTP in Terminal",
+      "paragraphs": [
+        "macOS includes the OpenSSH sftp command, so there is nothing to install. Open Terminal from Applications > Utilities and type: sftp username@example.com. Replace the username and host with yours, and press Return.",
+        "If your host uses another port, add it with a capital P before the address: sftp -P 2222 username@example.com. To sign in with a private key, add -i and the path to the key: sftp -i ~/.ssh/id_ed25519 username@example.com.",
+        "The first time, Terminal shows the server’s fingerprint and asks whether to continue. Compare it with the one from your host, then type yes. Enter your password when asked. Nothing appears while you type it, which is normal. When you see the sftp> prompt, you are connected."
+      ]
+    },
+    {
+      "heading": "The SFTP commands you need",
+      "paragraphs": [
+        "Look around: ls lists the files on the server, pwd shows which server folder you are in, and cd foldername opens a folder. The same commands with an l in front work on your Mac: lls lists local files, lpwd shows the local folder and lcd ~/Downloads changes it.",
+        "Download: get report.pdf copies a file from the server into the current local folder. Upload: put photo.jpg copies a file from your Mac to the current server folder. If a name contains spaces, put it in quotation marks.",
+        "Whole folders: get -R foldername and put -R foldername copy a folder with everything in it. If a large download is interrupted, reget filename picks it up where it stopped.",
+        "Manage files: mkdir creates a folder, rename oldname newname renames a file, and rm filename deletes a file on the server. There is no Trash on the other side, so check the name before you use rm. Type bye to disconnect.",
+        "Run lpwd before a download so you know where the file will land. If a file with the same name is already there, change to an empty local folder with lcd first, because a plain get can replace it."
+      ]
+    },
+    {
+      "heading": "Method 2: Open an SFTP server in MacEx",
+      "paragraphs": [
+        "Terminal is fine for one file when you know its exact name. It is slow when you need to look around, check what is inside a file or move things between folders. MacEx is a Mac file manager with SFTP built in, so you see the server as a list of files with sizes and dates, next to the files on your Mac.",
+        "1. Press Command-K in MacEx, or click Connections in the sidebar. 2. Enter the host, port and username. You can give the connection a name and a folder to start in. 3. Choose Password, Private key or SSH agent. RSA and Ed25519 keys work, including encrypted ones. 4. Click Connect. 5. The first time, compare the fingerprint MacEx shows with the one from your host, then confirm.",
+        "Now browse the server with clicks instead of commands. Download files to your Mac or upload files to the server, with a progress display and a Cancel button. Rename files, make new folders, and open or preview a remote file to check that it is the right one.",
+        "MacEx is careful where the command line is not. Uploads and downloads never replace a file that already exists. If a saved server’s fingerprint changes, MacEx stops and asks you to review it before any sign-in. Your password goes into the Mac’s Keychain only if you choose to save it.",
+        "Saved connections stay on the Connections page, so the next visit takes a couple of clicks. The same page opens SMB shares from a NAS or Windows PC: type an address such as smb://nas.local/Media, and the share opens as a normal folder that works with Split View, batch rename and tags.",
+        "MacEx transfers the files you pick, one by one. To copy a whole folder tree in one go, use put -R or get -R in Terminal, then use MacEx for the everyday work of finding, checking and moving files. MacEx costs $9.99 once, with no subscription or account, and runs on macOS 14 or later on Apple silicon and Intel."
+      ]
+    },
+    {
+      "heading": "Which SFTP method should you use?",
+      "paragraphs": [
+        "You want to browse, preview, upload and download without commands: MacEx. You work with local files, a NAS and a server in the same day: MacEx, because all three open in one window.",
+        "You need to copy an entire folder, or put the transfer in a script: the sftp command in Terminal.",
+        "The server also offers SMB: connect with smb:// in MacEx or Finder. You only have an ftp:// address: that is a different protocol. Ask the host whether SFTP is available, since it encrypts your password and files."
+      ]
+    },
+    {
+      "heading": "How to fix common SFTP errors on a Mac",
+      "paragraphs": [
+        "Connection refused: the server was reached, but nothing is answering on that port. Check the port number, and ask the host whether SFTP or SSH access is turned on for your account.",
+        "Operation timed out: usually a wrong host name, a firewall, or a server that only accepts connections through a VPN. Check the address for a typing mistake first.",
+        "Permission denied: the username, password or key wasn’t accepted. Many hosts use a separate SFTP username, and some accept only keys. If the message appears after you have connected, your account isn’t allowed to write to that folder; open the one your host assigned to you.",
+        "Remote host identification has changed: the server’s key is different from the one your Mac remembers. It can happen after a server is rebuilt, but it can also mean that someone is intercepting the connection. Ask your host for the new fingerprint before you go on."
+      ]
+    },
+    {
+      "heading": "How to let another computer reach your Mac over SFTP",
+      "paragraphs": [
+        "Your Mac can be the server too. Open System Settings > General > Sharing, click the Info button next to Remote Login and turn it on. Apple says Remote Login allows access by SSH and SFTP. Under Allow access for, choose Only these users and add just the people who need it.",
+        "The same window shows an SSH command such as ssh steve@10.1.2.3. Use that username and address in the SFTP app on the other computer. Apple warns that remote login can make a Mac less secure, so turn it off when you have finished."
+      ]
+    },
+    {
+      "heading": "Frequently asked questions",
+      "paragraphs": [
+        "Does macOS have a built-in SFTP client? Yes, the sftp command in Terminal. There is no built-in SFTP window in Finder.",
+        "What is the default SFTP port? Port 22. If your host gives you another number, use -P in Terminal or the port field in MacEx.",
+        "Is SFTP safe on public Wi-Fi? The connection is encrypted, including your password. The part that depends on you is the fingerprint: check it the first time, and don’t ignore a warning that it has changed.",
+        "Can I use an SSH key instead of a password? Yes. Use -i in Terminal, or choose Private key or SSH agent in MacEx.",
+        "Can I preview a file on the server without saving it first? In MacEx, yes: open or preview the remote file and MacEx fetches it, up to a size limit, and shows it to you."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Servers and shared computers you can connect to on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/mchlp3015/mac"
+    },
+    {
+      "title": "Connect your Mac to shared computers and servers (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/connect-mac-shared-computers-servers-mchlp1140/mac"
+    },
+    {
+      "title": "Allow a remote computer to access your Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/allow-a-remote-computer-to-access-your-mac-mchlp1066/mac"
+    },
+    {
+      "title": "sftp(1) manual page (OpenBSD)",
+      "url": "https://man.openbsd.org/sftp.1"
+    },
+    {
+      "title": "MacEx documentation: Connections (SFTP and SMB)",
+      "url": "https://macex.app/docs/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "SFTP client and SMB file manager for Mac",
+      "url": "https://macex.app/features/remote-access/",
+      "note": "Everything MacEx does with servers and network shares."
+    },
+    {
+      "title": "Everything MacEx can do",
+      "url": "https://macex.app/features/",
+      "note": "Search, Split View, batch rename and cleanup in the same app."
+    }
+  ]
+}

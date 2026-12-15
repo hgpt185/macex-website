@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://macex.app/blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>How to Use SFTP on a Mac: Finder, Terminal and Apps</title>
+      <link>https://macex.app/blog/sftp-on-mac/</link>
+      <guid>https://macex.app/blog/sftp-on-mac/</guid>
+      <description>Use SFTP on a Mac without guesswork: what Finder can and can’t open, Terminal commands to upload and download files, and a faster way in a file manager.</description>
+      <category>Finder</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>How to Recover Deleted Files on Mac: 6 Ways That Work</title>
       <link>https://macex.app/blog/recover-deleted-files-mac/</link>
       <guid>https://macex.app/blog/recover-deleted-files-mac/</guid>

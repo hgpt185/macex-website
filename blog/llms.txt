@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [How to Use SFTP on a Mac: Finder, Terminal and Apps](https://macex.app/blog/sftp-on-mac/): Use SFTP on a Mac without guesswork: what Finder can and can’t open, Terminal commands to upload and download files, and a faster way in a file manager.
 - [How to Recover Deleted Files on Mac: 6 Ways That Work](https://macex.app/blog/recover-deleted-files-mac/): Recover deleted files on a Mac: Put Back from Trash, undo, iCloud Drive Recently Deleted, Time Machine and older versions, plus one-click restore in MacEx.
 - [How to Delete Downloads on Mac and Clear the Folder](https://macex.app/blog/delete-downloads-on-mac/): Delete one download, a batch or everything on your Mac. Clear Safari and Chrome download lists, empty the Trash, and check what to keep before you start.
 - [How to Tag Files on Mac: The Complete Finder Tags Guide](https://macex.app/blog/tag-files-mac-finder-tags/): Tag files on a Mac in Finder: add, remove and rename tags, use the Control-1 to 7 shortcuts, find tagged files fast, and tag many files at once with MacEx.
