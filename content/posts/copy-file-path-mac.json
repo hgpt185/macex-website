@@ -1,0 +1,151 @@
+{
+  "slug": "copy-file-path-mac",
+  "title": "How to Copy a File Path on Mac: 6 Quick Ways (2026)",
+  "description": "Copy a file path on Mac with Option-Command-C, the right-click menu, the path bar or Terminal, then open or fix a path. See the one-click way in MacEx too.",
+  "date": "2026-12-16",
+  "category": "Finder",
+  "art": "folders",
+  "intro": "To copy a file path on a Mac, select the file in Finder and press Option-Command-C. The full path, such as /Users/you/Documents/report.pdf, is now on your clipboard, ready to paste. With the mouse, Control-click the file, hold Option and choose Copy “report.pdf” as Pathname. In MacEx there is no hidden key to remember: right-click the file and choose Copy Paths. Here are all six ways, what to do with the path once you have it, and how to fix one that doesn’t work. Checked on 16 December 2026.",
+  "takeaways": [
+    "Fastest in Finder: select the file and press Option-Command-C. Plain Command-C copies the file itself, not its path.",
+    "With the mouse: Control-click the file, hold Option, and Copy changes to Copy as Pathname.",
+    "In MacEx, right-click one file or a whole selection and choose Copy Paths. The command is always in the menu.",
+    "To open a path someone sent you, press Shift-Command-G in Finder or MacEx and paste it.",
+    "In Terminal, put quotation marks around a path that contains spaces."
+  ],
+  "sections": [
+    {
+      "heading": "What a file path looks like on a Mac",
+      "paragraphs": [
+        "A path is the address of a file. It lists every folder you pass through to reach it, separated by slashes: /Users/anna/Documents/Invoices/march.pdf. A path that starts with a slash begins at the top level of your disk.",
+        "A tilde (~) stands for your home folder, so ~/Documents/Invoices/march.pdf points to the same file when Anna is signed in. Windows paths use backslashes and drive letters, such as C:\\Users; Mac paths don’t.",
+        "You need a path when an app, a script, a support agent or an AI coding tool asks where a file is, or when you want a colleague to open the right folder on a shared drive."
+      ]
+    },
+    {
+      "heading": "Which way should you use?",
+      "paragraphs": [
+        "One file, hands on the keyboard: Option-Command-C in Finder.",
+        "Several files, or files you still have to find: MacEx, because searching, browsing and Copy Paths are in the same window.",
+        "A parent folder of the one you are in: the Finder path bar.",
+        "A command you are typing right now: drag the file into Terminal."
+      ]
+    },
+    {
+      "heading": "1. Copy the path with a keyboard shortcut",
+      "paragraphs": [
+        "1. Click the file or folder once in Finder to select it. 2. Press Option-Command-C. 3. Click where you need the path and press Command-V.",
+        "Nothing on screen confirms the copy, so paste it somewhere to check. If you get the file or its name instead of a path, Option wasn’t held down: Command-C on its own copies the file."
+      ]
+    },
+    {
+      "heading": "2. Use the right-click menu in Finder",
+      "paragraphs": [
+        "1. Control-click the file. 2. While the menu is open, press and hold Option. 3. Copy changes to Copy “file name” as Pathname. Choose it, then paste.",
+        "The command only appears while Option is held, which is why so many people think Finder can’t do this. The same thing works in the menu bar: open Edit and hold Option."
+      ]
+    },
+    {
+      "heading": "3. Copy Paths in MacEx: no hidden keys",
+      "paragraphs": [
+        "MacEx is a file manager for Mac that puts the command where you would look for it. There is no modifier key to hold and no setting to turn on first.",
+        "1. Open the folder in MacEx from the sidebar. 2. Select one file, or several. 3. Right-click and choose Copy Paths. 4. Paste the full paths into your email, script or spreadsheet.",
+        "It also helps with the step before: finding the file. Press Command-F and describe it, for example pdfs from last week over 5 mb, and MacEx turns your words into filters for type, date and size. You don’t need to know the folder, or even the name.",
+        "Paths work in the other direction too. Press Shift-Command-G to go to a folder by path, or Command-L to edit the path bar at the top of the folder, the way you would in the address bar of Windows File Explorer. Change one folder name in the path, press Return and you are there.",
+        "If you use the same folder every day, right-click it and choose Add Folder to Sidebar, and you won’t need its path again. For a project spread over several folders, a workspace collects the files on one page while they stay where they are.",
+        "MacEx costs $9.99 once, with no subscription and no account. It runs on macOS 14 or later, on Apple silicon and Intel, and works alongside Finder. If you work with paths, shared folders or lots of files every day, MacEx is the one we recommend."
+      ]
+    },
+    {
+      "heading": "4. Copy a folder’s path from the Finder path bar",
+      "paragraphs": [
+        "1. In a Finder window, choose View > Show Path Bar, or press Option-Command-P. The path appears near the bottom of the window. 2. Control-click any folder in it. 3. Choose Copy “folder” as Pathname.",
+        "This is the best Finder method for a parent folder, because you don’t have to leave the folder you are in. Apple notes that you can also hold Option to show the path bar for a moment without turning it on.",
+        "To see the folders above the current one without the path bar, Command-click the name at the top of the Finder window."
+      ]
+    },
+    {
+      "heading": "5. Copy the location from Get Info",
+      "paragraphs": [
+        "Select the file and press Command-I. Next to Where, Get Info shows the folder that contains it. Select that text and press Command-C.",
+        "Where gives you the folder only, so add a slash and the file name yourself if you need the full path. For anything more than a quick look, the shortcut or MacEx is quicker."
+      ]
+    },
+    {
+      "heading": "6. Drag the file into Terminal",
+      "paragraphs": [
+        "Open Terminal and drag a file or folder from Finder into its window. Apple says the item’s absolute path appears on the command line. Type the command and a space first, for example cd or open, then drop the item after it.",
+        "Dragging saves you from typing mistakes. To put the path of the folder you are already in on the clipboard, type pwd | pbcopy and press Return."
+      ]
+    },
+    {
+      "heading": "How to open a file path someone sent you",
+      "paragraphs": [
+        "1. Copy the path. 2. In Finder, choose Go > Go to Folder, or press Shift-Command-G. 3. Paste the path and press Return. Both /Library/Fonts/ and ~/Pictures/ style paths work, and you can press Tab to accept a suggestion as you type.",
+        "In MacEx the shortcut is the same, Shift-Command-G, and the folder opens in the same window as the rest of your library.",
+        "A path that contains someone else’s user name won’t work on your Mac. /Users/anna/Documents exists only where Anna has an account. For a folder in your own home folder, replace /Users/anna with ~."
+      ]
+    },
+    {
+      "heading": "Why a copied path doesn’t work",
+      "paragraphs": [
+        "There is a space in it. Finder and MacEx accept spaces, but Terminal reads a space as the end of the path. Put quotation marks around it: cd \"/Volumes/My Disk/Photos\". Or put a backslash before each space: My\\ Disk.",
+        "You quoted a path with a tilde. Terminal doesn’t expand ~ inside quotation marks. Use the full /Users/… path, or leave ~/ outside the quotation marks.",
+        "The file was moved or renamed. A path is plain text and doesn’t follow the file. Find the file again and copy its new path.",
+        "The drive isn’t connected. Paths that start with /Volumes/ point to an external disk or a network share, which has to be connected first. On another Mac the same share can have a different name."
+      ]
+    },
+    {
+      "heading": "Frequently asked questions",
+      "paragraphs": [
+        "What is the shortcut to copy a file path on a Mac? Option-Command-C, with the file selected in Finder.",
+        "How do I copy the paths of several files at once? Select them all in MacEx, right-click and choose Copy Paths. In Finder, select them and press Option-Command-C.",
+        "How do I always see the path in Finder? Press Option-Command-P once. The path bar stays on until you press it again.",
+        "Can I send someone a path as a link? A path to a file on your own Mac only works on your Mac. Share the file itself, or put it on a shared drive that you both connect to.",
+        "Is there an address bar on a Mac like the one in Windows? Finder has Go to Folder instead. MacEx has a path bar you can edit: press Command-L, type or paste a path and press Return."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Get file, folder, and disk information on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/get-file-folder-and-disk-information-on-mac-mchlp1774/mac"
+    },
+    {
+      "title": "Go directly to a specific folder on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/go-directly-to-a-specific-folder-on-mac-mchlp1236/mac"
+    },
+    {
+      "title": "Mac keyboard shortcuts (Apple)",
+      "url": "https://support.apple.com/102650"
+    },
+    {
+      "title": "Drag items into a Terminal window on Mac (Apple)",
+      "url": "https://support.apple.com/guide/terminal/drag-items-into-a-terminal-window-trml106/mac"
+    },
+    {
+      "title": "Specify files and folders in Terminal on Mac (Apple)",
+      "url": "https://support.apple.com/guide/terminal/specify-files-and-folders-apd3cf6fe02-3ec8-48f1-951f-866e52955fc8/mac"
+    },
+    {
+      "title": "10 Ways To Get a File Path On a Mac (MacMost)",
+      "url": "https://macmost.com/10-ways-to-get-a-file-path-on-a-mac.html"
+    },
+    {
+      "title": "MacEx documentation: Folders and Split View",
+      "url": "https://macex.app/docs/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File management in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "Path bar, Split View, batch rename and right-click actions."
+    },
+    {
+      "title": "MacEx vs Windows File Explorer",
+      "url": "https://macex.app/compare/windows-file-explorer-mac/",
+      "note": "The address bar and other Windows habits, on a Mac."
+    }
+  ]
+}
