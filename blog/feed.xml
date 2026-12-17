@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://macex.app/blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>How to Map a Network Drive on Mac and Keep It Connected</title>
+      <link>https://macex.app/blog/map-network-drive-mac/</link>
+      <guid>https://macex.app/blog/map-network-drive-mac/</guid>
+      <description>Map a network drive on Mac with an smb:// address, reconnect it at login and fix connection errors. Covers Windows paths, NAS and the easy way in MacEx.</description>
+      <category>Finder</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>How to Copy a File Path on Mac: 6 Quick Ways (2026)</title>
       <link>https://macex.app/blog/copy-file-path-mac/</link>
       <guid>https://macex.app/blog/copy-file-path-mac/</guid>

@@ -120,6 +120,7 @@ publishing contract. Publishing frequency alone does not guarantee rankings.
 | 2026-12-14 | `/guides/clean-up-downloads-folder-mac/` | Delete downloads on a Mac: one file, a batch or everything, what to check first, browser lists versus files, emptying the Trash | `delete-downloads-on-mac` | Chosen from Search Console question queries with no matching page. Same release adds question sections to the merge folders, hidden files, Smart Folder and PDF search posts, and a price and buy button to every post |
 | 2026-12-15 | `/features/remote-access/` | Use SFTP on a Mac: why Finder’s Connect to Server can’t open it, Terminal sftp commands, error fixes, Remote Login, and SFTP connections in MacEx | `sftp-on-mac` | Unit tests, generator check, sitemap, SEO and diff checks passed; previous/next chain verified |
 | 2026-12-16 | `/features/file-management/` | Copy a file path on a Mac: Option-Command-C, Copy as Pathname, path bar, Get Info, Terminal and Copy Paths in MacEx; open a pasted path and fix paths that fail | `copy-file-path-mac` | Unit tests, generator check, sitemap, SEO and diff checks passed; previous/next chain verified |
+| 2026-12-17 | `/features/remote-access/` | Map a network drive on a Mac: smb:// addresses, converting Windows paths, Finder Connect to Server, SMB shares in MacEx, reconnecting at login and fixing connection errors | `map-network-drive-mac` | Unit tests, generator check, sitemap, SEO and diff checks passed; previous/next chain verified |
 
 ## SEO topic clusters and editorial sequence (from 15 November 2026)
 

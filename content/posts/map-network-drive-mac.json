@@ -1,0 +1,145 @@
+{
+  "slug": "map-network-drive-mac",
+  "title": "How to Map a Network Drive on Mac and Keep It Connected",
+  "description": "Map a network drive on Mac with an smb:// address, reconnect it at login and fix connection errors. Covers Windows paths, NAS and the easy way in MacEx.",
+  "date": "2026-12-17",
+  "category": "Finder",
+  "art": "folders",
+  "intro": "To map a network drive on a Mac, press Command-K in Finder, type the address as smb://server/share, click Connect and sign in. The shared folder then opens like any other folder. A Mac gives it a name instead of a drive letter. To get it back each time you log in, add it under System Settings > General > Login Items & Extensions. If you were given a Windows path such as \\\\server\\share, MacEx accepts it exactly as it is, so there is nothing to rewrite. Checked on 17 December 2026.",
+  "takeaways": [
+    "In Finder: Go > Connect to Server, or Command-K, then smb://server/share.",
+    "In MacEx: open Connections and paste smb://server/share or a Windows-style \\\\server\\share.",
+    "To convert a Windows path yourself, put smb: in front and turn every backslash into a forward slash.",
+    "To reconnect at login, add the shared folder under Open at Login in Login Items & Extensions.",
+    "If the name doesn’t work, try the server’s IP address, and connect to your work VPN first."
+  ],
+  "sections": [
+    {
+      "heading": "What you need first",
+      "paragraphs": [
+        "Ask the person who runs the server, or look in your NAS settings, for three things: the server’s name or IP address, the name of the shared folder, and a user name and password that are allowed to open it.",
+        "Your Mac also has to be able to reach the server. At home or in the office, that means being on the same network. From anywhere else, an office drive usually needs the company VPN, so connect to that before you start.",
+        "Windows calls this mapping a drive and gives it a letter such as Z:. A Mac has no drive letters. The shared folder appears under its own name, and its path starts with /Volumes/."
+      ]
+    },
+    {
+      "heading": "How to turn a Windows path into a Mac address",
+      "paragraphs": [
+        "Office instructions are often written for Windows, so the address looks like \\\\fileserver\\Projects. Finder needs smb://fileserver/Projects. Put smb: in front and change each backslash to a forward slash.",
+        "With an IP address, \\\\192.168.1.20\\Media becomes smb://192.168.1.20/Media.",
+        "If you were only given a letter, such as “it’s on the Z: drive”, ask for the full path behind it. The letter exists only on the PC where it was set up.",
+        "In MacEx you can skip the conversion. It accepts smb://server/share, server/share and \\\\server\\share."
+      ]
+    },
+    {
+      "heading": "Method 1: Map a network drive in MacEx",
+      "paragraphs": [
+        "MacEx is a file manager for Mac that keeps network shares in the same window as your own files. It is the method we recommend if you use the drive for real work, because connecting is only the first step. After that you have files to find, rename and move.",
+        "1. Open MacEx and click Connections in the sidebar. 2. In the SMB share field, type or paste the address, for example smb://nas.local/Media or \\\\fileserver\\Projects. 3. Click Connect. 4. Enter your user name and password in the macOS sign-in window. macOS can save the password in your keychain, and MacEx never sees it. 5. The share opens as a normal folder.",
+        "Now press Command-\\ for Split View. Keep the network drive in one pane and a folder on your Mac in the other. F5 copies the selected files across and F6 moves them, so you don’t have to line up two Finder windows.",
+        "If a file with the same name is already on the drive, MacEx asks whether to keep both or skip it. It never replaces the existing file, which matters in a folder that other people use too.",
+        "Batch rename with a live preview, zip and Finder tags also work on the share. Recent addresses are remembered, so next time you pick the drive from the Connections page instead of looking for the email with the path in it.",
+        "MacEx costs $9.99 once, with no subscription and no account. It runs on macOS 14 or later, on Apple silicon and Intel, and works alongside Finder. SFTP servers open from the same Connections page."
+      ]
+    },
+    {
+      "heading": "Method 2: Map a network drive in Finder",
+      "paragraphs": [
+        "1. Click the desktop or a Finder window. 2. Choose Go > Connect to Server, or press Command-K. 3. Type the address, such as smb://192.168.1.20/Media. 4. Click the Add button (+) if you want to keep the address as a favorite. 5. Click Connect. 6. Choose Registered User and enter your name and password, or choose Guest if the server allows it. 7. Select the shared folder if you are asked.",
+        "You can leave the share name out. Apple says you can then choose the shared folder after you log in, which helps when you know the server but not the exact folder name.",
+        "To browse instead of typing, open a Finder window and click Network under Locations in the sidebar. Double-click the computer, then click Connect As. Only computers on your local network show up there."
+      ]
+    },
+    {
+      "heading": "How to reconnect the drive automatically at login",
+      "paragraphs": [
+        "1. Connect to the drive once and let macOS save the password in your keychain. 2. Open System Settings > General > Login Items & Extensions. 3. Under Open at Login, click the Add button. 4. Select the shared folder and confirm.",
+        "The next time you log in, your Mac connects to the drive and may open its window. This only works if the network is ready at that moment. A laptop that starts up away from the office, or before the VPN is on, has nothing to connect to.",
+        "For a laptop, reconnecting when you need the drive is often better. In MacEx, use a recent address on the Connections page. In Finder, choose Apple menu > Recent Items, or press Command-K and pick a favorite or a recent server.",
+        "The connection can also drop after your Mac sleeps or changes Wi-Fi network. Connect again the same way. Your files on the server aren’t affected."
+      ]
+    },
+    {
+      "heading": "Where the network drive appears on your Mac",
+      "paragraphs": [
+        "A connected share is listed under Locations in the Finder sidebar. If you can’t see it, choose Finder > Settings and select Connected servers, both in the General pane and in the Sidebar pane. The General option shows the drive on your desktop.",
+        "You can also press Shift-Command-G in Finder or MacEx and go to /Volumes/, which is where macOS puts connected drives.",
+        "To disconnect, click the eject symbol next to the drive in the Finder sidebar. Close any files you opened from it first, and wait for copies to finish."
+      ]
+    },
+    {
+      "heading": "Which method should you use?",
+      "paragraphs": [
+        "You work with files on the drive, or copy between it and your Mac: MacEx, because the share and your own folders sit side by side.",
+        "You were sent a Windows path: MacEx, which accepts it as it is.",
+        "You only need to open one file today: Connect to Server in Finder.",
+        "You want the drive there at every login on a desktop Mac: connect with either app, then add it to Login Items.",
+        "The address starts with sftp://: that is a different protocol, which Finder can’t open. MacEx can."
+      ]
+    },
+    {
+      "heading": "How to fix a network drive that won’t connect",
+      "paragraphs": [
+        "The server can’t be found. Check the spelling, then try the IP address instead of the name. Apple notes that you may need a computer’s DNS name or IP address instead of the name it displays. If it is an office drive, check that the VPN is connected.",
+        "The drive isn’t listed under Network. That list covers your local network only. Connect by address instead.",
+        "The password isn’t accepted. Use the account from the server or NAS, which can be different from your Mac login. For a work account, your IT team may want the user name with the company domain in front, so ask for the exact format.",
+        "You connect but can’t save files. Your account can probably read the folder but not change it. Ask the server’s owner for write access.",
+        "A Windows PC doesn’t answer. File sharing has to be turned on, and the PC has to be awake. Apple says its firewall needs TCP port 445 open for file sharing.",
+        "It worked yesterday. Make sure your Mac is on the same network as before and not on a guest Wi-Fi, then restart the NAS or PC if you can. A home device may also have been given a new IP address by the router."
+      ]
+    },
+    {
+      "heading": "Frequently asked questions",
+      "paragraphs": [
+        "What is the shortcut to map a network drive on a Mac? Command-K in Finder opens Connect to Server.",
+        "Can I assign a drive letter on a Mac? No. Each share appears under its own name. Add it to the sidebar if you want it one click away.",
+        "What does SMB mean? Server Message Block, the file-sharing protocol used by Windows PCs, Macs and most NAS devices.",
+        "Can a Mac connect to a Windows shared folder? Yes. Turn on sharing for the folder in Windows, then connect to smb://computer-name/share with a Windows account that has access.",
+        "Can I open a network drive away from home? Yes, through a VPN to that network. Avoid opening file sharing directly to the internet.",
+        "Is a network drive a backup? Only if the files exist somewhere else as well. If the drive holds the only copy, back it up too."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Connect your Mac to shared computers and servers (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/connect-mac-shared-computers-servers-mchlp1140/mac"
+    },
+    {
+      "title": "Servers and shared computers you can connect to on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/servers-shared-computers-connect-mac-mchlp3015/mac"
+    },
+    {
+      "title": "Connect to a Windows computer from a Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/connect-to-a-windows-computer-from-a-mac-mchlp1660/mac"
+    },
+    {
+      "title": "If your Mac can’t connect to another computer (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/if-your-mac-cant-connect-to-another-computer-mchlp1656/mac"
+    },
+    {
+      "title": "Open items automatically when you log in on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/mh15189/mac"
+    },
+    {
+      "title": "Map a Network Drive on macOS (University of Illinois)",
+      "url": "https://answers.illinois.edu/162648"
+    },
+    {
+      "title": "MacEx documentation: Connections (SFTP and SMB)",
+      "url": "https://macex.app/docs/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "SFTP client and SMB file manager for Mac",
+      "url": "https://macex.app/features/remote-access/",
+      "note": "Network shares and servers in the same window as your files."
+    },
+    {
+      "title": "MacEx vs Windows File Explorer",
+      "url": "https://macex.app/compare/windows-file-explorer-mac/",
+      "note": "Mapped drives and other Windows habits, on a Mac."
+    }
+  ]
+}
