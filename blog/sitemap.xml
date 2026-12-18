@@ -2,7 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://macex.app/blog/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://macex.app/blog/zip-files-on-mac/</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://macex.app/blog/map-network-drive-mac/</loc>

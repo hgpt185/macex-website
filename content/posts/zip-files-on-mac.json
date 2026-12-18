@@ -1,0 +1,135 @@
+{
+  "slug": "zip-files-on-mac",
+  "title": "How to Zip Files on Mac: Compress, Unzip and Lock (2026)",
+  "description": "Zip files on Mac with a right-click, unzip them, add a password and fix common zip errors. Steps for Finder, MacEx and Terminal, checked in December 2026.",
+  "date": "2026-12-18",
+  "category": "Finder",
+  "art": "folders",
+  "intro": "To zip files on a Mac, select them, right-click and choose Compress. The .zip appears in the same folder, and your originals stay where they are. To unzip, double-click the .zip. You can do both in Finder. In MacEx you can also find the files first, rename them in one go, zip them, and copy the archive to another folder from the same window. To add a password, you need one Terminal command, shown below. Checked on 18 December 2026.",
+  "takeaways": [
+    "Zip: select the files, right-click, choose Compress.",
+    "Unzip: double-click the .zip in Finder, or right-click and choose Extract in MacEx.",
+    "Several items zipped together in Finder become Archive.zip, so rename it before you send it.",
+    "Finder’s Compress command has no password option. Use zip -er in Terminal.",
+    "Photos, videos and music barely shrink, because they are already compressed."
+  ],
+  "sections": [
+    {
+      "heading": "Method 1: Zip files in MacEx",
+      "paragraphs": [
+        "MacEx is a file manager for Mac that handles the whole job around the zip as well as the zip itself. That helps because the slow part is usually collecting the right files and giving them sensible names. Compressing them takes one click.",
+        "1. Open the folder in MacEx, or press Command-F and describe the files, for example “pdfs from last month”. 2. Select the files you want. 3. If the names are messy, right-click and choose Rename Items. A live preview shows every new name before anything changes. 4. Right-click the selection and choose Compress. The .zip is saved next to the files.",
+        "To file the archive somewhere else, press Command-\\ for Split View and open the destination in the other pane. F5 copies the zip there and F6 moves it. The destination can be a network drive you opened in MacEx.",
+        "MacEx uses ditto, the same compression tool Finder uses, so the result is a standard .zip. It writes the archive under a temporary name first. If you cancel halfway, you aren’t left with a half-written zip that looks finished.",
+        "MacEx costs $9.99 once, with no subscription and no account. It runs on macOS 14 or later, on Apple silicon and Intel, and works alongside Finder."
+      ]
+    },
+    {
+      "heading": "Method 2: Zip files in Finder",
+      "paragraphs": [
+        "1. Select one or more files or folders. Hold Command to pick several. 2. Control-click the selection, or right-click it. 3. Choose Compress.",
+        "Finder saves the .zip in the same folder. One item keeps its own name with .zip on the end. Several items go into a file called Archive.zip, so click its name and press Return to give it a better one.",
+        "To keep things tidy for the person who opens it, put the files in a named folder and compress the folder. They get one folder called “Lisbon photos” and not thirty loose files."
+      ]
+    },
+    {
+      "heading": "How to unzip files on a Mac",
+      "paragraphs": [
+        "In Finder, double-click the .zip. The contents appear in the same folder as the archive. The .zip stays there by default, and you can delete it once you have checked the files.",
+        "In MacEx, right-click the .zip and choose Extract. It unpacks next to the archive. You can press Space on the extracted files to look inside them without opening another app.",
+        "Safari can unpack downloads for you. If a .zip you downloaded shows up as a folder, look for “Open ‘safe’ files after downloading” in Safari > Settings > General and turn it off to keep the original .zip."
+      ]
+    },
+    {
+      "heading": "How to password-protect a zip file on a Mac",
+      "paragraphs": [
+        "Finder can’t add a password to a .zip. Terminal can, using a tool that comes with macOS.",
+        "1. Put the files in one folder, for example a folder called Taxes on your desktop. 2. Open Terminal. 3. Type cd ~/Desktop and press Return. 4. Type zip -er Taxes.zip Taxes and press Return. 5. Type a password, press Return, and type it again. Nothing appears on screen while you type, which is normal.",
+        "In that command, e asks for encryption and r includes everything in the folder. The other person double-clicks the .zip and enters the password. Send the password another way, for example by phone, and not in the same email.",
+        "Two limits matter here. Anyone can still see the names of the files inside a password-protected .zip, and the encryption it uses is old and has known weaknesses. For anything sensitive that stays between Macs, use an encrypted disk image. In Disk Utility, choose File > New Image > Image from Folder, pick the folder and choose an option from the Encryption menu. Keep the password somewhere safe, because the image can’t be opened without it."
+      ]
+    },
+    {
+      "heading": "How to zip files in Terminal without the hidden Mac files",
+      "paragraphs": [
+        "Windows users sometimes ask about a __MACOSX folder or a .DS_Store file inside a zip from a Mac. These hold Mac-only information, such as Finder view settings. They are harmless and can be ignored.",
+        "If you need a clean archive, for a website upload or a colleague on Windows, use Terminal. Type cd followed by the location of the folder, then zip -r Project.zip Project -x \"*.DS_Store\". The last part leaves out every .DS_Store file."
+      ]
+    },
+    {
+      "heading": "Why is my zip file not much smaller?",
+      "paragraphs": [
+        "Zip works by removing repetition. Text, spreadsheets and uncompressed images have plenty of it. JPEG photos, videos, MP3s and most PDFs have already been compressed, so the .zip ends up close to the original size. It is still useful for turning many files into one.",
+        "If the goal is to get under an email limit, zipping a video won’t help. Send a link, or make a smaller copy of the video first.",
+        "If the goal is to free up space, zipping is the slow way to do it. The bigger wins are usually old installers, duplicates and forgotten videos. Free Up Space in MacEx (Shift-Command-K) lists them for you to review, and only moves the ones you choose to the Trash."
+      ]
+    },
+    {
+      "heading": "What to do if a zip file won’t open",
+      "paragraphs": [
+        "Check your free space first. Apple notes that you need enough room for the unzipped items, which can be much larger than the .zip.",
+        "Download it again. An interrupted download is a common cause, and Apple’s advice for a zip from someone else is to ask them to zip and send it again.",
+        "Look at the extension. Finder and MacEx open .zip files. A .rar or .7z file is a different format and needs an app made for it. Renaming it to .zip doesn’t convert it.",
+        "If you aren’t expecting the file, don’t open it. A .zip is only a container, and what is inside can still be harmful. To check which website a download came from, select it in MacEx and press Command-I. The Inspector shows the source when your browser saved one."
+      ]
+    },
+    {
+      "heading": "Finder, MacEx or Terminal: which should you use?",
+      "paragraphs": [
+        "You’re zipping one folder once: Compress in Finder or MacEx.",
+        "You need to find, rename, zip and file things away, such as invoices for an accountant: MacEx, because every step happens in one window.",
+        "You need a password: zip -er in Terminal, or an encrypted disk image for private documents.",
+        "You need to leave out hidden Mac files: zip with -x in Terminal."
+      ]
+    },
+    {
+      "heading": "Frequently asked questions",
+      "paragraphs": [
+        "Does zipping a file delete the original? No. You get a separate .zip, and the original files stay where they were.",
+        "Is there a keyboard shortcut for Compress? macOS doesn’t set one. You can add your own in System Settings > Keyboard > Keyboard Shortcuts > App Shortcuts.",
+        "Do zip files lose quality? No. Zip is lossless, so photos and documents come out exactly as they went in.",
+        "Can Windows open a zip made on a Mac? Yes. Windows opens .zip files without extra software.",
+        "Where do unzipped files go? Into the same folder as the .zip.",
+        "How do I zip several files into one? Select them all, right-click and choose Compress. They go into a single archive."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zip and unzip files and folders on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/zip-and-unzip-files-and-folders-on-mac-mchlp2528/mac"
+    },
+    {
+      "title": "Create a disk image using Disk Utility on Mac (Apple)",
+      "url": "https://support.apple.com/guide/disk-utility/create-a-disk-image-dskutl11888/mac"
+    },
+    {
+      "title": "How to create and expand ZIP files on a Mac (MacMost)",
+      "url": "https://macmost.com/how-to-create-and-expand-zip-files-on-a-mac.html"
+    },
+    {
+      "title": "How to create and password protect a zip file on macOS (iMore)",
+      "url": "https://www.imore.com/how-create-and-password-protect-zip-file-macos"
+    },
+    {
+      "title": "Password-protected ZIP files on a Mac (Flavio Copes)",
+      "url": "https://flaviocopes.com/apps/tutorials/password-protected-zip-mac/"
+    },
+    {
+      "title": "MacEx documentation: Batch rename, zip and tags",
+      "url": "https://macex.app/docs/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File management in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "Split View, batch rename, zip and tags in one window."
+    },
+    {
+      "title": "Free up space on your Mac",
+      "url": "https://macex.app/features/storage-management/",
+      "note": "Review old installers, duplicates and large files before they go."
+    }
+  ]
+}

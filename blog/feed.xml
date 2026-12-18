@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://macex.app/blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>How to Zip Files on Mac: Compress, Unzip and Lock (2026)</title>
+      <link>https://macex.app/blog/zip-files-on-mac/</link>
+      <guid>https://macex.app/blog/zip-files-on-mac/</guid>
+      <description>Zip files on Mac with a right-click, unzip them, add a password and fix common zip errors. Steps for Finder, MacEx and Terminal, checked in December 2026.</description>
+      <category>Finder</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>How to Map a Network Drive on Mac and Keep It Connected</title>
       <link>https://macex.app/blog/map-network-drive-mac/</link>
       <guid>https://macex.app/blog/map-network-drive-mac/</guid>

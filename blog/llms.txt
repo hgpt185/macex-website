@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [How to Zip Files on Mac: Compress, Unzip and Lock (2026)](https://macex.app/blog/zip-files-on-mac/): Zip files on Mac with a right-click, unzip them, add a password and fix common zip errors. Steps for Finder, MacEx and Terminal, checked in December 2026.
 - [How to Map a Network Drive on Mac and Keep It Connected](https://macex.app/blog/map-network-drive-mac/): Map a network drive on Mac with an smb:// address, reconnect it at login and fix connection errors. Covers Windows paths, NAS and the easy way in MacEx.
 - [How to Copy a File Path on Mac: 6 Quick Ways (2026)](https://macex.app/blog/copy-file-path-mac/): Copy a file path on Mac with Option-Command-C, the right-click menu, the path bar or Terminal, then open or fix a path. See the one-click way in MacEx too.
 - [How to Use SFTP on a Mac: Finder, Terminal and Apps](https://macex.app/blog/sftp-on-mac/): Use SFTP on a Mac without guesswork: what Finder can and can’t open, Terminal commands to upload and download files, and a faster way in a file manager.
