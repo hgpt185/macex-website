@@ -1,0 +1,143 @@
+{
+  "slug": "organize-files-on-mac",
+  "title": "How to Organize Files on Mac: A Simple System (2026)",
+  "description": "Organize files on a Mac in about an hour: clear the desktop, sort Downloads, build a few folders and keep it tidy. Steps for MacEx and Finder included.",
+  "date": "2026-12-20",
+  "category": "File organization",
+  "art": "folders",
+  "intro": "To organize files on a Mac, work in this order: sort the Downloads folder, clear the desktop, make a few broad folders in Documents, then move files into them. Use search and tags for anything that belongs in two places. The quickest way is MacEx, which sorts Downloads in one click after showing you the plan, and puts everything back if you press Command-Z. Finder can do the same job by hand. Both ways are below, checked on 20 December 2026.",
+  "takeaways": [
+    "Start with Downloads and the desktop. That is where loose files collect.",
+    "Keep five to seven main folders in Documents, and go no more than three levels deep.",
+    "Tidy Downloads in MacEx shows where every file will go before it moves anything, and Command-Z undoes it.",
+    "In Finder, select files, Control-click and choose New Folder with Selection to file a group at once.",
+    "Use a workspace, a tag or a saved search when a file belongs in more than one place."
+  ],
+  "sections": [
+    {
+      "heading": "The quick version: a one-hour plan",
+      "paragraphs": [
+        "First 10 minutes: sort Downloads by type and move old installers to the Trash.",
+        "Next 10 minutes: clear the desktop into one folder, or turn on Stacks.",
+        "Next 15 minutes: make your main folders in Documents.",
+        "Next 20 minutes: move this year’s files into them. Put everything older in one folder called Archive and sort it only if you ever need to.",
+        "Last 5 minutes: set up the habits that keep it tidy, described at the end.",
+        "If the files matter to you, make sure you have a recent backup before you begin."
+      ]
+    },
+    {
+      "heading": "The fastest way: organize your files with MacEx",
+      "paragraphs": [
+        "MacEx is a file manager for Mac that starts with your files already sorted. It gathers what is in Desktop, Documents, Downloads, Pictures, Music and Movies, and shows it as Images, Videos, Music, Documents, Archives and Apps. Nothing moves to make that happen, so you can see what you have before you decide where it goes.",
+        "1. Click Tidy Downloads in the sidebar. MacEx lists each loose file and the folder it will go to, such as Images, Documents, Archives or Installers. Check the list and confirm. 2. Press Command-\\ for Split View. Open the messy folder on one side and the destination on the other. 3. Select files and press F6 to move them across, or F5 to copy them. 4. Select files with unhelpful names, right-click and choose Rename Items. You see every new name before anything changes. 5. Press Shift-Command-K for Free Up Space, and review old installers, forgotten downloads, large files and duplicates.",
+        "You can experiment safely. Command-Z undoes moves and renames, a file is never replaced by another with the same name, and anything you remove goes to the Trash.",
+        "MacEx costs $9.99 once, with no subscription and no account. It runs on macOS 14 or later, on Apple silicon and Intel, and works alongside Finder. If you have hundreds of loose files, it is the way we recommend."
+      ]
+    },
+    {
+      "heading": "Choose a folder structure you will remember",
+      "paragraphs": [
+        "Make a small number of broad folders in Documents. For most people this is enough: Home, Money, Work, Family, Projects and Archive. A student might use one folder per term. A freelancer might use one per client.",
+        "Give each folder a subfolder only when it gets hard to scan. Money > 2026 > Receipts is easy to follow. If you have to open five folders to reach a file, the structure is too deep.",
+        "A good test is to ask where you would look first for the file. Put it there, even if another place seems more logical.",
+        "Leave apps in the Applications folder, and leave the Library folder alone. Pictures inside the Photos app are managed by Photos, so organize those with albums."
+      ]
+    },
+    {
+      "heading": "How to organize files into folders in Finder",
+      "paragraphs": [
+        "To make a new folder, open the place where you want it and press Shift-Command-N. Type a name and press Return.",
+        "To file a group at once: 1. Hold Command and click each file. 2. Control-click one of them. 3. Choose New Folder with Selection. 4. Type a name and press Return.",
+        "To move files, drag them onto a folder. Hold Option while you drag to make a copy. Dragging to a different disk copies the files, so hold Command if you want to move them.",
+        "To see similar files together, click the Group button in the Finder toolbar and choose Kind, Size or Date Last Opened. To keep folders at the top of the window, choose View > Show View Options and turn on Keep Folders on Top."
+      ]
+    },
+    {
+      "heading": "How to organize files on your Mac desktop",
+      "paragraphs": [
+        "Click an empty part of the desktop and choose View > Use Stacks, or press Control-Command-0. macOS gathers loose files into neat piles. Click a pile to open it, and click again to close it.",
+        "To change how the piles are made, choose View > Group Stacks By and pick kind, a date or tags.",
+        "Stacks make the desktop look tidy, but the files are still there. Once a month, select everything you have finished with and move it into a proper folder. In MacEx, click Desktop in the sidebar, open Split View and send the files across with F6.",
+        "If screenshots are the problem, MacEx can file them for you. Add the folder where they are saved in Settings > Automation, then turn on the Screenshots rule. While MacEx is in front, it checks every 30 minutes and puts screenshots into a folder for each month."
+      ]
+    },
+    {
+      "heading": "When one file belongs in two places",
+      "paragraphs": [
+        "Avoid making a second copy. You will end up editing one and sending the other. Use one of these.",
+        "A workspace in MacEx is a page in the sidebar for a project. Choose File > New Workspace and drop in files from anywhere. A trip page can hold tickets from Downloads, a budget from Documents and photos from Pictures. The files stay in their own folders.",
+        "A tag is a label such as Taxes 2026 that works in both Finder and MacEx. In MacEx, select many files, right-click and choose Tags to label them together.",
+        "A saved search updates itself. In MacEx, press Command-F, type something like “pdfs from gmail last month” and click the bookmark to keep it in the sidebar. In Finder, choose File > New Smart Folder, click the Add button to set your rules, then click Save."
+      ]
+    },
+    {
+      "heading": "Which method should you use?",
+      "paragraphs": [
+        "A full Downloads folder: Tidy Downloads in MacEx. Finder has no single command for this, so you would group by Kind and drag each group.",
+        "A crowded desktop: Stacks for a quick fix, then Split View in MacEx to file things properly.",
+        "Ten files for one project: New Folder with Selection in Finder.",
+        "Files spread across many folders: a MacEx workspace, or a tag.",
+        "Files you keep losing: search in MacEx by type, date, size or the website they came from.",
+        "A Mac that is nearly full: Free Up Space in MacEx."
+      ]
+    },
+    {
+      "heading": "How to keep your files organized",
+      "paragraphs": [
+        "Pick one day a week and click Tidy Downloads. It takes about a minute when there is only a week of files.",
+        "Name files when you save them. Something like 2026-12-20 Dentist invoice is easy to find and sorts by date.",
+        "Let old installers clear themselves. The Old installers rule in MacEx moves .dmg and .pkg files to the Trash after the number of days you set, in folders you choose.",
+        "At the end of the year, move finished projects into Archive. Your main folders stay short, and search still finds the old files."
+      ]
+    },
+    {
+      "heading": "Frequently asked questions",
+      "paragraphs": [
+        "What is the best way to organize files on a Mac? Use a few broad folders, plus search and tags for everything else. Sort Downloads and the desktop first, because most of the mess is there.",
+        "Can a Mac organize files automatically? Partly. Stacks groups desktop files, and Smart Folders collect matching files. MacEx adds Tidy Downloads, which sorts the folder for you, and optional rules for old installers and screenshots.",
+        "Is there an app that organizes files on a Mac? Yes. MacEx sorts Downloads by type, renames files in bulk, finds duplicates and lets you undo moves. It costs $9.99 once.",
+        "Will moving files break anything? Moving your own documents, photos and downloads is normally fine. Some apps may ask you to find a file again if you move it while a project depends on it, as video editors often do. Don’t move anything inside Library or an app.",
+        "Should I sort files by type or by project? By project for work you are doing now, because you open those files together. By type for Downloads, where the files have little in common.",
+        "How do I sort files by name or date? In Finder, choose View > Sort By. In MacEx, click the arrows button in the toolbar."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Organize files in folders on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/organize-files-with-folders-mh26885/mac"
+    },
+    {
+      "title": "Use desktop stacks on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/organize-files-on-your-desktop-mh35846/mac"
+    },
+    {
+      "title": "Organize your files in the Finder on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/organize-your-files-in-the-finder-mchle9f0a1b2/mac"
+    },
+    {
+      "title": "Create or change a Smart Folder on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/create-or-change-a-smart-folder-on-mac-mchlp2804/mac"
+    },
+    {
+      "title": "Ways to organize files on your Mac desktop (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/ways-to-organize-files-on-your-mac-desktop-mh35951/mac"
+    },
+    {
+      "title": "MacEx documentation: Tidy Downloads, workspaces and rules",
+      "url": "https://macex.app/docs/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "MacEx automation: rules, tags and workspaces",
+      "url": "https://macex.app/features/automation/",
+      "note": "Tidy Downloads, project pages and two optional cleanup rules."
+    },
+    {
+      "title": "Clean up your Downloads folder",
+      "url": "https://macex.app/guides/clean-up-downloads-folder-mac/",
+      "note": "Sort it in one click and undo it with Command-Z."
+    }
+  ]
+}

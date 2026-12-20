@@ -122,6 +122,7 @@ publishing contract. Publishing frequency alone does not guarantee rankings.
 | 2026-12-16 | `/features/file-management/` | Copy a file path on a Mac: Option-Command-C, Copy as Pathname, path bar, Get Info, Terminal and Copy Paths in MacEx; open a pasted path and fix paths that fail | `copy-file-path-mac` | Unit tests, generator check, sitemap, SEO and diff checks passed; previous/next chain verified |
 | 2026-12-17 | `/features/remote-access/` | Map a network drive on a Mac: smb:// addresses, converting Windows paths, Finder Connect to Server, SMB shares in MacEx, reconnecting at login and fixing connection errors | `map-network-drive-mac` | Unit tests, generator check, sitemap, SEO and diff checks passed; previous/next chain verified |
 | 2026-12-18 | `/features/file-management/` | Zip and unzip files on a Mac: Compress in Finder and MacEx, password-protected zips and encrypted disk images, leaving out hidden Mac files, why zips don’t shrink and fixing archives that won’t open | `zip-files-on-mac` | Unit tests, generator check, sitemap, SEO and diff checks passed; previous/next chain verified |
+| 2026-12-20 | `/features/automation/` | Organize files on a Mac: one-hour plan, folder structure, Tidy Downloads and Split View in MacEx, New Folder with Selection and Stacks in Finder, workspaces, tags and saved searches, weekly upkeep | `organize-files-on-mac` | Unit tests, generator check, sitemap, SEO and diff checks passed; previous/next chain verified |
 
 ## SEO topic clusters and editorial sequence (from 15 November 2026)
 
