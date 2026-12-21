@@ -1,0 +1,131 @@
+{
+  "slug": "free-up-space-on-mac",
+  "title": "How to Free Up Space on Mac: What to Delete First (2026)",
+  "description": "Free up space on a Mac in the right order: empty the Trash, clear old installers, big videos and duplicates, and know which files you should leave alone.",
+  "date": "2026-12-21",
+  "category": "Mac storage",
+  "art": "search",
+  "intro": "“Your disk is almost full” tends to appear halfway through something important. Empty the Trash first, because files in it still take up space. Then clear old installers and forgotten downloads, look at your biggest videos, and remove duplicates and apps you never open. MacEx puts all of those on one screen, so you can review them together instead of digging through folders. Here is the order to work in, checked on 21 December 2026.",
+  "takeaways": [
+    "Moving a file to the Trash frees nothing until you empty the Trash.",
+    "Large videos usually give back more space than hundreds of small files.",
+    "Press Shift-Command-K in MacEx to see old installers, forgotten downloads, large files, duplicates and unused apps in one place.",
+    "Leave System Data and the Library folder alone. Most of it is managed by macOS or your apps."
+  ],
+  "sections": [
+    {
+      "heading": "Need space right now? Do these three things",
+      "paragraphs": [
+        "1. Check the Trash for anything you want back, then Control-click its icon in the Dock and choose Empty Trash. If you have been deleting files all month, this may be all you need.",
+        "2. Open Downloads from the Finder sidebar, press Command-2 for List view and click the Size column. If there is no Size column, choose View > Show View Options and turn it on. The biggest files are now at the top. Look for .dmg installers, .zip files you have already opened and videos you have watched.",
+        "3. Move one or two huge files you want to keep, such as Wedding-raw-footage.mov, to an external drive. Open the copy to make sure it works before you delete the original.",
+        "That should give you enough room to breathe. The rest of this guide is for getting the space back properly, so the warning doesn’t return next week."
+      ]
+    },
+    {
+      "heading": "See what is filling your Mac",
+      "paragraphs": [
+        "Open the Apple menu and choose System Settings > General > Storage. Give the bar a minute to finish calculating. It shows how much Applications, Documents, Photos and other categories are using.",
+        "Click the info button beside a category to see more. Documents is a good one to open first, because it covers your own files.",
+        "Use this screen to decide where to look. If Photos is using 200 GB, clearing old installers won’t change much. If Documents is the big one, the next section will save you a lot of time."
+      ]
+    },
+    {
+      "heading": "Clear the clutter in one place with MacEx",
+      "paragraphs": [
+        "The slow part of a cleanup is finding things. An installer sits in Downloads, a screen recording is on the desktop, and three copies of Invoice-final-v2.pdf are in three different folders. MacEx, a file manager for Mac, gathers them for you.",
+        "1. Open MacEx and press Shift-Command-K, or click Free Up Space in the sidebar. 2. Start with Safe to clear. It lists old installers, forgotten downloads, old screenshots and empty files. 3. Move on to Your call, which has files over 100 MB, big old videos, exact duplicates, similar photos and apps you haven’t opened. 4. Click a row to see the files inside, and tick the ones you want gone. 5. Review the list and move it to the Trash. 6. Empty the Trash when you are happy with the result.",
+        "“Old” means 90 days to begin with. The menu at the top right changes it to anything from 30 days to a year. If you are nervous, start with a year.",
+        "Nothing is ticked for you, so you decide on every file. If you change your mind, click the Trash icon in the sidebar and put the file back where it was. MacEx remembers the last 500 files it moved there, and you can restore them until you empty the Trash.",
+        "This is the method we recommend for everyday clutter. MacEx costs $9.99 once, with no subscription and no account, and runs on macOS 14 or later on Apple silicon and Intel. It works on your Mac, so your file names and contents aren’t uploaded anywhere."
+      ]
+    },
+    {
+      "heading": "What to delete first, and what to check",
+      "paragraphs": [
+        "Old installers (.dmg and .pkg): start here. Once the app is in your Applications folder and opens normally, you usually don’t need the installer. Keep any you couldn’t download again.",
+        "Large videos: a single screen recording can be several gigabytes. Keep the original footage if you may want to edit it again.",
+        "Duplicates: MacEx compares files byte for byte before it calls them duplicates, and suggests one to keep. Similar photos are listed separately, because two shots from a burst are not the same picture.",
+        "Unused apps: if an app came with its own uninstaller, use that. If you delete a paid app, make sure you still have the license key.",
+        "Old iPhone and iPad backups: these can be large. Before you delete one, check that you have a newer backup.",
+        "Mail: in the Mail app, choose Mailbox > Erase Junk Mail, then Mailbox > Erase Deleted Items. Look through Junk first in case a real message landed there."
+      ]
+    },
+    {
+      "heading": "Move files you want to keep off the Mac",
+      "paragraphs": [
+        "Finished projects, old family videos and last year’s work don’t need to live on your startup disk. Put them on an external drive. Dragging to another drive makes a copy, so the space comes back only after you delete the original and empty the Trash.",
+        "Keep a second copy of anything you can’t replace. If the only copy is on one external drive, it isn’t backed up.",
+        "MacEx makes this easier to check. Press Command-\\ for Split View, open the external drive in one pane and your folder in the other, and press F6 to move the selected files across. A file is never replaced by another with the same name."
+      ]
+    },
+    {
+      "heading": "Files you should leave alone",
+      "paragraphs": [
+        "System Data looks tempting when it is large. Apple says you can’t manage this category directly. It holds logs, caches, temporary files and other things macOS needs, and its size goes up and down.",
+        "Leave the Library folder alone too. Deleting a folder there because it is big can break an app or lose its data. If one app is storing too much, look for a cleanup option in that app’s own settings.",
+        "Apple does have one safe suggestion for caches: start up in safe mode, then restart normally. This clears certain system caches. macOS makes them again when it needs them, so don’t expect a permanent gain.",
+        "Be careful with files in iCloud Drive as well. Deleting one there deletes it from your other devices, too. To keep the file in iCloud and free the space on this Mac, Control-click it in Finder and choose Remove Download."
+      ]
+    },
+    {
+      "heading": "Deleted files but still no space?",
+      "paragraphs": [
+        "Check the Trash first. This is the cause most of the time.",
+        "Next, think about Time Machine. It can keep local snapshots on your Mac for about 24 hours, and a snapshot can hold on to files you have just deleted. macOS removes snapshots as they age or when it needs the room, so you don’t have to do anything.",
+        "Copies can surprise you as well. When you duplicate a file in Finder, the two copies can share the same storage. Deleting one of them may free much less than its listed size."
+      ]
+    },
+    {
+      "heading": "Stop it filling up again",
+      "paragraphs": [
+        "Most of the mess comes back through Downloads. In MacEx, open Settings > Automation, add your Downloads folder and turn on the Old installers rule. It moves .dmg and .pkg files to the Trash after the number of days you choose, checking every 30 minutes while MacEx is in front.",
+        "Then open Free Up Space once a month. A month of clutter is quick to review. Three years of it is a lost Saturday."
+      ]
+    },
+    {
+      "heading": "Common questions",
+      "paragraphs": [
+        "What is taking up so much space on my Mac? Look in System Settings > General > Storage for the category, then use MacEx to see the actual files, largest first.",
+        "How do I free up space without deleting anything? Move large files to an external drive, or use Remove Download on iCloud Drive files you don’t need offline.",
+        "Is there an app to free up space on a Mac? Yes. MacEx finds old installers, large files, duplicates and unused apps, and lets you review everything before it goes to the Trash. It is a one-time $9.99 purchase.",
+        "Does emptying the Trash delete files for good? Yes, unless you have a backup. Look through it before you empty it.",
+        "How much free space should a Mac have? There is no single number that suits everyone. Leave enough for your next macOS update and for the largest file you normally work with."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Free up storage space on Mac (Apple)",
+      "url": "https://support.apple.com/en-au/102624"
+    },
+    {
+      "title": "Change Storage settings on Mac (Apple)",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl3d437fbc/27/mac/27"
+    },
+    {
+      "title": "About Time Machine local snapshots (Apple)",
+      "url": "https://support.apple.com/en-ae/102154"
+    },
+    {
+      "title": "Delete files and folders on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/delete-files-and-folders-on-mac-mchlp1093/mac"
+    },
+    {
+      "title": "MacEx documentation: Free Up Space and duplicates",
+      "url": "https://macex.app/docs/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "Free up storage with MacEx",
+      "url": "https://macex.app/features/storage-management/",
+      "note": "What each cleanup group lists, and how to judge it."
+    },
+    {
+      "title": "Find duplicate files on a Mac",
+      "url": "https://macex.app/guides/find-duplicate-files-mac/",
+      "note": "Remove extra copies and keep the right one."
+    }
+  ]
+}
