@@ -704,14 +704,25 @@ body.fs-lock{overflow:hidden}
 .footer-col a:hover{color:var(--blue)}
 .footer-col a[hidden]{display:none}
 
-/* closing wordmark: tagline on top, the full word with room for its descender */
+/* closing wordmark: "MacEx" opens out into the full word, then a light follows the pointer across the grey half.
+   app.js adds .open, sets each letter's offset (--o) and moves the light (--lx, --ly). Without it the word is simply static. */
 .brand-finale{max-width:1180px;margin:0 auto;padding:34px 20px 26px;text-align:center;overflow-x:clip}
 .brand-finale-tagline{display:flex;align-items:center;justify-content:center;gap:18px;letter-spacing:.33em;font-size:12px;font-weight:700;color:var(--soft);white-space:nowrap}
-.brand-finale-tagline i{flex:0 1 120px;height:1px;background:linear-gradient(90deg,transparent,#c3ccd9)}
-.brand-finale-tagline i:last-child{transform:scaleX(-1)}
-.brand-finale-word{font-family:var(--display);font-size:clamp(56px,14.6vw,186px);letter-spacing:-.07em;font-weight:800;line-height:1.24;white-space:nowrap;padding-right:.07em;-webkit-mask-image:linear-gradient(#000 45%,#0000 108%);mask-image:linear-gradient(#000 45%,#0000 108%)}
-.brand-finale-mac{background:linear-gradient(120deg,#1b82ff,#3564e9 60%,#7a6cff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.brand-finale-rest{color:#c3ccd9}
+.brand-finale-tagline i{flex:0 1 120px;height:1px;background:linear-gradient(90deg,transparent,#c3ccd9);transform-origin:100% 50%}
+.brand-finale-tagline i:last-child{background:linear-gradient(270deg,transparent,#c3ccd9);transform-origin:0 50%}
+.brand-finale-word{font-family:var(--display);font-size:clamp(56px,14.6vw,186px);letter-spacing:-.07em;font-weight:800;line-height:1.24;white-space:nowrap;padding-right:.07em;cursor:default;-webkit-mask-image:linear-gradient(#000 45%,#0000 108%);mask-image:linear-gradient(#000 45%,#0000 108%)}
+/* the extra .1em on the right keeps the tight letter-spacing from cropping the last glyph's background */
+.brand-finale-mac{position:relative;z-index:1;padding-right:.1em;margin-right:-.075em;background:linear-gradient(120deg,#1b82ff,#3564e9 60%,#7a6cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand-finale-rest{position:relative;display:inline-block;color:#c3ccd9}
+.brand-finale-rest span{position:relative;display:inline-block}
+.brand-finale-rest span:after{content:attr(data-l);position:absolute;inset:0 -.1em 0 0;text-align:left;background:linear-gradient(100deg,#7a6cff,#3b8bff 55%,#36c6f0) calc(var(--o,0em)*-1) 0/2.8em 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;opacity:0;transition:opacity .6s ease;-webkit-mask-image:radial-gradient(circle 1.05em at calc(var(--lx,0em) - var(--o,0em)) var(--ly,.6em),#000 15%,#0000);mask-image:radial-gradient(circle 1.05em at calc(var(--lx,0em) - var(--o,0em)) var(--ly,.6em),#000 15%,#0000)}
+.brand-finale.lit .brand-finale-rest span:after{opacity:1;transition-duration:.25s}
+.js-motion .brand-finale-word{transform:translateX(1.28em);transition:transform 1.25s var(--open)}
+.js-motion .brand-finale-rest span{opacity:0;transform:translateX(-.55em);transition:transform 1s var(--open),opacity .5s ease;transition-delay:calc(120ms + var(--n)*60ms)}
+.js-motion .brand-finale-tagline i{transform:scaleX(0);transition:transform 1.1s var(--open) .25s}
+.js-motion .brand-finale{--open:cubic-bezier(.22,.8,.2,1)}
+.js-motion .brand-finale.open :is(.brand-finale-word,.brand-finale-rest span,.brand-finale-tagline i),
+.motion-paused .brand-finale :is(.brand-finale-word,.brand-finale-rest span,.brand-finale-tagline i){opacity:1;transform:none}
 
 /* ---------- Reveal ---------- */
 .js-motion .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
@@ -858,10 +869,6 @@ body.fs-lock{overflow:hidden}
 .faq-list summary span{display:grid;place-items:center;flex-shrink:0;width:30px;height:30px;border-radius:50%;font-size:20px;line-height:1;box-shadow:0 0 0 1px var(--line) inset;transition:transform .3s var(--ease),background .25s,color .25s,box-shadow .25s}
 .faq-list summary:hover span{box-shadow:0 0 0 1px #bcd2f2 inset;color:var(--blue)}
 .faq-list details[open] summary span{background:var(--blue);color:#fff;box-shadow:none}
-
-/* closing wordmark: the faded half lights up on hover */
-.brand-finale-rest{background:linear-gradient(120deg,#c3ccd9,#c3ccd9);-webkit-background-clip:text;background-clip:text;color:transparent;transition:background .6s}
-.brand-finale:hover .brand-finale-rest{background:linear-gradient(120deg,#7a6cff,#36c6f0)}
 
 /* staggered entrance for lists and grids */
 .js-motion .stagger>*{opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i,0)*70ms)}

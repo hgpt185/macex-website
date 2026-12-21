@@ -1083,6 +1083,46 @@ function initPage() {
     card.style.setProperty('--mx', `${e.clientX - r.left}px`);
     card.style.setProperty('--my', `${e.clientY - r.top}px`);
   }));
+  // Closing wordmark: opens when it scrolls into view, then a light trails the pointer over "plorer"
+  const finale = $('.brand-finale');
+  if (finale && 'IntersectionObserver' in window) {
+    const word = $('.brand-finale-word', finale), rest = $('.brand-finale-rest', finale);
+    const at = { x: 0, y: .6 }, to = { x: 0, y: .6 };
+    let raf = 0, sweeping = false;
+    const em = () => parseFloat(getComputedStyle(word).fontSize);
+    const measure = () => { const f = em(); [...rest.children].forEach(l => l.style.setProperty('--o', `${l.offsetLeft / f}em`)); };
+    const place = () => { rest.style.setProperty('--lx', `${at.x.toFixed(3)}em`); rest.style.setProperty('--ly', `${at.y.toFixed(3)}em`); };
+    const follow = () => {
+      at.x += (to.x - at.x) * .14; at.y += (to.y - at.y) * .14; place();
+      raf = Math.abs(to.x - at.x) + Math.abs(to.y - at.y) > .004 ? requestAnimationFrame(follow) : 0;
+    };
+    const sweep = () => {
+      const from = -.9, end = rest.offsetWidth / em() + 1.1, t0 = performance.now(), ms = 1700;
+      sweeping = true; finale.classList.add('lit');
+      requestAnimationFrame(function step(now) {
+        if (!sweeping) return;
+        const t = Math.min(1, Math.max(0, (now - t0) / ms));
+        at.x = from + (end - from) * (1 - (1 - t) ** 2); at.y = .6; place();
+        if (t < 1) return requestAnimationFrame(step);
+        sweeping = false; finale.classList.remove('lit');
+      });
+    };
+    new IntersectionObserver(([e], o) => {
+      if (!e.isIntersecting) return;
+      o.disconnect(); finale.classList.add('open'); measure();
+      if (!motionPaused) sweep();
+    }, { threshold: .6 }).observe(finale);
+    finale.addEventListener('pointermove', e => {
+      if (e.pointerType !== 'mouse' || motionPaused || !finale.classList.contains('open')) return;
+      const r = rest.getBoundingClientRect(), f = em();
+      to.x = (e.clientX - r.left) / f; to.y = (e.clientY - r.top) / f;
+      if (!sweeping && !finale.classList.contains('lit')) { measure(); Object.assign(at, to); }
+      sweeping = false; finale.classList.add('lit');
+      if (!raf) raf = requestAnimationFrame(follow);
+    });
+    finale.addEventListener('pointerleave', () => { if (!sweeping) finale.classList.remove('lit'); });
+  }
+
   // Animations follow the system "Reduce motion" setting
   const setMotion = () => { document.documentElement.classList.toggle('motion-paused', motionPaused); window.syncFeatureVideos?.(); };
   reduceMotion.addEventListener('change', e => { motionPaused = e.matches; setMotion(); });
