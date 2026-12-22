@@ -1,0 +1,121 @@
+{
+  "slug": "find-similar-photos-mac",
+  "title": "How to Find Similar Photos on Mac and Keep the Best Shot",
+  "description": "Find similar photos on a Mac: bursts and near-identical shots in Photos and Finder folders, how they differ from duplicates, and how to keep only the best.",
+  "date": "2026-12-22",
+  "category": "Mac storage",
+  "art": "folders",
+  "intro": "You took eleven photos of the same sunset, and now all eleven are on your Mac. They are not duplicates, so a duplicate finder skips them, yet ten of them are just slightly worse copies of the one you like. The fix depends on where the photos live. If they are in the Photos app, use its Bursts album and pick your favourites one burst at a time. If they are loose files in Pictures, Downloads or a camera folder, MacEx groups the near-identical shots for you, lets you preview each group with the Space bar, and moves the extras to the Trash in one go. Here is how each method works, as of December 2026.",
+  "takeaways": [
+    "Similar photos look alike but are different files, so exact-duplicate tools don't catch them.",
+    "In the Photos app, the Bursts album and Make a Selection handle burst shots; the Duplicates album only handles copies.",
+    "For photos in Finder folders, MacEx groups bursts and near-identical shots on your Mac: press Shift-Command-D, review each group and keep the best.",
+    "Anything MacEx moves to the Trash can be put back from its Trash history, even days later."
+  ],
+  "sections": [
+    {
+      "heading": "Similar or duplicate? It changes which tool works",
+      "paragraphs": [
+        "A duplicate is the same file twice. IMG_2041.jpg and IMG_2041 copy.jpg contain the same bytes, so any decent tool can prove they match and delete one safely.",
+        "A similar photo is a different picture that happens to look almost the same: shots from a burst, three attempts at a group photo where someone blinked, or the same screenshot saved before and after a small crop. Each file is unique, so a duplicate finder sees nothing to remove.",
+        "That is also why similar photos need a person to choose. Software can tell you that eight shots belong together. Only you know that shot five is the one where everyone has their eyes open."
+      ]
+    },
+    {
+      "heading": "Where are your photos?",
+      "paragraphs": [
+        "Before you pick a method, check where the pictures actually sit. Photos you imported into the Photos app live inside its library, by default a single Photos Library.photoslibrary package in your Pictures folder. Don't open that package and delete things from it in Finder. Manage those photos from inside the Photos app.",
+        "Photos that arrived another way are ordinary files: AirDrop transfers in Downloads, exports in a project folder, a camera card copied to Desktop, a phone backup in Pictures. These are the ones Finder and MacEx can see and sort.",
+        "Plenty of people have both. Do the Photos library first, then the loose folders."
+      ]
+    },
+    {
+      "heading": "Pick the best shot in a burst in the Photos app",
+      "paragraphs": [
+        "If you held the shutter on an iPhone, those shots usually arrive as a burst. Photos stacks them so they show as one item, which hides how many frames are inside.",
+        "1. Open Photos and click Bursts below Media Types in the sidebar. If you don't see it, hold the pointer over Media Types and click the arrow.",
+        "2. Double-click a burst, then click Make a Selection in the upper-left corner.",
+        "3. Click each frame you want to keep, so it gets a checkmark. The left and right arrow keys move through the frames, which is the quickest way to compare them.",
+        "4. Click Done and choose Keep Only Selection. Your picks become separate photos and the rest go to Recently Deleted. Keep Everything keeps your picks but leaves the whole burst in place, so nothing is cleared.",
+        "This works well for real bursts. It doesn't help with photos you took one tap at a time, because Photos doesn't treat those as a burst."
+      ]
+    },
+    {
+      "heading": "The Duplicates album is for copies, not lookalikes",
+      "paragraphs": [
+        "Photos also has a Duplicates album under Utilities in the sidebar, on macOS Ventura and later. Apple describes it as a place for duplicate photos and videos. Select a row, click Merge Items, and one photo is left where the copies were. The others go to Recently Deleted for 30 days.",
+        "It is worth running while you are in Photos, but don't expect it to sort out your eleven sunsets. It is built to find copies, and Apple doesn't describe it as a way to choose between different shots of the same scene."
+      ]
+    },
+    {
+      "heading": "Find similar photos in folders with MacEx",
+      "paragraphs": [
+        "Doing loose folders by hand means opening each one, switching to Gallery view and squinting at thumbnails. With a few hundred images spread across Downloads, Desktop and an old camera folder, that turns into an afternoon. MacEx does the grouping for you.",
+        "1. Open MacEx and press Shift-Command-D, or open Free Up Space with Shift-Command-K and click Find Duplicates.",
+        "2. Look at the Similar photos results. MacEx uses Apple's Vision framework, on your Mac, to put bursts and near-identical shots into groups. Exact copies are listed separately as duplicates, checked byte for byte, so the two kinds never get mixed up.",
+        "3. Open a group and press Space to see each photo full size. The arrow keys move to the next one, so you can compare sharpness and faces without opening Preview.",
+        "4. Tick the shots you don't want and move them to the Trash. Nothing is ticked for you, and nothing is deleted for good.",
+        "5. Changed your mind next week? MacEx remembers the last 500 files it moved to the Trash, and Trash history puts each one back in its original folder.",
+        "MacEx looks in Desktop, Documents, Downloads, Pictures, Music and Movies, and you can add up to eight more folders with Add Folder in the sidebar. Point it at that external drive full of holiday photos and they are included too. Nothing is uploaded, and there is no account to create.",
+        "This is the method I'd pick for anything outside the Photos app. It is faster than any manual pass, the groups make the choice obvious, and the undo means you can be bold. MacEx is a one-time purchase of $9.99 with no subscription, and it runs on macOS 14 or later on Apple silicon and Intel Macs."
+      ]
+    },
+    {
+      "heading": "The free manual way in Finder",
+      "paragraphs": [
+        "No extra app? Finder can still get you most of the way for one folder at a time.",
+        "Open the folder and press Command-4 for Gallery view. Choose View > Sort By > Date Created, so shots taken seconds apart sit next to each other. Bursts and retakes show up as runs of thumbnails that look the same.",
+        "Click the first photo of a run and press Space for Quick Look, then use the arrow keys to step through. When you spot the keeper, select the others with Command-click and press Command-Delete to move them to the Trash.",
+        "To check several folders at once, make a Smart Folder: press Command-F, set Kind to Image, and save it. You still have to compare by eye, and the Smart Folder mixes every image together, so it suits a small cleanup better than a big one."
+      ]
+    },
+    {
+      "heading": "How to choose the keeper quickly",
+      "paragraphs": [
+        "Zoom in on faces and text first. A shot that looks fine as a thumbnail can be soft when you see it full size.",
+        "Keep the one that is sharp where it matters, then the one with the best expressions. Ignore small differences in colour or brightness, since you can fix those with an edit.",
+        "If two are genuinely as good as each other, keep both. Two photos cost a few megabytes. Deleting the one your friend liked costs more.",
+        "Leave RAW files alone if you shoot RAW plus JPEG on a camera. DSC_0412.ARW and DSC_0412.JPG look identical, but they are not spare copies of each other."
+      ]
+    },
+    {
+      "heading": "Questions people ask",
+      "paragraphs": [
+        "Does the Photos Duplicates album find similar photos? Apple describes it as a tool for duplicate photos and videos. For near-identical shots, use the Bursts album for bursts, or a tool built for similar photos such as MacEx for files in folders.",
+        "Where do deleted photos go? Photos you remove in the Photos app go to Recently Deleted, where Apple says you can recover them within 30 days. Files you remove in Finder or MacEx go to the Trash, and MacEx can also put them back from its Trash history.",
+        "Can MacEx clean up the Photos library itself? Manage photos inside the Photos library from the Photos app. MacEx is for the photo files in your folders and on your drives.",
+        "Will removing similar photos free much space? It depends on how many you have. A run of 40 iPhone photos at a few megabytes each adds up fast, and phone backups and camera cards often hold hundreds. Remember to empty the Trash afterwards, or nothing is freed."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "View photo bursts in Photos on Mac (Apple)",
+      "url": "https://support.apple.com/guide/photos/view-photo-bursts-pht8745d2677/mac"
+    },
+    {
+      "title": "Remove duplicate photos and videos on Mac (Apple)",
+      "url": "https://support.apple.com/guide/photos/remove-duplicates-pht5a3157c1d/mac"
+    },
+    {
+      "title": "MacEx documentation: Duplicates and similar photos",
+      "url": "https://macex.app/docs/"
+    },
+    {
+      "title": "Everything MacEx can do",
+      "url": "https://macex.app/features/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "Free up storage with MacEx",
+      "url": "https://macex.app/features/storage-management/",
+      "note": "What each cleanup group lists, including similar photos, and how to judge it."
+    },
+    {
+      "title": "Find duplicate files on a Mac",
+      "url": "https://macex.app/guides/find-duplicate-files-mac/",
+      "note": "Remove exact copies and keep the right one."
+    }
+  ]
+}
