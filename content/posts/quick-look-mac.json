@@ -1,0 +1,114 @@
+{
+  "slug": "quick-look-mac",
+  "title": "Quick Look on Mac: Preview Files Without Opening Them",
+  "description": "Quick Look on a Mac previews files without opening an app: press Space in Finder. Learn every shortcut, the toolbar tools and what to do when Space fails.",
+  "date": "2026-12-23",
+  "category": "Finder tips",
+  "art": "search",
+  "intro": "Select a file in Finder and press the Space bar. That is Quick Look: a full-size preview of the file, with no app to launch and nothing to close afterwards except the preview itself. Press Space again and it's gone. It works on photos, PDFs, videos, audio, text files and most documents, and it is the fastest way to answer \"is this the right file?\" before you open, send or delete it. This guide covers the shortcuts most people never learn, the tools hidden in the Quick Look toolbar, what to try when Space does nothing, and how MacEx makes the same trick work across every folder at once. Checked against Apple's documentation in December 2026.",
+  "takeaways": [
+    "Select a file and press Space, or Command-Y, to preview it. Press Space again to close.",
+    "Select several files first, then use the arrow keys to flip through them, or press Command-Return for a grid.",
+    "Option-Command-Y starts a slideshow of the selected files.",
+    "The Quick Look toolbar can rotate images, trim audio and video, mark up PDFs and open the file in another app.",
+    "MacEx previews any file in its library with Space too, and adds search and batch Copy Text, so you find the file before you peek at it."
+  ],
+  "sections": [
+    {
+      "heading": "The three shortcuts worth remembering",
+      "paragraphs": [
+        "Space bar is the one everybody should know. Select a file on the desktop or in a Finder window, press Space, and the preview opens. Apple's own keyboard shortcut list also gives Command-Y for the same thing, which is handy when Space is busy, for example while a text field has focus.",
+        "Option-Command-Y opens the selected files as a slideshow. Select a folder's worth of holiday photos, press it, and the Mac plays them full screen. It is the quickest way to show someone pictures without importing anything into the Photos app.",
+        "Command-Return switches the preview to an index sheet, a grid of every file you selected. Click one to jump straight to it. Apple calls this the Index Sheet, and it beats pressing the right arrow 40 times."
+      ]
+    },
+    {
+      "heading": "Preview a batch of files, one after another",
+      "paragraphs": [
+        "Quick Look is at its best with a pile of near-identical files. Say your Downloads folder has Invoice.pdf, Invoice (1).pdf, Invoice-final.pdf and Invoice-final-v2.pdf, and you need the signed one.",
+        "Select all four with Command-click, or drag a box around them, then press Space. The preview starts on the last file you selected. Press the Right Arrow or Left Arrow key to move through the rest, or click the arrows near the top-left of the window. When you find the signed copy, press Space to close the preview, and that file is still selected in Finder, ready to rename or drag into an email.",
+        "To see more detail, drag a corner of the preview window to make it bigger, click the Full Screen button in the top-left corner, or zoom with Command-Plus and Command-Minus. In full screen, a Play button runs the selected files as a slideshow."
+      ]
+    },
+    {
+      "heading": "Small edits you can make without opening an app",
+      "paragraphs": [
+        "The buttons along the top of the Quick Look window change with the file type, and a few of them actually change the file.",
+        "Rotate: click Rotate Left to turn a sideways photo or scan. Hold Option and the button rotates right instead.",
+        "Markup: click the Markup button to sign a PDF, draw an arrow on a screenshot, or crop an image. This is the same Markup tool you get in Preview, so a quick signature on a contract never needs another app.",
+        "Trim: for audio and video files, click Trim, drag the yellow handles to the part you want to keep, press Play to check it, then click Done. You choose whether to replace the original or save a new file. Picking a new file is the safer habit, because a trimmed original can't be untrimmed later.",
+        "Open with and Share: the Open with button names the app that would open the file, such as Preview or Pages. The Share button sends the file to Mail, Messages, AirDrop and the rest.",
+        "One more trick for photos and screenshots: Control-click the image and choose Copy Subject. Quick Look lifts the person or object off the background and puts it on your clipboard, ready to paste into a message or a document."
+      ]
+    },
+    {
+      "heading": "When the Space bar does nothing",
+      "paragraphs": [
+        "Pressing Space and getting nothing is almost always one of four things.",
+        "Nothing is selected, or Finder is not the active app. Click once on the file so it is highlighted, then press Space. If you were typing in a search field or renaming a file, Space types a space instead. Press Escape, click the file, and try again, or use Command-Y.",
+        "The file only exists in iCloud Drive. A file with a cloud icon next to its name has not been downloaded, so there may be nothing local to preview. Control-click it and choose Download Now, then try again.",
+        "The format has no preview. For file types macOS doesn't understand, Quick Look shows a large icon with the name, size and date instead of the contents. That is not a fault. Some apps add their own Quick Look support when you install them, so installing the app that makes the file often fixes it.",
+        "Finder has got stuck. If previews fail for files that worked yesterday, log out and back in, or restart the Mac. That resets Finder and the preview service together, and it is quicker than hunting for a cause."
+      ]
+    },
+    {
+      "heading": "Quick Look vs Preview vs Get Info",
+      "paragraphs": [
+        "These three get mixed up, so here is the short version. Quick Look is a temporary peek: no app opens, nothing appears in the Dock, and pressing Space ends it. Preview is a full app for PDFs and images, with pages, search, exporting and saving. Get Info (Command-I) shows details about the file, such as size, dates, the Where from line and which app opens it, and only a small thumbnail.",
+        "Use Quick Look to decide which file you want. Open it in Preview when you need to read for a while or edit beyond a quick markup. Use Get Info when the question is about the file rather than what is in it."
+      ]
+    },
+    {
+      "heading": "Preview files faster with MacEx",
+      "paragraphs": [
+        "Quick Look has one weakness: it only previews files you have already found. If the file you need is somewhere among Downloads, Desktop, Documents and an external drive, you still have to dig through each folder before Space is any use. MacEx closes that gap. It is a Mac file manager built around a file library, and it brings your images, videos, music, documents and archives into one window, where Space works exactly the way you expect.",
+        "Type what you remember into the search field, such as \"pdfs from last week over 5 mb\", and MacEx lists every match from all your folders. Press Space to preview the first one, then the Left and Right Arrow keys to flip through the rest. Space or Escape closes the preview. Photos, PDFs, videos, audio and documents all preview inside the same window, so you never bounce between Finder windows and apps.",
+        "It goes further than a peek. Press Command-I to open the Inspector, which shows the website a download came from, its size, dimensions, camera, dates, tags and any recognized text. Press Shift-Command-C to copy the text out of an image or PDF, or out of up to 20 selected files in one go, which turns a stack of scanned receipts into text you can paste into a spreadsheet. Shift-Command-Space brings MacEx forward from any app with search ready, so you can find and preview an attachment while you are halfway through writing an email.",
+        "All of this runs on your Mac. Indexing, search and text recognition happen locally, and file names and contents are not uploaded. MacEx needs macOS 14 or later, runs on Apple silicon and Intel Macs, and costs $9.99 as a one-time purchase with no account and no subscription. If you preview files many times a day, it is the upgrade I'd pick: you spend less time looking for files and more time actually using them."
+      ]
+    },
+    {
+      "heading": "Questions people ask",
+      "paragraphs": [
+        "Can I preview a file from an email attachment? Yes. Apple says Quick Look works in emails and messages as well as in Finder and on the desktop. Select the attachment and press Space.",
+        "How do I preview a file in a Spotlight search result? Highlight the result and press Space. Spotlight opens it in Quick Look without launching the app.",
+        "Does Quick Look change my file? Only if you use a tool that edits, such as Rotate, Markup or Trim. Looking, zooming and flipping through files changes nothing.",
+        "Why does a Live Photo move when I preview it? Quick Look plays Live Photos automatically. Click Live Photo in the bottom-left corner to play it again."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "View and edit files with Quick Look on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/mh14119/mac"
+    },
+    {
+      "title": "Mac keyboard shortcuts (Apple)",
+      "url": "https://support.apple.com/102650"
+    },
+    {
+      "title": "Spotlight keyboard shortcuts on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/mh26783/mac"
+    },
+    {
+      "title": "MacEx documentation: Preview and Copy Text",
+      "url": "https://macex.app/docs/"
+    },
+    {
+      "title": "Everything MacEx can do",
+      "url": "https://macex.app/features/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "Find files fast with MacEx",
+      "url": "https://macex.app/features/file-search/",
+      "note": "Plain-language search, filters and saved searches across all your folders."
+    },
+    {
+      "title": "MacEx vs Finder",
+      "url": "https://macex.app/compare/finder/",
+      "note": "A task-by-task comparison of what each one does better."
+    }
+  ]
+}
