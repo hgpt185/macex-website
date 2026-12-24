@@ -1,0 +1,112 @@
+{
+  "slug": "select-multiple-files-mac",
+  "title": "How to Select Multiple Files on Mac: Every Way",
+  "description": "Select multiple files on a Mac with Command-click, Shift-click, a drag box or Command-A. Learn to deselect one file, pick across folders and fix selection.",
+  "date": "2026-12-24",
+  "category": "Finder tips",
+  "art": "folders",
+  "intro": "You have 40 photos in a folder and you only want to send 12 of them. Click one, click another, and the first one lets go. On a Mac, the fix is a modifier key: hold Command and click to pick files one by one, or click the first file, hold Shift and click the last to grab everything in between. Press Command-A to take the whole folder. This guide covers those, plus the parts most guides skip: picking files from several folders at once, selecting by type, checking how many you have, and what to do when the Mac refuses to select more than one. Checked against Apple's documentation in December 2026.",
+  "takeaways": [
+    "Command-click picks files one at a time, and Command-click again drops one from the selection.",
+    "Click the first file, then Shift-click the last to select a run of files. It is easiest in List view (Command-2).",
+    "Command-A selects everything in the active window. Click an empty spot to clear the selection.",
+    "To pick files from several folders, expand them in List view or search first, then select from the results.",
+    "MacEx lets you describe the files you want, such as \"pdfs from last week over 5 mb\", then rename, tag, zip or move the whole set."
+  ],
+  "sections": [
+    {
+      "heading": "The quick answer: four ways to select more than one file",
+      "paragraphs": [
+        "Command-click is for files that are scattered around. Hold the Command key and click each file you want. They don't need to sit next to each other, and nothing you already picked gets lost.",
+        "Shift-click is for a block of files in a row. Click the first one, hold Shift, and click the last one. Every file between them joins the selection.",
+        "Dragging a box works well in Icon view. Start in an empty part of the window, press and hold, and drag a rectangle over the files. Apple points out this is most handy in Icon view, where files sit in a grid.",
+        "Command-A selects everything in the window you clicked last. You can also choose Edit > Select All from the menu bar if you prefer the mouse."
+      ]
+    },
+    {
+      "heading": "Remove one file without starting again",
+      "paragraphs": [
+        "This is the move that saves the most frustration. If you've picked 15 files and one of them is wrong, don't click it normally, because a plain click throws away the whole selection. Command-click the wrong file and only that one drops out.",
+        "It also works the other way round. When you want everything in a folder except two files, press Command-A, then Command-click the two you want to leave out. That is far quicker than picking 38 files by hand.",
+        "To clear the whole selection, click an empty spot in the window."
+      ]
+    },
+    {
+      "heading": "Why List view makes Shift-click easier",
+      "paragraphs": [
+        "Shift-click grabs everything between two files, so it only helps when the files you want are next to each other. In Icon view the order can be hard to judge, especially after you've moved icons around. Press Command-2 to switch to List view and the order is just a column you can read.",
+        "Then sort the list so the files you want end up together. Click the Kind column header to group all the PDFs, or Date Modified to put this week's work at the top. Now one click and one Shift-click can take, say, every PDF from Invoice-2026-01.pdf to Invoice-2026-12.pdf.",
+        "In List view you can also click one file and hold Shift while pressing the Up or Down arrow key to grow the selection a row at a time. It is a tidy way to select without a mouse."
+      ]
+    },
+    {
+      "heading": "Pick files from more than one folder",
+      "paragraphs": [
+        "A normal Finder window shows one folder at a time, so a selection can't follow you from one folder into another. There are two good ways around that.",
+        "First, use List view and click the small arrows next to the folder names. Each folder opens up inside the same list, so you can Command-click files in Photos 2025 and Photos 2026 without leaving the window.",
+        "Second, search. Press Command-F in Finder, choose to search This Mac or the current folder, and add a Kind rule such as PDF. The results come from many folders but appear in one list, and you can select them with Command-A or Command-click like any other files. If you'll need that set again, save it as a Smart Folder."
+      ]
+    },
+    {
+      "heading": "Check how many files you've selected",
+      "paragraphs": [
+        "Choose View > Show Status Bar. The strip at the bottom of the Finder window then shows something like \"12 of 40 selected\", which is the quickest way to make sure you didn't miss one before you attach them to an email or drag them to Trash."
+      ]
+    },
+    {
+      "heading": "What you can do with a selection",
+      "paragraphs": [
+        "Once the files are selected, most actions apply to all of them. Drag one of the highlighted files and the rest come along. Press Command-Delete to move them all to Trash, or Command-C and then Option-Command-V in another folder to move them instead of copying.",
+        "Control-Command-N is the shortcut few people know. It makes a new folder and puts every selected file inside it, so twelve loose receipts become one folder in one keystroke. Right-click the selection and you'll also find Rename, Compress and Tags, which all work on many files at once."
+      ]
+    },
+    {
+      "heading": "When your Mac won't let you select more than one",
+      "paragraphs": [
+        "If Command-click seems to do nothing, check the window. The selection only works in the active window, so click inside it once first. On the desktop, Stacks can get in the way, because clicking a stack opens it rather than selecting it. Click the stack to open it, then select inside.",
+        "Some Open dialogs only accept one file. That is the app asking for a single file, not Finder failing, so there is nothing to fix. Drag the files onto the app's window or its Dock icon instead if it accepts several.",
+        "On a trackpad, dragging a box means pressing and holding while you move. If that feels awkward, look in System Settings > Accessibility > Pointer Control > Trackpad Options, where you can switch on three-finger drag."
+      ]
+    },
+    {
+      "heading": "The faster way: select files by describing them in MacEx",
+      "paragraphs": [
+        "Command-click is fine for twelve files. It gets tiresome when the files you want are every large PDF from last week, spread across Downloads, Desktop and a client folder. That is the job MacEx was built for.",
+        "In MacEx, press Command-F and type what you remember, for example \"pdfs from last week over 5 mb\" or \"screenshots older than 6 months\". MacEx turns your words into filters and shows them under Understood as, and the results come from your whole library, not one folder. Select the files you want and act on all of them together.",
+        "Right-click and choose Rename Items to rename the set with Find and Replace or a template such as Trip {n}, with every new name previewed first. Choose Tags to tag them, or Compress to make a zip. Press Command-\\ for Split View, then F5 to copy or F6 to move the selection to the folder in the other pane. Move to Trash is Command-Delete, and Command-Z undoes it if you picked the wrong set.",
+        "If you need the text out of a batch of screenshots or scanned receipts, select up to 20 and press Shift-Command-C to copy their text in one go. Click the bookmark on a search to keep it in the sidebar for next time.",
+        "MacEx runs on macOS 14 or later, on Apple silicon and Intel Macs. It is a one-time purchase, currently $9.99 at launch price, with no subscription or account, and updates are free. If you regularly find yourself Command-clicking through folders, it is the tool we'd recommend."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Select items on your Mac screen (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/mchlp1378/mac"
+    },
+    {
+      "title": "Mac keyboard shortcuts (Apple)",
+      "url": "https://support.apple.com/102650"
+    },
+    {
+      "title": "MacEx documentation",
+      "url": "https://macex.app/docs/"
+    },
+    {
+      "title": "Everything MacEx can do",
+      "url": "https://macex.app/features/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File management in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "Split View, batch rename, tags, zip and undo for everyday folder work."
+    },
+    {
+      "title": "Find files fast with MacEx",
+      "url": "https://macex.app/features/file-search/",
+      "note": "Describe the files you want and get one list from every folder."
+    }
+  ]
+}
