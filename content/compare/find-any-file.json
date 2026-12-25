@@ -8,7 +8,7 @@
   "published": "2026-12-14",
   "updated": "2026-12-14",
   "checked": "Find Any File facts checked on findanyfile.app and the Mac App Store that day.",
-  "answer": "<b>Find Any File</b> reads your disks directly, so it finds files Spotlight misses, including hidden ones, inside packages and on network drives. <b>MacEx</b> is for files you can’t name: describe one, or search the words inside a screenshot, then move, rename or clear what you find. Find Any File is <b>[[$6]]</b> shareware. MacEx is <b>$9.99 once</b>.",
+  "answer": "<b>Find Any File</b> reads your disks directly, so it finds files Spotlight misses, including hidden ones, inside packages and on network drives. <b>MacEx</b> is for files you can’t name: describe one, or search the words inside a screenshot, then move, rename or clear what you find. Find Any File is <b>[[$6]]</b> shareware. MacEx is <b>$19.99 once</b>.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -26,7 +26,7 @@
           ],
           [
             "Price",
-            "$9.99 once (launch price)",
+            "$19.99 once",
             "[[$6]] from its site or [[$8.00]] on the Mac App Store"
           ],
           [
@@ -215,7 +215,7 @@
         "rows": [
           [
             "Today",
-            "$9.99 once",
+            "$19.99 once",
             "[[$6]] direct or [[$8.00]] on the Mac App Store"
           ],
           [
@@ -226,7 +226,7 @@
         ]
       },
       "html": [
-        "<p class=\"note\">MacEx’s $9.99 is a launch price until December 31, 2026; the regular price is $19.99.</p>"
+        "<p class=\"note\">MacEx’s $19.99 includes all future updates.</p>"
       ]
     },
     {
@@ -242,7 +242,7 @@
     "heading": "Verdict: MacEx or Find Any File?",
     "items": [
       "<b>Choose Find Any File</b> if you need to search whole disks, system folders or a NAS by name.",
-      "<b>Choose MacEx</b> if you describe files rather than name them, and want to organize and clear them in the same app, for $9.99 once."
+      "<b>Choose MacEx</b> if you describe files rather than name them, and want to organize and clear them in the same app, for $19.99 once."
     ]
   },
   "faq": [

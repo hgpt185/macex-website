@@ -8,7 +8,7 @@
   "published": "2026-12-14",
   "updated": "2026-12-14",
   "checked": "HoudahSpot facts checked on houdah.com that day.",
-  "answer": "<b>HoudahSpot</b> builds detailed file searches on top of Spotlight: many criteria, combined with and, or and not, saved as templates. <b>MacEx</b> lets you type what you remember in one sentence, finds words inside screenshots, and then manages the files: two panes, batch rename and storage cleanup. HoudahSpot is <b>[[$39]]</b> with a free trial. MacEx is <b>$9.99 once</b>.",
+  "answer": "<b>HoudahSpot</b> builds detailed file searches on top of Spotlight: many criteria, combined with and, or and not, saved as templates. <b>MacEx</b> lets you type what you remember in one sentence, finds words inside screenshots, and then manages the files: two panes, batch rename and storage cleanup. HoudahSpot is <b>[[$39]]</b> with a free trial. MacEx is <b>$19.99 once</b>.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -26,7 +26,7 @@
           ],
           [
             "Price",
-            "$9.99 once (launch price)",
+            "$19.99 once",
             "[[$39]]"
           ],
           [
@@ -203,7 +203,7 @@
         "rows": [
           [
             "Today",
-            "$9.99 once",
+            "$19.99 once",
             "[[$39]]"
           ],
           [
@@ -219,7 +219,7 @@
         ]
       },
       "html": [
-        "<p class=\"note\">MacEx’s $9.99 is a launch price until December 31, 2026; the regular price is $19.99.</p>"
+        "<p class=\"note\">MacEx’s $19.99 includes all future updates.</p>"
       ]
     },
     {
@@ -235,7 +235,7 @@
     "heading": "Verdict: MacEx or HoudahSpot?",
     "items": [
       "<b>Choose HoudahSpot</b> if you search by detailed metadata, need grouped criteria or use several Macs.",
-      "<b>Choose MacEx</b> if you want to type what you remember, search inside screenshots, and manage and clear files in the same app, for $9.99 once."
+      "<b>Choose MacEx</b> if you want to type what you remember, search inside screenshots, and manage and clear files in the same app, for $19.99 once."
     ]
   },
   "faq": [

@@ -55,7 +55,7 @@
         "Now browse the server with clicks instead of commands. Download files to your Mac or upload files to the server, with a progress display and a Cancel button. Rename files, make new folders, and open or preview a remote file to check that it is the right one.",
         "MacEx is careful where the command line is not. Uploads and downloads never replace a file that already exists. If a saved server’s fingerprint changes, MacEx stops and asks you to review it before any sign-in. Your password goes into the Mac’s Keychain only if you choose to save it.",
         "Saved connections stay on the Connections page, so the next visit takes a couple of clicks. The same page opens SMB shares from a NAS or Windows PC: type an address such as smb://nas.local/Media, and the share opens as a normal folder that works with Split View, batch rename and tags.",
-        "MacEx transfers the files you pick, one by one. To copy a whole folder tree in one go, use put -R or get -R in Terminal, then use MacEx for the everyday work of finding, checking and moving files. MacEx costs $9.99 once, with no subscription or account, and runs on macOS 14 or later on Apple silicon and Intel."
+        "MacEx transfers the files you pick, one by one. To copy a whole folder tree in one go, use put -R or get -R in Terminal, then use MacEx for the everyday work of finding, checking and moving files. MacEx costs $19.99 once, with no subscription or account, and runs on macOS 14 or later on Apple silicon and Intel."
       ]
     },
     {

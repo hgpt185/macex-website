@@ -8,7 +8,7 @@
   "published": "2026-11-20",
   "updated": "2026-12-14",
   "checked": "Prices, licence terms and versions checked on each developer’s site and the Mac App Store on November 20, 2026; Cosmil and Dorian added on December 4, 2026; five more comparisons added on December 14, 2026.",
-  "answer": "Finder alternatives fall into two groups. <b>Transfer-focused file managers</b> (ForkLift, Path Finder, Commander One, QSpace, Double Commander) add tabs, folder sync and many server types. <b>MacEx</b> adds what those don’t: describe a file to find it, search the words inside screenshots, see where downloads came from, and free up space with a review step, plus two panes, batch rename, SFTP and SMB. It is also the cheapest paid option to keep current: <b>$9.99 once</b>, updates included. The table below shows what each app costs over three years.",
+  "answer": "Finder alternatives fall into two groups. <b>Transfer-focused file managers</b> (ForkLift, Path Finder, Commander One, QSpace, Double Commander) add tabs, folder sync and many server types. <b>MacEx</b> adds what those don’t: describe a file to find it, search the words inside screenshots, see where downloads came from, and free up space with a review step, plus two panes, batch rename, SFTP and SMB. It costs <b>$19.99 once</b>, updates included. The table below shows what each app costs over three years.",
   "sections": [
     {
       "id": "choose",
@@ -50,9 +50,9 @@
         "rows": [
           [
             "MacEx",
-            "$9.99",
+            "$19.99",
             "Included",
-            "$9.99",
+            "$19.99",
             "No; browser demo",
             "14",
             "0.8.12, Nov 14, 2026"
@@ -157,10 +157,10 @@
             "[[1.4.11]] (beta)"
           ]
         ],
-        "note": "Three-year figures assume the cheapest licences that keep you on the newest version: ForkLift, a two-year licence then a one-year licence; Path Finder, the same (a yearly subscription costs [[$89.85]]); QSpace, list price with all four extensions (it is often on sale). Cosmil’s licence covers version 2 and the developer hasn’t priced version 3, so its three-year cost is not known. Dorian sells in euros, and a licence is optional while it is in beta. “—” means the developer doesn’t publish it where we looked. MacEx’s $9.99 is a launch price; the regular price is $19.99."
+        "note": "Three-year figures assume the cheapest licences that keep you on the newest version: ForkLift, a two-year licence then a one-year licence; Path Finder, the same (a yearly subscription costs [[$89.85]]); QSpace, list price with all four extensions (it is often on sale). Cosmil’s licence covers version 2 and the developer hasn’t priced version 3, so its three-year cost is not known. Dorian sells in euros, and a licence is optional while it is in beta. “—” means the developer doesn’t publish it where we looked. MacEx’s $19.99 includes all future updates."
       },
       "html": [
-        "<p><b>What the data shows.</b> Among paid apps, the gap is in updates, not the sticker price. ForkLift and Path Finder look like one-time purchases but cost about [[$55]] and [[$89]] to keep current for three years. Bloom and MacEx include future updates in a single price. QSpace’s headline price roughly doubles once you add the extensions that match the other apps. MacEx costs $9.99 in year one and the same after three years.</p>",
+        "<p><b>What the data shows.</b> Among paid apps, the gap is in updates, not the sticker price. ForkLift and Path Finder look like one-time purchases but cost about [[$55]] and [[$89]] to keep current for three years. Bloom and MacEx include future updates in a single price. QSpace’s headline price roughly doubles once you add the extensions that match the other apps. MacEx costs $19.99 in year one and the same after three years.</p>",
         "<p>We publish this table because nobody else does, and we will keep it current. If a price here is wrong, email <!--email_off--><a href=\"mailto:support@macex.app\">support@macex.app</a><!--/email_off--> and we will fix it.</p>"
       ]
     },
@@ -266,7 +266,7 @@
   "verdict": {
     "heading": "Our verdict",
     "items": [
-      "<b>MacEx</b> for most people: it fixes finding files and running out of space, has two panes and batch rename, and costs $9.99 once with updates included.",
+      "<b>MacEx</b> for most people: it fixes finding files and running out of space, has two panes and batch rename, and costs $19.99 once with updates included.",
       "<b>ForkLift</b> if your day is server transfers and folder sync.",
       "<b>Path Finder</b> if you want the deepest toolbox, Terminal included, and accept paying for updates.",
       "<b>Double Commander</b> or <b>Commander One</b> if you want a free, Total Commander-style app."
@@ -275,7 +275,7 @@
   "faq": [
     {
       "q": "What is the best Finder alternative for Mac?",
-      "a": "For most people, MacEx: it is the only one that finds files from a description, searches words inside screenshots and frees up space with a review step, and it has two panes, batch rename, SFTP and SMB for $9.99 once. For heavy server work, ForkLift is stronger."
+      "a": "For most people, MacEx: it is the only one that finds files from a description, searches words inside screenshots and frees up space with a review step, and it has two panes, batch rename, SFTP and SMB for $19.99 once. For heavy server work, ForkLift is stronger."
     },
     {
       "q": "Is there a free Finder alternative for Mac?",
@@ -287,7 +287,7 @@
     },
     {
       "q": "Which Finder alternative has no subscription?",
-      "a": "MacEx ($9.99 once, updates included), Commander One PRO and QSpace are paid once. ForkLift and Path Finder licences include a fixed period of updates, and Path Finder also sells a subscription."
+      "a": "MacEx ($19.99 once, updates included), Commander One PRO and QSpace are paid once. ForkLift and Path Finder licences include a fixed period of updates, and Path Finder also sells a subscription."
     },
     {
       "q": "Which Finder alternative is best for SFTP and cloud storage?",

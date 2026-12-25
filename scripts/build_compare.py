@@ -252,7 +252,7 @@ class Page:
   <div class="cta">
     <p>MacEx runs on macOS 14 or later, Apple silicon and Intel. One-time purchase, no account.</p>
     <div class="row">
-      <a class="button" href="{p}#pricing" data-buy>Get MacEx · $9.99</a>
+      <a class="button" href="{p}#pricing" data-buy>Get MacEx · $19.99</a>
       <a class="button ghost" href="{p}#mac-stage">Try the live demo <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </div>""")
@@ -365,7 +365,7 @@ class LandingPage(Page):
     <h1>{self.html(d["h1"])}</h1>
     <p class="lp-lead answer">{self.html(d["answer"])}</p>
     <div class="lp-actions">
-      <a class="button" href="#pricing" data-buy>Download MacEx · $9.99</a>
+      <a class="button" href="#pricing" data-buy>Download MacEx · $19.99</a>
       <a class="button ghost" href="#panes">Try the two panes</a>
     </div>
     {self.share()}
@@ -406,7 +406,6 @@ class LandingPage(Page):
       <div class="tk-app">
         <span class="tk-icon"><img src="{p}assets/mascot.svg" alt="" width="44" height="44"></span>
         <span><b>MacEx for Mac</b><small>ONE-TIME PURCHASE</small></span>
-        <span class="tk-badge" data-sale-hide>Launch price</span>
       </div>
       <h3 class="tk-title">{self.html(d["pricing"]["title"])}</h3>
       <div class="pc-tabs" data-plan-tabs role="group" aria-label="Number of Macs" hidden></div>
@@ -415,7 +414,7 @@ class LandingPage(Page):
       </ul>
     </div>
     <div class="tk-side">
-      <div class="tk-price"><b data-price>$9.99</b><s data-was>$19.99</s></div>
+      <div class="tk-price"><b data-price>$19.99</b></div>
       <a class="tk-buy" href="{p}#pricing" data-buy>Buy and download</a>
       {self.share()}
       <a class="tk-already" href="#" data-download hidden>Already bought? <span>Download MacEx</span></a>

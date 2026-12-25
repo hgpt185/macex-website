@@ -8,7 +8,7 @@
   "published": "2026-11-20",
   "updated": "2026-11-20",
   "checked": "ForkLift facts checked on binarynights.com that day.",
-  "answer": "<b>ForkLift 4</b> is the stronger app for moving files between servers: tabs, folder sync and a dozen remote protocols. <b>MacEx</b> is the stronger app for finding and clearing out files on your Mac: describe a file to find it, search the words inside screenshots, see where every download came from, and free up space with a review step. Both have two panes and batch rename. MacEx costs <b>$9.99 once</b> with updates included; ForkLift costs [[$19.95]] with one year of updates.",
+  "answer": "<b>ForkLift 4</b> is the stronger app for moving files between servers: tabs, folder sync and a dozen remote protocols. <b>MacEx</b> is the stronger app for finding and clearing out files on your Mac: describe a file to find it, search the words inside screenshots, see where every download came from, and free up space with a review step. Both have two panes and batch rename. MacEx costs <b>$19.99 once</b> with updates included; ForkLift costs [[$19.95]] with one year of updates.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -19,7 +19,7 @@
         "rows": [
           ["Made by", "MacEx", "Binarynights"],
           ["Built for", "Finding, organizing and cleaning up files, plus everyday two-pane file work", "Moving files between folders, servers and cloud storage"],
-          ["Price, one Mac", "$9.99 once (launch price)", "[[$19.95]], or [[$34.95]] with two years of updates"],
+          ["Price, one Mac", "$19.99 once", "[[$19.95]], or [[$34.95]] with two years of updates"],
           ["Updates", "Included", "One or two years, then buy a new licence to keep updating"],
           ["Free trial", "No; a live demo runs in the browser", "Yes"],
           ["macOS", "14 Sonoma or later", "[[macOS 14.6]] or later for ForkLift [[4.4]] and newer"]
@@ -72,7 +72,7 @@
         "<p><b>Finding a file you can’t place.</b> MacEx gathers your folders into one library sorted by kind. Type what you remember, such as <code>zips bigger than 1gb older than 6 months</code> or <code>pdfs from gmail last month</code>, and it turns the sentence into filters you can see and edit. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
         "<p><b>Words inside images.</b> Turn on Text Search and MacEx reads the text in screenshots and scanned PDFs on your Mac, so <code>screenshots with wifi password</code> finds the photo of a router label.</p>",
         "<p><b>Freeing up space without fear.</b> Free Up Space lists old installers, forgotten downloads, old screenshots, big old videos, unused apps and exact duplicates. You review every file, only what you select goes to the Trash, and MacEx can put back any of the last 500 files it moved. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>",
-        "<p><b>Price.</b> $9.99 once with updates included, against [[$19.95]] for a year of ForkLift updates.</p>"
+        "<p><b>Price.</b> $19.99 once with updates included, against [[$19.95]] for a year of ForkLift updates.</p>"
       ]
     },
     {
@@ -84,12 +84,12 @@
         "corner": "",
         "columns": ["MacEx", "ForkLift 4"],
         "rows": [
-          ["Year one", "$9.99", "[[$19.95]]"],
-          ["Three years of updates", "$9.99", "[[$54.90]] (a two-year licence, then a one-year licence)"],
+          ["Year one", "$19.99", "[[$19.95]]"],
+          ["Three years of updates", "$19.99", "[[$54.90]] (a two-year licence, then a one-year licence)"],
           ["Every Mac in a household", "One licence per Mac", "[[$29.95]] Family licence, one year of updates"]
         ]
       },
-      "html": ["<p class=\"note\">ForkLift’s three-year figure assumes you buy the cheapest licences that keep you on the newest version. MacEx’s $9.99 is a launch price; the regular price is $19.99.</p>"]
+      "html": ["<p class=\"note\">ForkLift’s three-year figure assumes you buy the cheapest licences that keep you on the newest version. MacEx’s $19.99 includes all future updates.</p>"]
     },
     {
       "id": "switching",
@@ -105,7 +105,7 @@
     "items": [
       "<b>Choose ForkLift</b> if you transfer files to servers or cloud storage every day, sync folders, or need tabs.",
       "<b>Choose MacEx</b> if you lose files, fight with your Downloads folder or keep running out of space, and want two panes and batch rename for everyday work.",
-      "<b>Choose MacEx</b> if price matters: $9.99 once, updates included, no subscription.",
+      "<b>Choose MacEx</b> if you want to pay once and stay up to date: $19.99, updates included, no subscription.",
       "<b>Use both</b> if you do heavy server work and also want to find and clean up files on your Mac."
     ]
   },
@@ -116,7 +116,7 @@
     {"q": "Can MacEx sync folders like ForkLift?", "a": "No. MacEx doesn’t compare or sync folders. ForkLift does, locally and on servers."},
     {"q": "Which is better for SFTP, MacEx or ForkLift?", "a": "ForkLift. It is a complete transfer client with queues, remote editing and many protocols. MacEx can browse an SFTP server, upload, download, rename and create folders after checking the host key, but it doesn’t transfer whole folders or delete on the server."},
     {"q": "Can I use MacEx and ForkLift on the same Mac?", "a": "Yes. Both read your normal folders and Finder tags, and neither reorganizes your files unless you ask. Many people use ForkLift for transfers and MacEx for finding and cleaning up."},
-    {"q": "Is there a free alternative to ForkLift?", "a": "Commander One has a free version, and Marta and Nimble Commander are free. All three are two-pane file managers. MacEx isn’t free, but it costs $9.99 once. <a href=\"/compare/best-finder-alternatives-mac/\">Eight Finder alternatives compared</a>."}
+    {"q": "Is there a free alternative to ForkLift?", "a": "Commander One has a free version, and Marta and Nimble Commander are free. All three are two-pane file managers. MacEx isn’t free, but it costs $19.99 once. <a href=\"/compare/best-finder-alternatives-mac/\">Eight Finder alternatives compared</a>."}
   ],
   "sources": [
     {"title": "ForkLift 4 features (Binarynights)", "url": "https://binarynights.com/"},

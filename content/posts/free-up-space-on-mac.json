@@ -37,7 +37,7 @@
         "1. Open MacEx and press Shift-Command-K, or click Free Up Space in the sidebar. 2. Start with Safe to clear. It lists old installers, forgotten downloads, old screenshots and empty files. 3. Move on to Your call, which has files over 100 MB, big old videos, exact duplicates, similar photos and apps you haven’t opened. 4. Click a row to see the files inside, and tick the ones you want gone. 5. Review the list and move it to the Trash. 6. Empty the Trash when you are happy with the result.",
         "“Old” means 90 days to begin with. The menu at the top right changes it to anything from 30 days to a year. If you are nervous, start with a year.",
         "Nothing is ticked for you, so you decide on every file. If you change your mind, click the Trash icon in the sidebar and put the file back where it was. MacEx remembers the last 500 files it moved there, and you can restore them until you empty the Trash.",
-        "This is the method we recommend for everyday clutter. MacEx costs $9.99 once, with no subscription and no account, and runs on macOS 14 or later on Apple silicon and Intel. It works on your Mac, so your file names and contents aren’t uploaded anywhere."
+        "This is the method we recommend for everyday clutter. MacEx costs $19.99 once, with no subscription and no account, and runs on macOS 14 or later on Apple silicon and Intel. It works on your Mac, so your file names and contents aren’t uploaded anywhere."
       ]
     },
     {
@@ -88,7 +88,7 @@
       "paragraphs": [
         "What is taking up so much space on my Mac? Look in System Settings > General > Storage for the category, then use MacEx to see the actual files, largest first.",
         "How do I free up space without deleting anything? Move large files to an external drive, or use Remove Download on iCloud Drive files you don’t need offline.",
-        "Is there an app to free up space on a Mac? Yes. MacEx finds old installers, large files, duplicates and unused apps, and lets you review everything before it goes to the Trash. It is a one-time $9.99 purchase.",
+        "Is there an app to free up space on a Mac? Yes. MacEx finds old installers, large files, duplicates and unused apps, and lets you review everything before it goes to the Trash. It is a one-time $19.99 purchase.",
         "Does emptying the Trash delete files for good? Yes, unless you have a backup. Look through it before you empty it.",
         "How much free space should a Mac have? There is no single number that suits everyone. Leave enough for your next macOS update and for the largest file you normally work with."
       ]

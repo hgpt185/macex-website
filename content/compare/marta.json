@@ -8,7 +8,7 @@
   "published": "2026-11-20",
   "updated": "2026-11-20",
   "checked": "Marta facts checked on marta.sh that day.",
-  "answer": "<b>Marta</b> is a free, native, keyboard-first dual-pane file manager for power users: an action panel, tabs, a built-in terminal, archive browsing, Lua plugins and a text-file configuration. It is still in beta; the latest release is [[0.8.2]] from August 2024. <b>MacEx</b> is built for finding and clearing out files without configuring anything: describe a file to find it, search the words inside screenshots, see where downloads came from, and free up space with a review step, plus two panes, batch rename, SFTP and SMB, for <b>$9.99 once</b>.",
+  "answer": "<b>Marta</b> is a free, native, keyboard-first dual-pane file manager for power users: an action panel, tabs, a built-in terminal, archive browsing, Lua plugins and a text-file configuration. It is still in beta; the latest release is [[0.8.2]] from August 2024. <b>MacEx</b> is built for finding and clearing out files without configuring anything: describe a file to find it, search the words inside screenshots, see where downloads came from, and free up space with a review step, plus two panes, batch rename, SFTP and SMB, for <b>$19.99 once</b>.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -18,7 +18,7 @@
         "rows": [
           ["Made by", "MacEx", "Yan Zhulanow"],
           ["Built for", "Finding, organizing and cleaning up files, plus everyday two-pane work", "Keyboard-driven power users who like to configure"],
-          ["Price", "$9.99 once (launch price)", "Free while in beta; supported through Patreon"],
+          ["Price", "$19.99 once", "Free while in beta; supported through Patreon"],
           ["Status", "Released, updated regularly", "Beta; latest release [[0.8.2]], August 2024"],
           ["macOS", "14 Sonoma or later", "[[macOS 11]] or later"],
           ["Setup", "Works on first launch; settings window", "Settings in a configuration file"]
@@ -81,12 +81,12 @@
       "table": {
         "columns": ["MacEx", "Marta"],
         "rows": [
-          ["Today", "$9.99 once", "Free (beta)"],
+          ["Today", "$19.99 once", "Free (beta)"],
           ["Later", "Updates included", "A licence after beta, price not announced; Patreon supporters who give [[$15]] or more get a perpetual licence"],
-          ["Three years of updates", "$9.99", "Not known yet"]
+          ["Three years of updates", "$19.99", "Not known yet"]
         ]
       },
-      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.99.</p>"]
+      "html": ["<p class=\"note\">MacEx’s $19.99 includes all future updates.</p>"]
     },
     {
       "id": "switching",
@@ -101,7 +101,7 @@
     "heading": "Verdict: MacEx or Marta?",
     "items": [
       "<b>Choose Marta</b> if you want a free, keyboard-first file manager you can configure and extend, and don’t mind beta software.",
-      "<b>Choose MacEx</b> if you want something that works without setup, finds files from a description and frees up space safely, with SFTP, SMB and batch rename, for $9.99 once.",
+      "<b>Choose MacEx</b> if you want something that works without setup, finds files from a description and frees up space safely, with SFTP, SMB and batch rename, for $19.99 once.",
       "<b>Use both</b> if you navigate in Marta and want MacEx’s search and cleanup."
     ]
   },

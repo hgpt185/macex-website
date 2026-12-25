@@ -8,7 +8,7 @@
   "published": "2026-11-20",
   "updated": "2026-11-20",
   "checked": "QSpace facts checked on qspace.awehunt.com and the Mac App Store that day.",
-  "answer": "<b>QSpace</b> looks like Finder and adds 12 window layouts, an address bar you can type in, hashes, Windows key bindings and deep customization. Server connections, advanced batch rename, the Stash Shelf and the enhanced archiver are paid extensions on top of the app. <b>MacEx</b> includes everything for <b>$9.99 once</b>: describe a file to find it, search the words inside screenshots, see where downloads came from, free up space with a review step, two panes, batch rename, SFTP and SMB.",
+  "answer": "<b>QSpace</b> looks like Finder and adds 12 window layouts, an address bar you can type in, hashes, Windows key bindings and deep customization. Server connections, advanced batch rename, the Stash Shelf and the enhanced archiver are paid extensions on top of the app. <b>MacEx</b> includes everything for <b>$19.99 once</b>: describe a file to find it, search the words inside screenshots, see where downloads came from, free up space with a review step, two panes, batch rename, SFTP and SMB.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -18,7 +18,7 @@
         "rows": [
           ["Made by", "MacEx", "awehunt (Tian Wenda)"],
           ["Built for", "Finding, organizing and cleaning up files, plus everyday two-pane work", "A customizable Finder with many layouts"],
-          ["Price", "$9.99 once, everything included (launch price)", "Pro [[$29.99]] list, App Store edition [[$27.99]] list, before extensions; often on sale"],
+          ["Price", "$19.99 once, everything included", "Pro [[$29.99]] list, App Store edition [[$27.99]] list, before extensions; often on sale"],
           ["Extensions", "None; nothing is sold separately", "Server Connections [[$9.99]], Advanced Batch Rename [[$4.99]], Stash Shelf [[$4.99]], Enhanced Archiver [[$4.99]] (list)"],
           ["Free trial", "No; a live demo runs in the browser", "Pro: 30 days. App Store edition: none"],
           ["macOS", "14 Sonoma or later", "[[macOS 10.15]] or later"],
@@ -68,7 +68,7 @@
       "id": "where-macex-wins",
       "heading": "Where MacEx is the better choice",
       "html": [
-        "<p><b>One price, everything included.</b> MacEx is $9.99 with SFTP, SMB, batch rename and workspaces built in. QSpace’s equivalents are extensions on top of the app.</p>",
+        "<p><b>One price, everything included.</b> MacEx is $19.99 with SFTP, SMB, batch rename and workspaces built in. QSpace’s equivalents are extensions on top of the app.</p>",
         "<p><b>Finding files.</b> MacEx sorts your folders into one library by kind and reads sentences such as <code>pdfs from gmail last month</code>. Text Search finds the words in screenshots and scans. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
         "<p><b>Cleanup.</b> Free Up Space and the byte-for-byte duplicate finder show you what is safe to clear, move only what you pick to the Trash, and can put back any of the last 500 files. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>"
       ]
@@ -80,12 +80,12 @@
       "table": {
         "columns": ["MacEx", "QSpace Pro"],
         "rows": [
-          ["The app", "$9.99", "[[$29.99]]"],
-          ["With servers, batch rename, a file shelf and archives", "$9.99", "[[$54.95]] (app plus four extensions)"],
+          ["The app", "$19.99", "[[$29.99]]"],
+          ["With servers, batch rename, a file shelf and archives", "$19.99", "[[$54.95]] (app plus four extensions)"],
           ["Refunds and trial", "No trial; live demo", "30-day trial; returns within 3 days"]
         ]
       },
-      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.99. The QSpace App Store edition has no trial and no refunds, according to its pricing page.</p>"]
+      "html": ["<p class=\"note\">MacEx’s $19.99 includes all future updates. The QSpace App Store edition has no trial and no refunds, according to its pricing page.</p>"]
     },
     {
       "id": "switching",
@@ -109,7 +109,7 @@
     {"q": "Is MacEx a good QSpace alternative?", "a": "Yes, if you want everything in one price and care about finding and cleaning up files. MacEx has fewer layouts (one or two panes) and no Windows key bindings."},
     {"q": "What is the difference between QSpace and QSpace Pro?", "a": "QSpace is sold on the Mac App Store; QSpace Pro is sold on the developer’s site with a 30-day trial. The developer’s pricing page lists them separately and explains the differences."},
     {"q": "Can MacEx show more than two folders at once?", "a": "No. MacEx Split View shows two folders side by side. QSpace offers 12 layouts if you want more."},
-    {"q": "Does MacEx need extensions for SFTP or batch rename?", "a": "No. SFTP, SMB, batch rename, zip and workspaces are all included in the $9.99 price."},
+    {"q": "Does MacEx need extensions for SFTP or batch rename?", "a": "No. SFTP, SMB, batch rename, zip and workspaces are all included in the $19.99 price."},
     {"q": "Does MacEx work on macOS Catalina or Big Sur?", "a": "No. MacEx needs macOS 14 Sonoma or later. QSpace supports older systems, from [[macOS 10.15]]."}
   ],
   "sources": [

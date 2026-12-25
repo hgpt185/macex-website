@@ -21,7 +21,7 @@
         "1. Open the folder in MacEx, or press Command-F and describe the files, for example “pdfs from last month”. 2. Select the files you want. 3. If the names are messy, right-click and choose Rename Items. A live preview shows every new name before anything changes. 4. Right-click the selection and choose Compress. The .zip is saved next to the files.",
         "To file the archive somewhere else, press Command-\\ for Split View and open the destination in the other pane. F5 copies the zip there and F6 moves it. The destination can be a network drive you opened in MacEx.",
         "MacEx uses ditto, the same compression tool Finder uses, so the result is a standard .zip. It writes the archive under a temporary name first. If you cancel halfway, you aren’t left with a half-written zip that looks finished.",
-        "MacEx costs $9.99 once, with no subscription and no account. It runs on macOS 14 or later, on Apple silicon and Intel, and works alongside Finder."
+        "MacEx costs $19.99 once, with no subscription and no account. It runs on macOS 14 or later, on Apple silicon and Intel, and works alongside Finder."
       ]
     },
     {

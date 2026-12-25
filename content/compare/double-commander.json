@@ -8,7 +8,7 @@
   "published": "2026-12-14",
   "updated": "2026-12-14",
   "checked": "Double Commander facts checked on its GitHub project, releases and wiki that day.",
-  "answer": "<b>Double Commander</b> is a free, open source file manager inspired by Total Commander. It runs on Windows, Linux, macOS, FreeBSD and Haiku and shows two panels. <b>MacEx</b> is made only for the Mac: describe a file to find it, search words inside screenshots, see where downloads came from and free up space after a review. It keeps the two panes with <kbd>F5</kbd> and <kbd>F6</kbd>, for <b>$9.99 once</b>.",
+  "answer": "<b>Double Commander</b> is a free, open source file manager inspired by Total Commander. It runs on Windows, Linux, macOS, FreeBSD and Haiku and shows two panels. <b>MacEx</b> is made only for the Mac: describe a file to find it, search words inside screenshots, see where downloads came from and free up space after a review. It keeps the two panes with <kbd>F5</kbd> and <kbd>F6</kbd>, for <b>$19.99 once</b>.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -26,7 +26,7 @@
           ],
           [
             "Price",
-            "$9.99 once (launch price)",
+            "$19.99 once",
             "Free, open source (GPL-2.0)"
           ],
           [
@@ -178,7 +178,7 @@
         "rows": [
           [
             "Today",
-            "$9.99 once",
+            "$19.99 once",
             "Free"
           ],
           [
@@ -188,13 +188,13 @@
           ],
           [
             "Three years",
-            "$9.99",
+            "$19.99",
             "Free"
           ]
         ]
       },
       "html": [
-        "<p class=\"note\">MacEx’s $9.99 is a launch price until December 31, 2026; the regular price is $19.99.</p>"
+        "<p class=\"note\">MacEx’s $19.99 includes all future updates.</p>"
       ]
     },
     {
@@ -210,7 +210,7 @@
     "heading": "Verdict: MacEx or Double Commander?",
     "items": [
       "<b>Choose Double Commander</b> if you want a free app that works the same way on Windows, Linux and a Mac.",
-      "<b>Choose MacEx</b> if you work on a Mac and want files found from a description, duplicates checked and space cleared after a review, along with two panes, for $9.99 once."
+      "<b>Choose MacEx</b> if you work on a Mac and want files found from a description, duplicates checked and space cleared after a review, along with two panes, for $19.99 once."
     ]
   },
   "faq": [

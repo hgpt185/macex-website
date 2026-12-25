@@ -8,7 +8,7 @@
   "published": "2026-11-20",
   "updated": "2026-11-20",
   "checked": "Commander One facts checked on Eltima’s site and the Mac App Store that day.",
-  "answer": "<b>Commander One</b> is a classic two-panel file manager in the style of Total Commander. The free version has unlimited tabs, custom hotkeys and regex search; the PRO pack ([[$29.99]] on the Mac App Store) adds FTP, SFTP, cloud drives, a terminal and phone mounting. <b>MacEx</b> is built around finding and cleaning up files: describe a file to find it, search the words inside screenshots, see where downloads came from, and free up space with a review step, plus two panes and batch rename, for <b>$9.99 once</b>.",
+  "answer": "<b>Commander One</b> is a classic two-panel file manager in the style of Total Commander. The free version has unlimited tabs, custom hotkeys and regex search; the PRO pack ([[$29.99]] on the Mac App Store) adds FTP, SFTP, cloud drives, a terminal and phone mounting. <b>MacEx</b> is built around finding and cleaning up files: describe a file to find it, search the words inside screenshots, see where downloads came from, and free up space with a review step, plus two panes and batch rename, for <b>$19.99 once</b>.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -18,7 +18,7 @@
         "rows": [
           ["Made by", "MacEx", "Electronic Team (Eltima)"],
           ["Built for", "Finding, organizing and cleaning up files, plus everyday two-pane work", "Keyboard-driven two-panel file management, servers and cloud (PRO)"],
-          ["Price", "$9.99 once (launch price)", "Free; PRO [[$29.99]] on the Mac App Store"],
+          ["Price", "$19.99 once", "Free; PRO [[$29.99]] on the Mac App Store"],
           ["Free trial", "No; a live demo runs in the browser", "Free version; PRO features free for 15 days"],
           ["macOS", "14 Sonoma or later", "[[macOS 10.13]] or later (App Store listing)"],
           ["Look", "Mac-style sidebar and library", "Two panels with columns, like Total Commander"]
@@ -69,7 +69,7 @@
         "<p><b>Finding files without knowing names or regex.</b> MacEx gathers your folders into one library by kind and reads plain sentences such as <code>pdfs from last week over 5 mb</code>. Text Search finds words inside screenshots and scanned PDFs. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
         "<p><b>Cleanup with a safety net.</b> Free Up Space and the duplicate finder show you every file first, move only what you select to the normal Trash, and remember the last 500 files so you can put them back. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>",
         "<p><b>A Mac-style app.</b> MacEx looks and behaves like a Mac app: a sidebar, previews, Finder tags and Shortcuts actions. Commander One’s panels look like a classic Windows commander.</p>",
-        "<p><b>Price once you need servers.</b> MacEx is $9.99 with SFTP and SMB included. Commander One’s server features need PRO at [[$29.99]].</p>"
+        "<p><b>Price once you need servers.</b> MacEx is $19.99 with SFTP and SMB included. Commander One’s server features need PRO at [[$29.99]].</p>"
       ]
     },
     {
@@ -79,12 +79,12 @@
       "table": {
         "columns": ["MacEx", "Commander One"],
         "rows": [
-          ["Two panes and file basics", "$9.99", "Free"],
-          ["With SFTP", "$9.99", "[[$29.99]] (PRO)"],
-          ["Search by description, text in images, cleanup, duplicates", "$9.99", "Not available"]
+          ["Two panes and file basics", "$19.99", "Free"],
+          ["With SFTP", "$19.99", "[[$29.99]] (PRO)"],
+          ["Search by description, text in images, cleanup, duplicates", "$19.99", "Not available"]
         ]
       },
-      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.99. Eltima says the Mac App Store edition of Commander One differs from the edition on its site.</p>"]
+      "html": ["<p class=\"note\">MacEx’s $19.99 includes all future updates. Eltima says the Mac App Store edition of Commander One differs from the edition on its site.</p>"]
     },
     {
       "id": "switching",
@@ -99,7 +99,7 @@
     "heading": "Verdict: MacEx or Commander One?",
     "items": [
       "<b>Choose Commander One</b> if you want a free two-panel manager with tabs and custom hotkeys, or need FTP, cloud drives and phone mounting (PRO).",
-      "<b>Choose MacEx</b> if you lose track of files and run low on space, want a Mac-style app, and want two panes, batch rename and SFTP for $9.99 once.",
+      "<b>Choose MacEx</b> if you lose track of files and run low on space, want a Mac-style app, and want two panes, batch rename and SFTP for $19.99 once.",
       "<b>Use both</b> if you like Commander One’s panels and want MacEx’s search and cleanup."
     ]
   },
@@ -109,7 +109,7 @@
     {"q": "Does MacEx support FTP or Google Drive?", "a": "No. MacEx connects to SFTP servers and SMB shares only. Commander One PRO and ForkLift support FTP and cloud drives."},
     {"q": "Does MacEx use F5 and F6 to copy and move?", "a": "Yes. In Split View, F5 copies the selection to the other pane and F6 moves it, the keys Total Commander made familiar."},
     {"q": "Which looks more like a Mac app?", "a": "MacEx. It uses a Mac sidebar, previews and Finder tags. Commander One follows the classic two-panel commander look."},
-    {"q": "Is there a free alternative to Commander One?", "a": "Marta, Nimble Commander and Double Commander are free two-pane file managers for Mac. MacEx costs $9.99 once. <a href=\"/compare/best-finder-alternatives-mac/\">Eight Finder alternatives compared</a>."}
+    {"q": "Is there a free alternative to Commander One?", "a": "Marta, Nimble Commander and Double Commander are free two-pane file managers for Mac. MacEx costs $19.99 once. <a href=\"/compare/best-finder-alternatives-mac/\">Eight Finder alternatives compared</a>."}
   ],
   "sources": [
     {"title": "Commander One features, free and PRO (Electronic Team)", "url": "https://mac.eltima.com/file-manager.html"},
