@@ -8,7 +8,7 @@
   "published": "2026-12-14",
   "updated": "2026-12-14",
   "checked": "Nimble Commander facts checked on magnumbytes.com and its GitHub releases that day.",
-  "answer": "<b>Nimble Commander</b> is a free, open source two-pane file manager for people who work from the keyboard. It has tabs, a built-in terminal, archive browsing and FTP, SFTP and WebDAV. <b>MacEx</b> is for people who lose files and run out of space: describe a file to find it, search the words inside screenshots, and clear old files after reviewing them. It also has two panes, batch rename, SFTP and SMB, for <b>$9.99 once</b>.",
+  "answer": "<b>Nimble Commander</b> is a free, open source two-pane file manager for people who work from the keyboard. It has tabs, a built-in terminal, archive browsing and FTP, SFTP and WebDAV. <b>MacEx</b> is for people who lose files and run out of space: describe a file to find it, search the words inside screenshots, and clear old files after reviewing them. It also has two panes, batch rename, SFTP and SMB, for <b>$19.99 once</b>.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -26,7 +26,7 @@
           ],
           [
             "Price",
-            "$9.99 once (launch price)",
+            "$19.99 once",
             "Free, open source (GPL-3.0)"
           ],
           [
@@ -239,7 +239,7 @@
         "rows": [
           [
             "Today",
-            "$9.99 once",
+            "$19.99 once",
             "Free"
           ],
           [
@@ -249,13 +249,13 @@
           ],
           [
             "Three years",
-            "$9.99",
+            "$19.99",
             "Free"
           ]
         ]
       },
       "html": [
-        "<p class=\"note\">MacEx’s $9.99 is a launch price until December 31, 2026; the regular price is $19.99.</p>"
+        "<p class=\"note\">MacEx’s $19.99 includes all future updates.</p>"
       ]
     },
     {
@@ -271,7 +271,7 @@
     "heading": "Verdict: MacEx or Nimble Commander?",
     "items": [
       "<b>Choose Nimble Commander</b> if you want a free two-pane manager with a terminal, tabs and wide archive support, and you like working from the keyboard.",
-      "<b>Choose MacEx</b> if your trouble is finding files and freeing space, and you want two panes and batch rename without much setup, for $9.99 once."
+      "<b>Choose MacEx</b> if your trouble is finding files and freeing space, and you want two panes and batch rename without much setup, for $19.99 once."
     ]
   },
   "faq": [

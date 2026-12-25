@@ -34,7 +34,7 @@ window.MACEX = {
   // Licenses shown on the pricing card. Add more rows (with their own checkoutUrl)
   // to show the 1 Mac / 3 Macs / 5 Macs switcher.
   plans: [
-    { macs: 1, price: 9.99, was: 19.99, checkoutUrl: 'https://checkout.dodopayments.com/buy/pdt_0NreSA2ieB6DWf67OiCsZ?quantity=1&redirect_url=https%3A%2F%2Fmacex.app%2Fthanks%2F' }
+    { macs: 1, price: 19.99, checkoutUrl: 'https://checkout.dodopayments.com/buy/pdt_0NreSA2ieB6DWf67OiCsZ?quantity=1&redirect_url=https%3A%2F%2Fmacex.app%2Fthanks%2F' }
   ]
 };
 

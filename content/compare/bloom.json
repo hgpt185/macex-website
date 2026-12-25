@@ -8,7 +8,7 @@
   "published": "2026-11-20",
   "updated": "2026-11-20",
   "checked": "Bloom facts checked on bloomapp.club that day.",
-  "answer": "<b>Bloom</b> is a refined Finder look-alike: dual and quad-pane layouts, column view, a system-wide Go to Folder panel, workspaces, colour themes, iCloud Drive, Dropbox and OneDrive, and undo for every operation, for [[$16]] once with a 7-day trial. <b>MacEx</b> costs <b>$9.99 once</b> and is built around finding and clearing out files: describe a file to find it, search the words inside screenshots, see where every download came from, and free up space with a review step, plus two panes, batch rename, SFTP and SMB. Pick Bloom for layouts and looks, MacEx for search and cleanup.",
+  "answer": "<b>Bloom</b> is a refined Finder look-alike: dual and quad-pane layouts, column view, a system-wide Go to Folder panel, workspaces, colour themes, iCloud Drive, Dropbox and OneDrive, and undo for every operation, for [[$16]] once with a 7-day trial. <b>MacEx</b> costs <b>$19.99 once</b> and is built around finding and clearing out files: describe a file to find it, search the words inside screenshots, see where every download came from, and free up space with a review step, plus two panes, batch rename, SFTP and SMB. Pick Bloom for layouts and looks, MacEx for search and cleanup.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -17,7 +17,7 @@
         "columns": ["MacEx", "Bloom"],
         "rows": [
           ["Built for", "Finding, organizing and cleaning up files, plus everyday two-pane work", "A more flexible, better-looking Finder"],
-          ["Price", "$9.99 once (launch price)", "[[$16]] once"],
+          ["Price", "$19.99 once", "[[$16]] once"],
           ["Updates", "Included", "All future updates included"],
           ["Free trial", "No; a live demo runs in the browser", "7 days"],
           ["macOS", "14 Sonoma or later", "[[macOS 14]] or later"],
@@ -71,7 +71,7 @@
         "<p><b>Finding a file you can’t place.</b> MacEx gathers your folders into one library sorted by kind and reads plain sentences such as <code>pdfs from gmail last month</code> or <code>zips bigger than 1gb older than 6 months</code>. Text Search finds the words inside screenshots and scanned PDFs. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
         "<p><b>Clearing space safely.</b> Bloom’s treemap shows where the space went; MacEx also lists old installers, forgotten downloads, big old videos, unused apps and exact duplicates, and you review each before it goes to the normal Trash. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>",
         "<p><b>Servers.</b> SFTP servers and SMB shares open in the same window as your files. <a href=\"/features/remote-access/\">SFTP and SMB in MacEx</a>.</p>",
-        "<p><b>Price.</b> $9.99 once, against [[$16]].</p>"
+        "<p><b>Price.</b> $19.99 once, against [[$16]].</p>"
       ]
     },
     {
@@ -81,12 +81,12 @@
       "table": {
         "columns": ["MacEx", "Bloom"],
         "rows": [
-          ["Year one", "$9.99", "[[$16]]"],
-          ["Three years of updates", "$9.99", "[[$16]]"],
+          ["Year one", "$19.99", "[[$16]]"],
+          ["Three years of updates", "$19.99", "[[$16]]"],
           ["Try before you buy", "Live demo in the browser", "7-day free trial"]
         ]
       },
-      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.99. Bloom advertised a 25% discount code on its site that day.</p>"]
+      "html": ["<p class=\"note\">MacEx’s $19.99 includes all future updates. Bloom advertised a 25% discount code on its site that day.</p>"]
     },
     {
       "id": "switching",
@@ -101,7 +101,7 @@
     "heading": "Verdict: MacEx or Bloom?",
     "items": [
       "<b>Choose Bloom</b> if you want a nicer-looking Finder with quad panes, column view, themes, cloud drives and undo for everything, and like trying before you buy.",
-      "<b>Choose MacEx</b> if you lose track of files or run low on space, want SFTP and SMB, and want to pay less: $9.99 once.",
+      "<b>Choose MacEx</b> if you lose track of files or run low on space, want SFTP and SMB, and want everything for $19.99 once.",
       "<b>Use both</b> if you love Bloom’s layouts and want MacEx’s search and cleanup."
     ]
   },

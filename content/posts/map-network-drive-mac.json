@@ -39,7 +39,7 @@
         "Now press Command-\\ for Split View. Keep the network drive in one pane and a folder on your Mac in the other. F5 copies the selected files across and F6 moves them, so you don’t have to line up two Finder windows.",
         "If a file with the same name is already on the drive, MacEx asks whether to keep both or skip it. It never replaces the existing file, which matters in a folder that other people use too.",
         "Batch rename with a live preview, zip and Finder tags also work on the share. Recent addresses are remembered, so next time you pick the drive from the Connections page instead of looking for the email with the path in it.",
-        "MacEx costs $9.99 once, with no subscription and no account. It runs on macOS 14 or later, on Apple silicon and Intel, and works alongside Finder. SFTP servers open from the same Connections page."
+        "MacEx costs $19.99 once, with no subscription and no account. It runs on macOS 14 or later, on Apple silicon and Intel, and works alongside Finder. SFTP servers open from the same Connections page."
       ]
     },
     {
