@@ -1,0 +1,125 @@
+{
+  "slug": "two-finder-windows-side-by-side-mac",
+  "title": "Two Finder Windows Side by Side on Mac: 4 Ways",
+  "description": "Open two Finder windows side by side on your Mac with window tiling, Split View or a two-pane file manager, then move or copy files between them safely.",
+  "date": "2026-12-25",
+  "category": "Finder tips",
+  "art": "folders",
+  "intro": "Press Command-N in Finder to open a second window, then press Fn-Control-Left Arrow in one window and Fn-Control-Right Arrow in the other. On macOS Sequoia or later, that snaps them into two neat halves of the screen. On macOS Sonoma, use the green button in the corner of the window instead. If you do this every day to shuffle files between two folders, a two-pane file manager such as MacEx saves you the window juggling. Here are all four ways, which one to pick, and how to move files across without making accidental copies.",
+  "takeaways": [
+    "Command-N opens a new Finder window. Open the second folder in it before you arrange anything.",
+    "On macOS Sequoia or later, Fn-Control-Left Arrow and Fn-Control-Right Arrow tile the active window to each half of the screen.",
+    "Window > Move & Resize > Arrange > Left & Right tiles your two most recent windows in one go.",
+    "Dragging between folders on the same disk moves files. Dragging to another disk copies them. Hold Command to move instead.",
+    "MacEx puts two folders in one window with Split View (Command-Backslash). F5 copies and F6 moves the selection to the other side."
+  ],
+  "sections": [
+    {
+      "heading": "Which way should you use?",
+      "paragraphs": [
+        "If your Mac runs macOS Sequoia or newer, use window tiling. It is built in, quick, and leaves your Dock and other apps where they are.",
+        "If you're on macOS Sonoma, tiling isn't there yet, so use full-screen Split View from the green button. It works, but both windows take over a whole Space, which feels heavy for a quick file move.",
+        "If you sort files between the same two places most days, say Downloads and a client folder, try a two-pane file manager. You get both folders in one window that you can open, close and resize as one thing.",
+        "Finder tabs are the fourth option, but tabs show one folder at a time. They are better for keeping places handy than for comparing two folders. The MacEx guide to Finder tabs covers them in detail."
+      ]
+    },
+    {
+      "heading": "Step 1: get two Finder windows open",
+      "paragraphs": [
+        "Click the Finder icon in the Dock, then choose File > New Finder Window or press Command-N. You now have two windows, both usually showing the same starting folder.",
+        "Point each window at a different folder. Click a place in the sidebar, or press Shift-Command-G and type a path such as ~/Downloads. Doing this before you tile saves you from staring at two identical windows and dragging files into the folder they came from.",
+        "Already have tabs? Drag a tab out of the tab bar to turn it into its own window, or choose Window > Move Tab to New Window."
+      ]
+    },
+    {
+      "heading": "Tile the windows on macOS Sequoia or later",
+      "paragraphs": [
+        "Apple added window tiling in macOS Sequoia, and it works the same way for Finder as for any other app. Pick whichever of these suits your hands.",
+        "Keyboard: click the first window and press Fn-Control-Left Arrow. Click the second window and press Fn-Control-Right Arrow. On newer keyboards the Fn key also shows a globe symbol.",
+        "Both at once: with the two Finder windows the most recent ones you used, choose Window > Move & Resize, then pick Left & Right under Arrange. The shortcut is Fn-Control-Shift-Left Arrow.",
+        "Mouse: drag a window by its top bar to the left edge of the screen and let go when the highlighted area appears. Hold Option while you drag and the highlight shows up before you reach the edge.",
+        "Green button: hold the pointer over the green button in the top-left corner of the window and pick a half from the layouts that appear.",
+        "To put a window back the way it was, press Fn-Control-R. If dragging to the edge does nothing, check System Settings > Desktop & Dock, where the window tiling options live."
+      ]
+    },
+    {
+      "heading": "Use Split View on macOS Sonoma",
+      "paragraphs": [
+        "Hold the pointer over the green button of the first Finder window and choose to tile it to the left of the screen. The window goes full screen on the left half, and the right half shows your other open windows.",
+        "Click the second Finder window to fill the right half. Drag the divider in the middle if one folder needs more room.",
+        "To leave, move the pointer to the top of the screen so the window buttons appear, then click the green button again. Split View lives in its own Space, so swipe or press Control-Left Arrow to get back to your desktop while it's running."
+      ]
+    },
+    {
+      "heading": "Move or copy files between the two windows",
+      "paragraphs": [
+        "This is where side-by-side windows can catch you out. When both folders are on the same disk, dragging a file from one window to the other moves it. When the second folder is on another disk, like a USB drive or a network share, dragging copies it and the original stays put.",
+        "Hold Option while you drag to make a copy on the same disk. Hold Command while you drag to move a file to a different disk instead of copying it. Watch the pointer: a green plus sign means a copy is about to happen.",
+        "You can skip dragging altogether. Select files, press Command-C, click the other window, and press Option-Command-V to move them there. Plain Command-V pastes a copy.",
+        "If the other folder already has a file with the same name, say Invoice-final-v2.pdf, Finder asks whether to keep both, stop, or replace. Read that box before you click. Replace means the older file is gone."
+      ]
+    },
+    {
+      "heading": "The faster way: two folders in one window with MacEx",
+      "paragraphs": [
+        "Tiling two Finder windows works, but you rebuild the layout every time, and one stray click can bring a third window to the front. MacEx has a two-pane Split View built in, so both folders sit inside one window, ready whenever you open it.",
+        "Here's how it goes. Open MacEx, click a folder in the sidebar, and press Command-Backslash to open Split View. Click into the other pane and pick the second folder from the sidebar, or press Shift-Command-G to type a path.",
+        "Select files on one side and press F5 to copy them to the other pane, or F6 to move them. On a MacBook keyboard where the top row controls brightness and sound, hold Fn with F5 or F6.",
+        "No guessing about copies versus moves: the key you press decides, whatever disk the folders are on. If a file with the same name is already there, MacEx asks you to Keep Both or Skip. It never replaces an existing file, and Command-Z undoes the copy, move, rename or Trash you just did.",
+        "The panes are full folder views. Press Command-2 for a list with name, date, size and kind, and MacEx shows the size and item count of each folder too, which helps when you're deciding what to move to a fuller drive. Split View also works on SMB network shares you connect to in MacEx, such as a NAS drive, so filing things onto the NAS works the same way as between two local folders.",
+        "MacEx is a one-time purchase of $9.99, with no subscription or account. It runs on macOS 14 Sonoma or later, on Apple silicon and Intel Macs. If moving files between two folders is part of your week, it's the setup I'd recommend over juggling Finder windows."
+      ]
+    },
+    {
+      "heading": "Fixes when the side-by-side setup misbehaves",
+      "paragraphs": [
+        "Both windows show the same folder: that's normal after Command-N. Click a different sidebar item in one of them.",
+        "Fn-Control-Arrow does nothing: you're probably on macOS Sonoma or earlier, which doesn't have these shortcuts. Check the version in Apple menu > About This Mac, and use the green button instead.",
+        "A folder opens in a tab instead of a window: in Finder, choose Finder > Settings > General and turn off Open folders in tabs instead of new windows. Or just drag the tab out.",
+        "Files copied when you wanted a move: the folders are on different disks. Drag back with Command held, or delete the copy once you've checked the originals arrived."
+      ]
+    },
+    {
+      "heading": "Frequently asked questions",
+      "paragraphs": [
+        "Can Finder show two folders in one window? Not side by side. Column view shows folders nested inside one another, and tabs switch between folders, but Finder has no two-pane view. For that you need two tiled windows or an app with dual panes, such as MacEx.",
+        "Can I make Finder always open two windows? Finder doesn't have a setting for it. Finder does reopen windows you left open when you log back in, if Reopen windows when logging back in is ticked when you shut down or restart.",
+        "Does tiling work with three or four Finder windows? Yes. On macOS Sequoia or later, Window > Move & Resize has quarter layouts too, so you can show four folders at once on a large display."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tile windows on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/mchlef287e5d/mac"
+    },
+    {
+      "title": "Mac window tiling icons and keyboard shortcuts (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/mchl9674d0b0/mac"
+    },
+    {
+      "title": "Mac keyboard shortcuts (Apple)",
+      "url": "https://support.apple.com/102650"
+    },
+    {
+      "title": "MacEx documentation: Folders and Split View",
+      "url": "https://macex.app/docs/"
+    },
+    {
+      "title": "Everything MacEx can do",
+      "url": "https://macex.app/features/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File management in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "Two-pane Split View with F5 copy and F6 move, batch rename, folder sizes and undo."
+    },
+    {
+      "title": "MacEx vs Finder",
+      "url": "https://macex.app/compare/finder/",
+      "note": "Where each app is the better fit for everyday file work."
+    }
+  ]
+}
