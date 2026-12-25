@@ -5,7 +5,7 @@
   "date": "2026-11-19",
   "category": "Mac storage",
   "art": "folders",
-  "intro": "A file can appear in Finder even when its contents are not stored on your Mac. In iCloud Drive, the status tells you what is really available: “In iCloud” means online-only, while “Downloaded” means you can open it without an internet connection. Here is how to check, keep important files offline and free local space without deleting the cloud copy. In short, Keep Downloaded is the Finder command that tells macOS to hold a full copy of a file on this Mac, even when it needs to free up space.",
+  "intro": "Keep Downloaded means your Mac always holds a full copy of that iCloud Drive file, even when macOS needs to free up space. The file still syncs with iCloud, and you can open it without an internet connection. Files without that setting can be removed from the Mac when space runs low; they stay in iCloud and show as “In iCloud” in Finder. Here is what each status means, how to turn Keep Downloaded on or off, and how to free local space without deleting the cloud copy.",
   "takeaways": [
     "Keep Downloaded pins a local copy of an iCloud Drive file so macOS does not remove it to save space.",
     "A filename in iCloud Drive does not guarantee that the full file is stored on your Mac.",
@@ -113,5 +113,5 @@
       "note": "Understand why macOS storage figures can differ."
     }
   ],
-  "updated": "2026-11-29"
+  "updated": "2026-12-25"
 }

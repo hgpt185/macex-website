@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Generate the committed, buildless blog with Python's standard library only."""
 import argparse
+from collections import Counter
 from datetime import date, datetime, timezone
 from zoneinfo import ZoneInfo
 from email.utils import format_datetime
 from html import escape
 import json
+import math
 from pathlib import Path
 import re
 import shutil
@@ -76,6 +78,34 @@ def validate_post(post):
     for link in post.get("related_pages", []):
         if not isinstance(link, dict) or not str(link.get("url", "")).startswith("https://macex.app/") or not link.get("title"):
             raise ValueError("related_pages entries need a title and a https://macex.app/ URL")
+
+
+# Words that say nothing about which Mac problem an article solves.
+COMMON_WORDS = set("a an and are as at by can do does for from how in is it its mac macs macos macex finder file files "
+                   "folder folders of on one or the that this to use what when where which with without you your".split())
+
+
+def topic_words(post):
+    """The words that name an article's topic, from its title, slug, takeaways and headings."""
+    text = " ".join([post["title"], post["slug"].replace("-", " "), post["description"], *post["takeaways"],
+                     *(s["heading"] for s in post["sections"])]).lower()
+    return {w[:-1] if len(w) > 4 and w.endswith("s") else w for w in re.findall(r"[a-z]{3,}", text)} - COMMON_WORDS
+
+
+def related_posts(post, posts, count=4):
+    """The articles closest in topic. Rare shared words count for more than common ones; a shared
+    category breaks near-ties, then the newer article wins."""
+    words = {p["slug"]: topic_words(p) for p in posts}
+    used_by = Counter(w for ws in words.values() for w in ws)
+    weight = {w: math.log(len(posts) / n) for w, n in used_by.items()}
+
+    def score(other):
+        ours, theirs = words[post["slug"]], words[other["slug"]]
+        size = math.sqrt(sum(weight[w] ** 2 for w in ours) * sum(weight[w] ** 2 for w in theirs)) or 1
+        return sum(weight[w] ** 2 for w in ours & theirs) / size + (0.05 if other["category"] == post["category"] else 0)
+
+    # posts are newest first and sorted() is stable, so equal scores keep the newer article first
+    return sorted((p for p in posts if p["slug"] != post["slug"]), key=score, reverse=True)[:count]
 
 
 def load_posts(source):
@@ -208,9 +238,7 @@ def build(posts, output):
             items = ''.join(f'<li><a href="{escape(link["url"])}">{escape(link["title"])}</a>' + (f' — {escape(link["note"])}' if link.get("note") else '') + '</li>'
                             for link in post["related_pages"])
             pages_html = f'<section id="macex-guides"><h2>Related MacEx guides</h2><ul>{items}</ul></section>'
-        # Related stories: same category first, then the newest of the rest.
-        others = [p for p in posts if p["slug"] != post["slug"]]
-        related = ''.join(card(p) for p in sorted(others, key=lambda p: p["category"] != post["category"])[:2])
+        related = ''.join(card(p) for p in related_posts(post, posts))
         # Previous/next links chain every article to its neighbours by date, so
         # crawlers and readers can walk the whole journal from any post.
         newer = posts[index - 1] if index > 0 else None

@@ -73,8 +73,8 @@ Required strings: `slug`, `title`, `description`, `date`, `category`, `intro`.
 Content is plain text, with HTML escaped. Markdown is not interpreted.
 Slugs `assets`, `index`, `404`, `robots`, `sitemap`, `feed`, `llms`, and `page`
 are reserved. Newest publication dates appear first, with slugs breaking
-ties. Archive pages contain 12 posts; each article links to two other posts,
-preferring posts in the same category, and to the previous (older) and next
+ties. Archive pages contain 12 posts; each article links to the four posts
+closest in topic (by shared words in the title, takeaways and headings), and to the previous (older) and next
 (newer) article by date, so every post is reachable from every other.
 
 Changing a published slug changes its URL. If unavoidable, add a permanent

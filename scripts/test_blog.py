@@ -107,7 +107,15 @@ class BlogTests(unittest.TestCase):
             self.assertIn('href="/blog/page/2/"', home)
             self.assertEqual(home.count('<article class="post-card'), 12)
             article = (output / "post-0/index.html").read_text()
-            self.assertEqual(article.count('<article class="post-card'), 2)
+            self.assertEqual(article.count('<article class="post-card'), 4)
+
+    def test_related_stories_follow_the_topic(self):
+        names = ["zip-archives", "tag-colors", "zip-passwords", "network-drives", "screenshots", "trash-recovery"]
+        posts = [self.post(slug=n, title=n.replace("-", " ").title(), category="Tips") for n in names]
+        related = self.blog.related_posts(posts[0], posts)
+        self.assertEqual(related[0]["slug"], "zip-passwords")
+        self.assertNotIn("zip-archives", [p["slug"] for p in related])
+        self.assertEqual(len(related), 4)
 
     def test_every_article_links_to_its_neighbours(self):
         posts = [self.post(slug=f"post-{i}") for i in range(3)]
