@@ -5,7 +5,7 @@
   "date": "2026-12-02",
   "category": "Finder tips",
   "art": "folders",
-  "intro": "If your Mac desktop is covered in Finder windows, tabs can keep several folder locations together in one window. The useful part is not just opening another tab. You can decide how folders open, gather windows you already have, move between locations with the keyboard, and separate a tab again when you need more room.",
+  "intro": "To open a new tab in Finder, choose File > New Tab, or hold Command and double-click a folder to open it in its own tab (or window, depending on your Finder settings). Control-Tab moves to the next tab, and Window > Merge All Windows gathers the Finder windows you already have open into one. Below is how to choose whether folders open in tabs or windows, move files from one tab to another, and bring back a missing tab bar.",
   "takeaways": [
     "Use File > New Tab or the Add (+) button in Finder to open another tab.",
     "Command-double-click a folder to open it in a new tab or window, depending on your Finder settings.",
@@ -102,5 +102,6 @@
       "url": "https://macex.app/blog/finder-column-view-mac/",
       "note": "Another Finder navigation layout, with its own strengths and settings."
     }
-  ]
+  ],
+  "updated": "2026-12-25"
 }

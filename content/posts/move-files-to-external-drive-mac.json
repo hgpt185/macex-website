@@ -1,13 +1,13 @@
 {
   "slug": "move-files-to-external-drive-mac",
-  "title": "How to Move Files to an External Hard Drive on Mac",
-  "description": "Finder copies files to an external hard drive instead of moving them. Use Command-drag to move them, check the drive format, and verify the transfer safely.",
+  "title": "How to Copy or Move Files to an External Hard Drive on Mac",
+  "description": "Copy files from a Mac to an external hard drive by dragging them in Finder, or hold Command to move them. Plus fixes when the drive won’t take files.",
   "date": "2026-11-30",
   "category": "File management",
-  "intro": "If you drag a file from your Mac to a USB drive and it appears in both places, Finder has copied it. When the source and destination are on different volumes, that can be expected. To move the item instead, hold Command while dragging it to the external drive. You can also use Finder’s keyboard move command after copying the selection.",
+  "intro": "To copy files from your Mac to an external hard drive, connect the drive, open it under Locations in the Finder sidebar, and drag the files onto it. Finder makes a copy and leaves the originals on your Mac. To move them instead, so they no longer take up space on the Mac, hold Command while you drag. The keyboard works too: Command-C, then Command-V in the drive’s folder to copy, or Option-Command-V to move.",
   "takeaways": [
-    "When dragging to another volume, hold Command to move the item instead of copying it.",
-    "For the keyboard method, press Command-C in the source folder, then Option-Command-V in the destination.",
+    "Dragging files to an external drive copies them. Hold Command while dragging to move them instead.",
+    "With the keyboard, press Command-C in the source folder, then Command-V on the drive to copy or Option-Command-V to move.",
     "Check the drive’s format and free space if your Mac can read it but cannot write to it.",
     "For important files, copy first, verify the external copy, and only then remove the originals."
   ],
@@ -109,5 +109,5 @@
       "note": "identify the largest folders before planning an external-drive transfer"
     }
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-25"
 }

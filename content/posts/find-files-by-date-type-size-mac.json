@@ -5,7 +5,7 @@
   "date": "2026-12-05",
   "category": "Mac file search",
   "art": "search",
-  "intro": "You remember that a document was a PDF, arrived a few weeks ago, or was larger than the attachment you expected. You do not remember its name. Finder can search using those details instead: combine file kind, dates and size into a set of filters, then save the search if you will need it again.",
+  "intro": "To find files by date, type or size on a Mac, open a Finder window, press Command-F and click the plus button below the search field. Choose Kind for the file type, Last modified date or Created date for when, or File Size for how big. Add more than one rule to narrow the list, then save the search if you will need it again. It works well when you remember that a file was a large PDF from a few weeks ago, but not what it was called.",
   "takeaways": [
     "Press Command-F in Finder, choose the search scope, and add criteria with the plus button.",
     "Use Kind to narrow the results to PDFs, images, folders or another file type.",
@@ -114,5 +114,5 @@
       "note": "copy a ready search for Spotlight or Terminal"
     }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-25"
 }
