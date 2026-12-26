@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [How to Show File Extensions on Mac (and Keep Them On)](https://macex.app/blog/show-file-extensions-mac/): Show file extensions on your Mac for every file with one Finder setting, or for one file in Get Info. Plus why some stay hidden and how to rename safely.
 - [Two Finder Windows Side by Side on Mac: 4 Ways](https://macex.app/blog/two-finder-windows-side-by-side-mac/): Open two Finder windows side by side on your Mac with window tiling, Split View or a two-pane file manager, then move or copy files between them safely.
 - [How to Select Multiple Files on Mac: Every Way](https://macex.app/blog/select-multiple-files-mac/): Select multiple files on a Mac with Command-click, Shift-click, a drag box or Command-A. Learn to deselect one file, pick across folders and fix selection.
 - [Quick Look on Mac: Preview Files Without Opening Them](https://macex.app/blog/quick-look-mac/): Quick Look on a Mac previews files without opening an app: press Space in Finder. Learn every shortcut, the toolbar tools and what to do when Space fails.

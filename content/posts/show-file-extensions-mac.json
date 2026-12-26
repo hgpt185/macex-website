@@ -1,0 +1,112 @@
+{
+  "slug": "show-file-extensions-mac",
+  "title": "How to Show File Extensions on Mac (and Keep Them On)",
+  "description": "Show file extensions on your Mac for every file with one Finder setting, or for one file in Get Info. Plus why some stay hidden and how to rename safely.",
+  "date": "2026-12-26",
+  "category": "Finder tips",
+  "art": "names",
+  "intro": "Two files called “Invoice” sit side by side in your Downloads folder, and you can't tell which one is the PDF and which is the Word file you were asked to edit. That's macOS hiding file extensions, the .pdf and .docx at the end of a name. To show them for every file, open Finder, choose Finder > Settings, click Advanced and turn on “Show all filename extensions”. It takes about ten seconds and it's the setting most Mac users wish had been on from day one. This guide was checked against Apple's current Mac User Guide on 26 December 2026.",
+  "takeaways": [
+    "Finder > Settings > Advanced > “Show all filename extensions” shows the extension of every file in Finder.",
+    "For one file only, press Command-I and use the “Hide extension” checkbox under Name & Extension.",
+    "With the Finder setting on, every extension shows, even on files that have “Hide extension” ticked.",
+    "Renaming the extension does not convert a file. To change a format, export it from an app.",
+    "Keep “Show warning before changing an extension” on, so a slip while renaming doesn't break a file."
+  ],
+  "sections": [
+    {
+      "heading": "Show extensions for every file",
+      "paragraphs": [
+        "This is the one to do. It changes Finder everywhere, so Desktop, Downloads, iCloud Drive and external drives all show full names like Invoice-final-v2.pdf.",
+        "1. Click an empty spot on the Desktop or open any Finder window, so Finder is the active app.",
+        "2. In the menu bar, choose Finder > Settings. You can also press Command-Comma. On older versions of macOS the same item is called Preferences.",
+        "3. Click Advanced at the top of the window.",
+        "4. Tick “Show all filename extensions”. Finder updates straight away, with no restart.",
+        "While you're in Advanced, check that “Show warning before changing an extension” is also ticked. It's on by default, and it's what stops a quick rename from turning report.pdf into report.txt without you noticing."
+      ]
+    },
+    {
+      "heading": "Show or hide the extension of one file",
+      "paragraphs": [
+        "Maybe you like a tidy Desktop but want one file to show what it is. Select the file and choose File > Get Info, or press Command-I.",
+        "Click the arrow next to Name & Extension to open that section, then untick “Hide extension” to show it, or tick it to hide it. Close the window and the name updates.",
+        "Here's the catch that confuses people. Apple's guide says that when “Show all filename extensions” is on, Finder shows every extension, including files with “Hide extension” ticked. So if the per-file checkbox seems to do nothing, the global setting is overriding it. That's expected, not a bug.",
+        "You may also see a “Hide extension” checkbox at the bottom of the Save dialog in some apps, such as TextEdit. Ticking it there sets the same per-file option as you save."
+      ]
+    },
+    {
+      "heading": "Which setting wins: a quick table",
+      "paragraphs": [
+        "Global setting on, file's “Hide extension” off: the extension shows.",
+        "Global setting on, file's “Hide extension” on: the extension still shows. The global setting wins.",
+        "Global setting off, file's “Hide extension” off: the extension shows for that file only.",
+        "Global setting off, file's “Hide extension” on: the extension is hidden.",
+        "In short, turn on the global setting and you never have to think about the per-file box again."
+      ]
+    },
+    {
+      "heading": "Why you'd want extensions visible",
+      "paragraphs": [
+        "macOS hides extensions because it doesn't need them in front of you. It still opens each file in the right app. You, on the other hand, often do need them.",
+        "Same name, different files is the big one. A Downloads folder with Contract, Contract and Contract is a lot friendlier as Contract.pdf, Contract.docx and Contract.zip.",
+        "They also help you spot a file that isn't what it pretends to be. A download named Invoice.pdf.app or Photo.jpg.zip is easy to catch once the real ending is on screen.",
+        "And they matter when you send files to people on Windows, upload to a website that only takes .png, or tell a colleague which version to open. Saying “the .numbers one, not the .xlsx” saves a round of emails."
+      ]
+    },
+    {
+      "heading": "Renaming an extension doesn't convert the file",
+      "paragraphs": [
+        "Once extensions are visible, it's tempting to click a name, change .heic to .jpg and call it done. Don't. Changing the letters only changes the label. The data inside stays HEIC, and some apps will refuse to open it or show an error.",
+        "Apple says the same thing in its guide: if you change an extension, you may not be able to open the file with the app that created it. To really change a format, open the file in an app and export or save it in the new format. Preview can export images as JPEG or PNG with File > Export, and TextEdit can save plain text as rich text.",
+        "If Finder asks whether you're sure you want to change the extension, click the Keep button (for example, Keep “.pdf”) unless you know exactly why you're changing it. If you already changed it by mistake, press Command-Z straight away, or rename it back."
+      ]
+    },
+    {
+      "heading": "Prefer Terminal? One command does the same thing",
+      "paragraphs": [
+        "If you set up Macs often, you can turn the global setting on from Terminal. Open Terminal from Applications > Utilities and run: defaults write NSGlobalDomain AppleShowAllExtensions -bool true",
+        "Then run killall Finder so Finder restarts and picks up the change. To go back, run the same command with false instead of true.",
+        "It changes exactly the same setting as the checkbox, so for one Mac the Finder Settings route is quicker and harder to mistype."
+      ]
+    },
+    {
+      "heading": "Work with file types faster in MacEx",
+      "paragraphs": [
+        "Seeing extensions solves half the problem. The other half is finding and handling files by type, and that's where MacEx, a Mac file manager built around a searchable library of your files, earns its place next to Finder.",
+        "Find files by type in plain words. Type “pdfs from last week” or “zips over 5 mb” into MacEx search. It turns words like pdfs, screenshots, videos or zips into a file type or extension filter, adds the date or size you asked for, and lists matches from every folder you've added. No Kind menus to build first.",
+        "Filter precisely when you need to. The filters cover kind, extension, minimum and maximum size, and separate date ranges for created, modified and added, so pulling every .docx out of a messy project folder takes a couple of clicks.",
+        "Rename without breaking anything. MacEx batch rename keeps every file's extension, so a template like Lisbon {n} turns twelve camera files into Lisbon 01.jpg to Lisbon 12.jpg with the .jpg intact. You see a preview of every old and new name, clashes are flagged before anything changes, and Command-Z puts the old names back.",
+        "Check what a file really is. Press Command-I for the Inspector, which shows size, dates, dimensions, duration, camera details and where the file came from, when that information exists. Press Space to preview it before opening anything.",
+        "MacEx is a one-time purchase of $9.99, with no subscription and no account. It runs on macOS 14 or later, on Apple silicon and Intel Macs. If you spend real time sorting downloads and project files, it's the upgrade I'd recommend after flipping the extensions setting on."
+      ]
+    },
+    {
+      "heading": "Still not seeing extensions?",
+      "paragraphs": [
+        "You changed the wrong window. The setting lives in Finder > Settings, not System Settings. Make sure Finder is the active app before you open the menu.",
+        "It's a folder. Folders have no extension, so there's nothing to show.",
+        "You're looking at an iPhone or iPad. The Files app has its own option: tap the View Options button and choose Show All Extensions."
+      ]
+    },
+    {
+      "heading": "Frequently asked questions",
+      "paragraphs": [
+        "Is it safe to show file extensions on a Mac? Yes. It only changes how names are displayed. Files, apps and default apps all keep working as before.",
+        "Does showing extensions slow Finder down? No. It's a display setting with no noticeable cost.",
+        "How do I hide extensions again? Go back to Finder > Settings > Advanced and untick “Show all filename extensions”. Files then follow their own “Hide extension” setting.",
+        "Can I see the file type without the extension? Yes. In List view (Command-2), the Kind column names the type, such as PDF document or Microsoft Word document."
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "Show or hide filename extensions on Mac (Apple)", "url": "https://support.apple.com/guide/mac-help/mchlp2304/mac" },
+    { "title": "Change Advanced settings in the Finder on Mac (Apple)", "url": "https://support.apple.com/guide/mac-help/mchlp2803/mac" },
+    { "title": "Mac keyboard shortcuts (Apple)", "url": "https://support.apple.com/102650" },
+    { "title": "MacEx documentation", "url": "https://macex.app/docs/" },
+    { "title": "Everything MacEx can do", "url": "https://macex.app/features/" }
+  ],
+  "related_pages": [
+    { "title": "File search in MacEx", "url": "https://macex.app/features/file-search/", "note": "Plain-language search that turns words like pdfs or zips into type filters." },
+    { "title": "File management in MacEx", "url": "https://macex.app/features/file-management/", "note": "Batch rename that always keeps extensions, with preview and undo." }
+  ]
+}
