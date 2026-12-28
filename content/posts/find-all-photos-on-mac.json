@@ -1,0 +1,136 @@
+{
+  "slug": "find-all-photos-on-mac",
+  "title": "How to Find All Photos on Your Mac, Not Just in Photos",
+  "description": "Find all photos on your Mac, including pictures outside Photos: Finder Kind searches, Spotlight kind:images, Smart Folders and a one-click Images view.",
+  "date": "2026-12-28",
+  "category": "Mac file search",
+  "art": "search",
+  "intro": "The Photos app only shows pictures you imported into it. The screenshot on your Desktop, the JPEGs a friend sent, the PNGs in Downloads and the HEIC files you AirDropped last summer are all ordinary files in folders, and Photos has no idea they exist. To see every picture on your Mac at once, run a Finder search for Kind is Image across This Mac, add a size rule so icons stay out, and save it as a Smart Folder. That takes about two minutes. If you want the same thing without building a search, MacEx shows every image from your main folders in one Images view. Steps checked against Apple's Mac User Guide and Photos User Guide on 28 December 2026.",
+  "takeaways": [
+    "Photos shows its own library. Pictures saved in Finder folders are a separate pile that you find with a Finder search.",
+    "In Finder, press Command-F, choose This Mac, then set the rule to Kind is Image.",
+    "Add a rule for File Size is greater than 100 KB, or the results fill up with app icons and web thumbnails.",
+    "Click Save to keep the search as a Smart Folder in the sidebar. It updates itself as new pictures arrive.",
+    "For a quick look, type kind:images into Spotlight.",
+    "MacEx gathers images from Desktop, Documents, Downloads, Pictures and up to eight extra folders into one Images view."
+  ],
+  "sections": [
+    {
+      "heading": "Two places your photos live",
+      "paragraphs": [
+        "Most people have pictures in two very different places, and knowing which one you're dealing with saves a lot of confused clicking.",
+        "The first is the Photos library. It's a single package called Photos Library.photoslibrary inside your Pictures folder, and you're meant to browse it in the Photos app, not poke around inside it in Finder. If you use iCloud Photos, this is also where your iPhone pictures end up.",
+        "The second is everything else: image files sitting in normal folders. Screenshot 2026-12-14 at 09.12.03.png on the Desktop, IMG_4021.HEIC in Downloads, logo-final-v3.png in a project folder, a folder of scans in Documents. These never went through Photos, so Photos won't show them.",
+        "If you're hunting for a specific holiday picture taken on your iPhone, start in Photos. If you're looking for something that was saved, downloaded, exported or screenshotted, start in Finder."
+      ]
+    },
+    {
+      "heading": "Every photo in the Photos app",
+      "paragraphs": [
+        "Open Photos and click Library in the sidebar. That's the whole library in date order, newest at the bottom.",
+        "Photos also sorts pictures by type for you. Look in the sidebar under Media Types for collections such as Screenshots, Portrait, Panoramas and RAW. If you can't see them, hold the pointer over Media Types and click the small arrow to expand it. Apple notes that a collection only appears when your library actually has that kind of item, so a missing Bursts entry just means you have no bursts."
+      ]
+    },
+    {
+      "heading": "Every image file on your Mac with a Finder search",
+      "paragraphs": [
+        "This is the method I'd pick for a full sweep, because it covers every folder Spotlight indexes and you can save it.",
+        "1. Open a Finder window and press Command-F. A search bar appears with a row of criteria under it.",
+        "2. Next to Search, click This Mac so the search isn't limited to the folder you happened to be in.",
+        "3. In the first pop-up menu choose Kind, and in the second choose Image. Finder now lists every picture it knows about: JPEG, PNG, HEIC, GIF, TIFF, RAW and more.",
+        "4. Click the Add (+) button at the right of the criteria row. Set the new rule to File Size, is greater than, 100 KB. Without this, you'll scroll past thousands of tiny icons and cached thumbnails that apps keep for themselves.",
+        "5. Press Command-2 for List view and click the Date Modified or Size column header to sort. Press Command-1 instead if you'd rather see thumbnails.",
+        "If you only care about one format, choose Other in the second Kind menu and pick it, or type the extension into the search field. Searching for .heic is a quick way to find iPhone photos that were AirDropped or copied over instead of imported."
+      ]
+    },
+    {
+      "heading": "Save it as a Smart Folder so you never rebuild it",
+      "paragraphs": [
+        "Once the results look right, click Save under the search field. Give it a name like All my pictures and keep Add To Sidebar ticked.",
+        "That's a Smart Folder. It isn't a real folder and nothing gets moved or copied into it. It's a saved search that runs again every time you click it, so tomorrow's screenshots show up without you doing anything.",
+        "One handy tweak: hold Option and click the More (…) button that appears in place of Add. You can then build rules with None, which lets you exclude things. A rule like None of the following, Name contains Screenshot, gives you a view of real photos without the screenshot clutter."
+      ]
+    },
+    {
+      "heading": "The 10-second version in Spotlight",
+      "paragraphs": [
+        "Press Command-Space and type kind:images, followed by a word if you have one, such as kind:images invoice. Apple's guide lists kind:images as the keyword for pictures.",
+        "Spotlight shows only a short list of top hits, so it's best when you're after one particular picture. For anything bigger, choose the option to show results in Finder, or go back to the Command-F search above."
+      ]
+    },
+    {
+      "heading": "Why some pictures still don't show up",
+      "paragraphs": [
+        "Spotlight skips folders you've excluded. Open System Settings, click Spotlight (Siri & Spotlight on macOS Sonoma), and check the Search Privacy list (Spotlight Privacy on Sonoma) for a folder or drive you added and forgot about.",
+        "Pictures inside zip files don't count. A zip of 200 wedding photos is one Archive file to Finder until you unzip it.",
+        "iCloud Drive files that are online only can appear in results without being on your Mac. Double-click one and it downloads first.",
+        "Your size rule might be too strict. Small PNGs, such as cropped screenshots, can be under 100 KB. Lower the rule to 20 KB if something is missing."
+      ]
+    },
+    {
+      "heading": "Find all your photos in one click with MacEx",
+      "paragraphs": [
+        "The Finder search works, but it's a search you have to build, and it shows everything Spotlight knows about, including images buried in places you never chose. MacEx takes a calmer approach. It's a Mac file manager built around a library of your own files, and it sorts them into Images, Videos, Music, Documents, Archives and Apps automatically.",
+        "1. Open MacEx and allow access to the folders you want when macOS asks. MacEx looks in Desktop, Documents, Downloads, Pictures, Music and Movies.",
+        "2. Click Add Folder in the sidebar for anywhere else you keep pictures, such as a folder on an external drive. You can add up to eight.",
+        "3. Click Images on the Home page. Every picture from those folders is in one grid, and nothing has moved. Press Command-Plus to make the thumbnails bigger.",
+        "4. Press Space to preview a picture, then the arrow keys to flip through the rest without opening Preview.",
+        "5. Narrow it down by typing what you remember. Press Command-F and try something like images from my iphone in august or screenshots from last week. MacEx turns the words into filters you can see and edit, using the camera and date details saved inside each file.",
+        "From there you can do the jobs that usually come next. Press Shift-Command-D to find exact duplicate pictures, or use Similar photos to pick the best shot from a burst. Rename a whole trip from IMG_4021.jpg to Lisbon 01.jpg with batch rename, and press Command-Z if you change your mind.",
+        "A few honest limits: the library holds up to 20,000 files, search uses fixed rules rather than recognizing what's in a photo, and the Photos app is still the place to browse your Photos library. For all the picture files scattered around your folders, though, MacEx is the quickest way to see them together.",
+        "MacEx runs on macOS 14 or later, on Apple silicon and Intel Macs. It's a one-time purchase with no subscription or account: $9.99 at the launch price until 31 December 2026, then $19.99."
+      ]
+    },
+    {
+      "heading": "Which method should you use?",
+      "paragraphs": [
+        "Browsing iPhone photos and memories: the Photos app, Library view.",
+        "Every image file anywhere, once: Finder search with Kind is Image and a size rule.",
+        "A view that stays up to date: save that search as a Smart Folder.",
+        "One picture you half remember: Spotlight with kind:images.",
+        "All the pictures in your own folders, ready to preview, de-duplicate and rename: MacEx."
+      ]
+    },
+    {
+      "heading": "Questions people ask",
+      "paragraphs": [
+        "Does a Smart Folder use extra disk space? No. It only stores the search rules, not copies of the pictures.",
+        "Can I move all the photos into one folder? You can select all the results and drag them, but think twice. Pictures inside app folders belong to those apps, and moving them can break things. Move only files from your own folders, such as Desktop and Downloads.",
+        "Where are my iPhone photos on my Mac? If you use iCloud Photos or imported them with the Photos app, they're in the Photos library and you view them in Photos. If you AirDropped them, they're usually in Downloads."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Narrow your search results in Finder on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/narrow-search-results-in-finder-mh15155/mac"
+    },
+    {
+      "title": "Narrow your search results in Spotlight on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/narrow-search-results-in-spotlight-mchl4d69efd3/mac"
+    },
+    {
+      "title": "Find screenshots, Live Photos, and more by media type in Photos on Mac (Apple)",
+      "url": "https://support.apple.com/guide/photos/pht76fbca67a/mac"
+    },
+    {
+      "title": "If you can't find a file on Mac (Apple)",
+      "url": "https://support.apple.com/guide/mac-help/mchlp2305/mac"
+    },
+    {
+      "title": "MacEx documentation: Your library and search",
+      "url": "https://macex.app/docs/"
+    },
+    {
+      "title": "Everything MacEx can do",
+      "url": "https://macex.app/features/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File search in MacEx",
+      "url": "https://macex.app/features/file-search/",
+      "note": "Find pictures by type, date, size, camera or the words inside them, from a plain description."
+    }
+  ]
+}
