@@ -87,6 +87,25 @@ class BlogTests(unittest.TestCase):
             self.assertIn('src="/blog/assets/large-files-illustration.svg"', page)
             self.assertIn('href="https://macex.app/features/storage-management/"', page)
 
+    def test_stats_show_their_source_and_publish_a_csv(self):
+        stat = dict(figure="44%", text="of folders share a <name>", source="A study", date="2019",
+                    sample="348 people", url="https://example.com/study")
+        section = dict(heading="How many are duplicates?", paragraphs=["About half."], stats=[stat])
+        post = self.post(sections=[section])
+        self.blog.validate_post(post)
+        for bad in (dict(url="http://example.com/study"), dict(sample=""), dict(figure=None)):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                self.blog.validate_post(self.post(sections=[dict(section, stats=[dict(stat, **bad)])]))
+        with tempfile.TemporaryDirectory() as temp:
+            output = Path(temp)
+            self.blog.build([post, self.post(slug="plain")], output)
+            page = (output / post["slug"] / "index.html").read_text()
+            self.assertIn("of folders share a &lt;name&gt;", page)
+            self.assertIn('href="https://example.com/study"', page)
+            self.assertIn(f'href="/blog/assets/{post["slug"]}.csv"', page)
+            self.assertIn("44%,of folders share a <name>,A study", (output / f'assets/{post["slug"]}.csv').read_text())
+            self.assertFalse((output / "assets/plain.csv").exists())
+
     def test_drafts_are_excluded_and_duplicate_slugs_fail(self):
         with tempfile.TemporaryDirectory() as temp:
             source = Path(temp)

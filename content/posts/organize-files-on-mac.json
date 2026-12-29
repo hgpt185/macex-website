@@ -138,6 +138,11 @@
       "title": "Clean up your Downloads folder",
       "url": "https://macex.app/guides/clean-up-downloads-folder-mac/",
       "note": "Sort it in one click and undo it with Command-Z."
+    },
+    {
+      "title": "File management statistics",
+      "url": "https://macex.app/blog/file-management-statistics/",
+      "note": "How many files people keep, and how many are duplicates."
     }
   ]
 }

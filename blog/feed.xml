@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://macex.app/blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>File Management Statistics, Checked at the Source</title>
+      <link>https://macex.app/blog/file-management-statistics/</link>
+      <guid>https://macex.app/blog/file-management-statistics/</guid>
+      <description>File management statistics worth quoting: how many files people keep, how many are duplicates, how Mac users differ, who backs up, and what apps really cost.</description>
+      <category>File organization</category>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Downloads Folder Missing on Mac? How to Get It Back</title>
       <link>https://macex.app/blog/downloads-folder-missing-mac/</link>
       <guid>https://macex.app/blog/downloads-folder-missing-mac/</guid>

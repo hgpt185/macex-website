@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate the committed, buildless blog with Python's standard library only."""
 import argparse
+import csv
 from datetime import date, datetime, timezone
 from zoneinfo import ZoneInfo
 from email.utils import format_datetime
@@ -20,6 +21,9 @@ RESERVED = {"assets", "index", "404", "robots", "sitemap", "feed", "llms", "page
 
 
 TITLE_SUFFIX = " — MacEx Journal"
+
+# One sourced number: the figure, what it measures, who measured it, when, on whom, and where to read it.
+STAT_FIELDS = ("figure", "text", "source", "date", "sample", "url")
 
 
 def document_title(title):
@@ -53,6 +57,11 @@ def validate_post(post):
             raise ValueError("Section paragraphs are required")
         if not all(isinstance(x, str) and x.strip() for x in section["paragraphs"]):
             raise ValueError("Paragraphs must be nonempty strings")
+        for stat in section.get("stats", []):
+            if not isinstance(stat, dict) or not all(isinstance(stat.get(k), str) and stat[k].strip() for k in STAT_FIELDS):
+                raise ValueError("Every stat needs " + ", ".join(STAT_FIELDS))
+            if urlparse(stat["url"]).scheme != "https" or not urlparse(stat["url"]).hostname:
+                raise ValueError("Every stat needs an HTTPS source URL")
     if not isinstance(post.get("sources"), list) or not post["sources"]:
         raise ValueError("At least one source is required")
     for source in post["sources"]:
@@ -102,8 +111,33 @@ def human_date(value):
 
 
 def reading_time(post):
-    text = post["intro"] + " ".join(" ".join(s["paragraphs"]) for s in post["sections"])
+    text = post["intro"] + " ".join(" ".join(s["paragraphs"] + [f'{x["figure"]} {x["text"]}' for x in s.get("stats", [])]) for s in post["sections"])
     return max(1, (len(text.split()) + 199) // 200)
+
+
+def section_html(section, number):
+    html = f'<section id="section-{number}"><h2>{escape(section["heading"])}</h2>'
+    html += ''.join(f'<p>{escape(p)}</p>' for p in section["paragraphs"])
+    if section.get("stats"):
+        html += '<ul class="stats">' + ''.join(
+            f'<li><b>{escape(s["figure"])}</b><span>{escape(s["text"])}'
+            f'<small><a href="{escape(s["url"])}">{escape(s["source"])}</a> · {escape(s["date"])} · {escape(s["sample"])}</small></span></li>'
+            for s in section["stats"]) + '</ul>'
+    return html + '</section>'
+
+
+def has_stats(post):
+    return any(s.get("stats") for s in post["sections"])
+
+
+def write_stats_csv(post, output):
+    """Every number in a statistics post, so writers can reuse the data."""
+    with (output / f'assets/{post["slug"]}.csv').open("w", newline="", encoding="utf-8") as file:
+        rows = csv.writer(file, lineterminator="\n")
+        rows.writerow(("chapter", "number", "what_it_measures", "who_measured_it", "date", "sample", "origin_url"))
+        for section in post["sections"]:
+            for s in section.get("stats", []):
+                rows.writerow((section["heading"], s["figure"], s["text"], s["source"], s["date"], s["sample"], s["url"]))
 
 
 def card(post, featured=False):
@@ -190,12 +224,17 @@ def build(posts, output):
     for index, post in enumerate(posts):
         url = BASE + "/" + post["slug"] + "/"
         toc = ''.join(f'<li><a href="#section-{i}">{escape(s["heading"])}</a></li>' for i, s in enumerate(post["sections"], 1))
-        blocks = [f'<section id="section-{i}"><h2>{escape(s["heading"])}</h2>' + ''.join(f'<p>{escape(p)}</p>' for p in s["paragraphs"]) + '</section>' for i, s in enumerate(post["sections"], 1)]
+        blocks = [section_html(s, i) for i, s in enumerate(post["sections"], 1)]
         # One short offer in the middle of the article, where a reader who stops early still sees the price.
         blocks.insert((len(blocks) + 1) // 2, f'<aside class="inline-cta" aria-label="MacEx for Mac"><p><b>MacEx finds files from a description</b>, such as “pdfs from last week over 5 mb”. {offer()[0]} once, macOS 14 or later.</p>{buy_button("inline", small=True)}</aside>')
         body = ''.join(blocks)
         takeaways = ''.join(f'<li>{escape(t)}</li>' for t in post["takeaways"])
         sources = ''.join(f'<li><a href="{escape(s["url"])}">{escape(s["title"])}</a></li>' for s in post["sources"])
+        data_html = ""
+        if has_stats(post):
+            write_stats_csv(post, output)
+            data_html = (f'<p class="dataset"><b>Using a number?</b> You’re free to quote any of them with a link to this page. '
+                         f'<a href="/assets/{escape(post["slug"])}.csv" download>Download them all as a CSV</a>.</p>')
         image_html = ""
         if "image" in post:
             image = post["image"]
@@ -223,7 +262,7 @@ def build(posts, output):
           <p class="eyebrow">{escape(post['category'])}</p><h1>{escape(post['title'])}</h1><p class="article-deck">{escape(post['description'])}</p>
           <p class="byline">By MacEx <span>·</span> <time datetime="{post['date']}">{human_date(post['date'])}</time><span>·</span>{reading_time(post)} min read</p></header>
           <div class="article-layout"><aside class="toc"><p>IN THIS ARTICLE</p><ol>{toc}<li><a href="#sources">Further reading</a></li></ol></aside>
-          <div class="prose"><p class="lead">{escape(post['intro'])}</p>{image_html}<div class="takeaways"><h2>The quick take</h2><ul>{takeaways}</ul></div>{body}<section id="sources"><h2>Further reading</h2><ul>{sources}</ul></section>{pages_html}
+          <div class="prose"><p class="lead">{escape(post['intro'])}</p>{image_html}<div class="takeaways"><h2>The quick take</h2><ul>{takeaways}</ul></div>{data_html}{body}<section id="sources"><h2>Further reading</h2><ul>{sources}</ul></section>{pages_html}
           <div class="article-cta"><h2>Find your files in plain words.</h2><p>MacEx is a native file manager for your Mac. {offer()[0]} once, with no subscription and no account.</p><div class="cta-row">{buy_button("end")}<a class="text-link" href="https://macex.app/#mac-stage">Try the live demo</a></div></div></div></div></article>
           {post_nav}
           <section class="stories wrap" aria-labelledby="related-title"><div class="section-label"><h2 id="related-title">Keep exploring</h2><a href="/">All stories ↗</a></div><div class="post-grid related">{related}</div></section>'''

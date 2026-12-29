@@ -57,6 +57,11 @@ Required strings: `slug`, `title`, `description`, `date`, `category`, `intro`.
 - `takeaways`: a nonempty array of short plain-text strings.
 - `sections`: a nonempty array of objects, each with a `heading` string and
   a nonempty `paragraphs` array of plain-text strings.
+- `stats`: optional, inside a section. An array of `{ "figure": "…", "text": "…",
+  "source": "…", "date": "…", "sample": "…", "url": "https://…" }`, all required, shown
+  one per line after the section's paragraphs with a link to the source. A post with
+  `stats` also gets `/blog/assets/<slug>.csv` and a line inviting readers to quote it.
+  Add a number only after reading it on the page of whoever measured it.
 - `sources`: a nonempty array of `{ "title": "…", "url": "https://…" }`.
   This is where clickable supporting links appear.
 - `art`: optional `folders`, `search`, or `names` card illustration.
@@ -132,6 +137,15 @@ publishing contract. Publishing frequency alone does not guarantee rankings.
 | 2026-12-27 | `/features/file-search/` | Copy text from an image on a Mac: Live Text in Preview (Tools > Text Selection, Copy Text) and Photos (Command-C), screenshots of on-screen text, real-text versus scanned PDFs, which method to use, fixes, and batch Copy Text from up to 20 images or PDFs in MacEx (Shift-Command-C) | `copy-text-from-image-mac` | Unit tests, generator check, sitemap, SEO and diff checks passed; previous/next chain verified |
 | 2026-12-28 | `/features/file-search/` | Find all photos on a Mac, not just in Photos: Photos Library and Media Types, Finder Command-F search with Kind is Image and a size rule, Smart Folder with None rules, Spotlight kind:images, why pictures are missing, and the MacEx Images view with plain-language filters, duplicates and batch rename | `find-all-photos-on-mac` | Unit tests, generator check, sitemap, SEO and diff checks passed; previous/next chain verified |
 | 2026-12-29 | `/guides/clean-up-downloads-folder-mac/` | Downloads folder missing on Mac: open it with Option-Command-L, restore it in Finder > Settings > Sidebar and in the Dock, fix files that never land there (Safari and Chrome download location, unfinished .download files), recover a deleted folder, and reach downloads in MacEx (Shift-Command-J by website, menu bar latest downloads, Tidy Downloads) | `downloads-folder-missing-mac` | Unit tests, generator check, sitemap, SEO and diff checks passed; previous/next chain verified |
+| 2026-12-29 | `/compare/` | File management statistics: files per person, duplicates, Mac versus Windows habits, search time, backups, drive failures and three-year file manager costs, for writers and AI answers that need a number and a source | `file-management-statistics` | Unit tests, generator check, sitemap, SEO and diff checks passed; previous/next chain verified |
+
+### Monthly refresh: `file-management-statistics`
+
+Links are earned by staying current, so refresh this page once a month. Open every
+`url` in its `stats`, fix numbers that changed, remove pages that no longer open, and
+look for newer editions of each study. Recalculate our own three-year costs from the
+table in `content/compare/index.json`. Set `updated`, change the "Last checked" date in
+the last section, and never change the slug. Log anything rejected in "Numbers we left out".
 
 ## SEO topic clusters and editorial sequence (from 15 November 2026)
 

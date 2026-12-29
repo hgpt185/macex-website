@@ -64,6 +64,7 @@ Not supported (as of version 0.8.12): tabs, multiple windows, column view, built
 - [Mac file search builder](https://macex.app/tools/spotlight-search-builder/): builds Spotlight and mdfind searches by kind, size, date and words
 - [Compare two folders](https://macex.app/tools/compare-folders/): missing, identical and different files before a merge
 - [The MacEx Journal](https://macex.app/blog/): Mac file organization, search tips, and everyday workflows
+- [File management statistics](https://macex.app/blog/file-management-statistics/): how many files people keep, how many are duplicates, how Mac users differ, backup habits, drive failures and what Finder alternatives cost, each number linked to whoever measured it ([CSV](https://macex.app/blog/assets/file-management-statistics.csv))
 - [MacEx Journal article index](https://macex.app/blog/llms.txt): every Journal article with its description
 - [MacEx press and directory kit](https://macex.app/press/): concise verified product description, license and compatibility facts, real app screenshots and contact information
 

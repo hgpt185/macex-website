@@ -1,0 +1,295 @@
+{
+  "slug": "file-management-statistics",
+  "title": "File Management Statistics, Checked at the Source",
+  "description": "File management statistics worth quoting: how many files people keep, how many are duplicates, how Mac users differ, who backs up, and what apps really cost.",
+  "date": "2026-12-29",
+  "category": "File organization",
+  "art": "folders",
+  "intro": "A typical person keeps tens of thousands of files, a quarter or more of them look like duplicates, and only about one in five people back up consistently. This page gathers the numbers worth quoting about how people keep, find and lose their files. Every one was read on the page of whoever measured it, and every one links there.",
+  "takeaways": [
+    "Mac users keep about 106,000 files on average, more than twice as many as Windows users (CHI 2020).",
+    "Mac users also make four to five times as many folders as Windows users: about 19,000 against 4,000 (CHI 2020).",
+    "Between 23% and 34% of files typically share a name with another file in the same collection (ASIS&T 2019).",
+    "Knowledge workers spend about 3.2 hours a week searching for information (Slite, 2026).",
+    "Only 22% of people consistently back up important data (National Cybersecurity Alliance and CybSafe, 2026).",
+    "Keeping a paid Finder alternative up to date for three years costs $54.90 in the middle of the range (MacEx, 2026)."
+  ],
+  "sections": [
+    {
+      "heading": "What does it cost to keep a Mac file manager up to date?",
+      "paragraphs": [
+        "These are our own numbers. We worked out what it costs to stay on the current version for three years, from each developer’s store page and licence terms. We make MacEx, so we left it out of the figures below; the full table on our comparison page includes it."
+      ],
+      "stats": [
+        {
+          "figure": "$54.90",
+          "text": "is the median cost of keeping a paid Finder alternative current for three years. The five are Bloom, Commander One PRO, ForkLift, QSpace Pro and Path Finder.",
+          "source": "MacEx comparison data",
+          "date": "November 20, 2026",
+          "sample": "Five paid Finder alternatives priced in dollars",
+          "url": "https://macex.app/compare/#data"
+        },
+        {
+          "figure": "$16 to $88.90",
+          "text": "is the range over the same three years, from Bloom at the low end to Path Finder at the high end.",
+          "source": "MacEx comparison data",
+          "date": "November 20, 2026",
+          "sample": "Five paid Finder alternatives priced in dollars",
+          "url": "https://macex.app/compare/#data"
+        },
+        {
+          "figure": "2.8 times",
+          "text": "the sticker price is what ForkLift costs over three years: $54.90, against $19.95 today, because each licence includes a limited period of updates.",
+          "source": "MacEx comparison data",
+          "date": "November 20, 2026",
+          "sample": "ForkLift list prices",
+          "url": "https://macex.app/compare/#data"
+        }
+      ]
+    },
+    {
+      "heading": "How many files does a person keep?",
+      "paragraphs": [
+        "More than researchers expected. The largest study we found scanned the folders people said they manage themselves, and skipped hidden files and system folders. It’s a few years old, so today’s collections may well be bigger."
+      ],
+      "stats": [
+        {
+          "figure": "30,000 to 190,000",
+          "text": "files is the typical size of one person’s collection.",
+          "source": "Dinneen, Julien & Frissen, CHI 2019",
+          "date": "Collected 2016 to 2018",
+          "sample": "348 people",
+          "url": "https://doi.org/10.1145/3290605.3300557"
+        },
+        {
+          "figure": "49 million",
+          "text": "files in 7.9 million folders turned up across just 348 people.",
+          "source": "Dinneen, Julien & Frissen, CHI 2019",
+          "date": "Collected 2016 to 2018",
+          "sample": "348 people",
+          "url": "https://doi.org/10.1145/3290605.3300557"
+        },
+        {
+          "figure": "22% to 29%",
+          "text": "of the files in a typical personal collection are images. Text documents make up only 3% to 5%.",
+          "source": "Dinneen & Julien, ASIS&T 2019",
+          "date": "Collected 2016 to 2018",
+          "sample": "39 collections kept mainly for personal use",
+          "url": "https://arxiv.org/abs/2402.06421"
+        }
+      ]
+    },
+    {
+      "heading": "Do Mac users organize files differently?",
+      "paragraphs": [
+        "Yes. In the same group of people, Mac users kept more files, split them into far more folders, and left fewer lying around loose. These figures are averages."
+      ],
+      "stats": [
+        {
+          "figure": "106,000",
+          "text": "files in a Mac user’s collection, against 45,000 on Windows and 61,000 on Linux.",
+          "source": "Dinneen & Frissen, CHI 2020",
+          "date": "Collected 2016 to 2018",
+          "sample": "348 people: 169 on Macs, 135 on Windows, 44 on Linux",
+          "url": "https://arxiv.org/abs/2109.15272"
+        },
+        {
+          "figure": "19,000",
+          "text": "folders on a Mac, against 4,000 on Windows and 6,000 on Linux.",
+          "source": "Dinneen & Frissen, CHI 2020",
+          "date": "Collected 2016 to 2018",
+          "sample": "348 people: 169 on Macs, 135 on Windows, 44 on Linux",
+          "url": "https://arxiv.org/abs/2109.15272"
+        },
+        {
+          "figure": "6",
+          "text": "files in each folder on a Mac, against 9 on Windows and 11 on Linux.",
+          "source": "Dinneen & Frissen, CHI 2020",
+          "date": "Collected 2016 to 2018",
+          "sample": "348 people: 169 on Macs, 135 on Windows, 44 on Linux",
+          "url": "https://arxiv.org/abs/2109.15272"
+        },
+        {
+          "figure": "17",
+          "text": "levels of folders inside folders on a Mac, against 14 on Windows and Linux.",
+          "source": "Dinneen & Frissen, CHI 2020",
+          "date": "Collected 2016 to 2018",
+          "sample": "348 people: 169 on Macs, 135 on Windows, 44 on Linux",
+          "url": "https://arxiv.org/abs/2109.15272"
+        },
+        {
+          "figure": "3",
+          "text": "files left outside any folder on a Mac, against about 8 on Windows and 6 on Linux.",
+          "source": "Dinneen & Frissen, CHI 2020",
+          "date": "Collected 2016 to 2018",
+          "sample": "348 people: 169 on Macs, 135 on Windows, 44 on Linux",
+          "url": "https://arxiv.org/abs/2109.15272"
+        }
+      ]
+    },
+    {
+      "heading": "How many of our files are duplicates?",
+      "paragraphs": [
+        "Roughly a quarter to a third look like copies. The researchers compared names, not contents, so some of these are different files that happen to share a name, and copies that were renamed are missed. To find true copies, you need a tool that compares the files themselves."
+      ],
+      "stats": [
+        {
+          "figure": "23% to 34%",
+          "text": "of files typically share a name with another file in the same collection.",
+          "source": "Dinneen & Julien, ASIS&T 2019",
+          "date": "Collected 2016 to 2018",
+          "sample": "348 people",
+          "url": "https://arxiv.org/abs/2402.06421"
+        },
+        {
+          "figure": "44%",
+          "text": "of folders, on average, share a name with another folder.",
+          "source": "Dinneen & Julien, ASIS&T 2019",
+          "date": "Collected 2016 to 2018",
+          "sample": "348 people",
+          "url": "https://arxiv.org/abs/2402.06421"
+        },
+        {
+          "figure": "20% to 26%",
+          "text": "of files in personal collections look like duplicates.",
+          "source": "Dinneen & Julien, ASIS&T 2019",
+          "date": "Collected 2016 to 2018",
+          "sample": "39 collections kept mainly for personal use",
+          "url": "https://arxiv.org/abs/2402.06421"
+        },
+        {
+          "figure": "40% to 48%",
+          "text": "of files look like duplicates in the collections of people who work in IT.",
+          "source": "Dinneen & Julien, ASIS&T 2019",
+          "date": "Collected 2016 to 2018",
+          "sample": "25 IT workers’ collections",
+          "url": "https://arxiv.org/abs/2402.06421"
+        }
+      ]
+    },
+    {
+      "heading": "How long do people spend looking for files?",
+      "paragraphs": [
+        "Good recent data is scarce. The best new figure we could confirm comes from a small survey by Slite, which sells search software, and it covers all work information, not only files. The famous numbers on this topic are in the list we left out, further down."
+      ],
+      "stats": [
+        {
+          "figure": "3.2 hours",
+          "text": "a week is how long the average knowledge worker spends searching for information.",
+          "source": "Slite Enterprise Search Survey",
+          "date": "January 2026",
+          "sample": "Just over 100 knowledge workers",
+          "url": "https://slite.com/learn/enterprise-search-survey-findings"
+        }
+      ]
+    },
+    {
+      "heading": "How many people back up their files?",
+      "paragraphs": [
+        "Fewer than one in four do it consistently, and the report says the share dropped to that level by the end of the study."
+      ],
+      "stats": [
+        {
+          "figure": "22%",
+          "text": "of people consistently backed up their important data by the end of a five-year study.",
+          "source": "National Cybersecurity Alliance and CybSafe",
+          "date": "2021 to 2025",
+          "sample": "25,000+ adults in several countries over five years",
+          "url": "https://www.staysafeonline.org/press/cybercrime-victimization-climbs-to-record-high-44-over-five-year-period"
+        }
+      ]
+    },
+    {
+      "heading": "How often do hard drives fail?",
+      "paragraphs": [
+        "Backblaze publishes failure data for the drives in its own data centers every quarter. Those drives run all day in controlled rooms, so treat the rate as a guide, not a forecast for the drive on your desk."
+      ],
+      "stats": [
+        {
+          "figure": "1.73%",
+          "text": "of drives would fail in a year at the pace seen in the second quarter of 2026.",
+          "source": "Backblaze Drive Stats",
+          "date": "Q2 2026",
+          "sample": "354,415 hard drives in Backblaze data centers",
+          "url": "https://www.backblaze.com/blog/backblaze-drive-stats-for-q2-2026/"
+        },
+        {
+          "figure": "1,498",
+          "text": "drives failed in that quarter.",
+          "source": "Backblaze Drive Stats",
+          "date": "Q2 2026",
+          "sample": "354,415 hard drives in Backblaze data centers",
+          "url": "https://www.backblaze.com/blog/backblaze-drive-stats-for-q2-2026/"
+        },
+        {
+          "figure": "1.41%",
+          "text": "a year is the failure rate across the whole life of the drives still running.",
+          "source": "Backblaze Drive Stats",
+          "date": "Lifetime figures to Q2 2026",
+          "sample": "353,041 hard drives",
+          "url": "https://www.backblaze.com/blog/backblaze-drive-stats-for-q2-2026/"
+        }
+      ]
+    },
+    {
+      "heading": "Numbers we left out, and why",
+      "paragraphs": [
+        "“Employees spend 1.8 hours a day searching for information.” This McKinsey figure dates from 2012 and covers gathering information of every kind, not finding files.",
+        "“Knowledge workers spend 2.5 hours a day searching.” It’s credited to IDC, but we only found it repeated by others, without a link to the original.",
+        "“48% of employees struggle to find documents.” It’s credited to a 2023 Adobe survey. We found many articles quoting it, but not Adobe’s own page.",
+        "“21% of people have never made a backup.” World Backup Day’s own statistics page says it can’t identify the study behind this one.",
+        "“Only 10% of workplace searches work first time.” In the same survey, the published answers add up to 107%, so we can’t tell which figure is right."
+      ]
+    },
+    {
+      "heading": "How we checked these numbers",
+      "paragraphs": [
+        "We read each number on the page or in the paper of the people who measured it, and noted what was counted, when, and for how many people. Anything we couldn’t confirm that way was left out. Last checked on December 29, 2026.",
+        "Know a newer study, or see a mistake? Tell us at the contact address on macex.app/press and we’ll fix it."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Scale and Structure of Personal File Collections (CHI 2019)",
+      "url": "https://doi.org/10.1145/3290605.3300557"
+    },
+    {
+      "title": "Mac Users Do It Differently: Operating Systems and File Management (CHI 2020)",
+      "url": "https://arxiv.org/abs/2109.15272"
+    },
+    {
+      "title": "What’s in People’s Digital File Collections? (ASIS&T 2019)",
+      "url": "https://arxiv.org/abs/2402.06421"
+    },
+    {
+      "title": "Slite: Enterprise Search Survey Report 2026",
+      "url": "https://slite.com/learn/enterprise-search-survey-findings"
+    },
+    {
+      "title": "National Cybersecurity Alliance and CybSafe: Oh, Behave! 2021 to 2025",
+      "url": "https://www.staysafeonline.org/press/cybercrime-victimization-climbs-to-record-high-44-over-five-year-period"
+    },
+    {
+      "title": "Backblaze Drive Stats for Q2 2026",
+      "url": "https://www.backblaze.com/blog/backblaze-drive-stats-for-q2-2026/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "Finder alternatives compared, with three-year costs",
+      "url": "https://macex.app/compare/",
+      "note": "The full price table behind our own numbers."
+    },
+    {
+      "title": "Find duplicate files on a Mac",
+      "url": "https://macex.app/guides/find-duplicate-files-mac/",
+      "note": "Compare contents, not names, before you delete a copy."
+    },
+    {
+      "title": "Split View, batch rename and tags in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "Keep a large collection in order."
+    }
+  ]
+}
