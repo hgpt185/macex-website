@@ -1074,18 +1074,18 @@ body.fs-lock{overflow:hidden}
 }
 
 /* ---------- "More apps from us" strip above the header (blog-theme/assets/blog.css has a copy) ---------- */
-.xpromo{position:relative;display:flex;align-items:center;gap:18px;width:min(1160px,calc(100% - 64px));height:40px;margin:10px auto 0;padding:0 18px;border-radius:99px;background:linear-gradient(100deg,#1b2740,#16202f 55%,#17294a);box-shadow:0 0 0 1px #ffffff14 inset,0 10px 24px -16px #1b2b4a99;color:#fff;font:500 13.5px/1 var(--sans);white-space:nowrap;transition:box-shadow .25s var(--ease)}
+.xpromo{position:relative;display:flex;align-items:center;gap:18px;width:min(1160px,calc(100% - 64px));height:40px;margin:10px auto 0;padding:0 18px;border-radius:99px;background:linear-gradient(100deg,#fff,#f3f8ff 55%,#e7f1ff);box-shadow:0 0 0 1px #d9e4f2 inset,0 6px 18px -12px #1b2b4a33;color:var(--ink);font:500 13.5px/1 var(--sans);white-space:nowrap;transition:box-shadow .25s var(--ease)}
 .xpromo:has(+.docs-bar){width:min(1280px,calc(100% - 48px));margin-bottom:6px}
-.xpromo-label{color:#9fabbf}
+.xpromo-label{color:var(--muted)}
 .xpromo a{display:flex;align-items:center;gap:9px;min-width:0}
 .xpromo a:after{content:"";position:absolute;inset:0;border-radius:inherit}
 .xpromo:has(a:focus-visible){outline:2.5px solid var(--blue);outline-offset:3px}
 .xpromo a:focus-visible{outline:none}
-.xpromo img{width:22px;height:22px;border-radius:6px;box-shadow:0 0 0 1px #ffffff33}
+.xpromo img{width:22px;height:22px;border-radius:6px}
 .xpromo b{font-weight:700}
-.xpromo a>span{color:#c0cadb;overflow:hidden;text-overflow:ellipsis;line-height:1.4}
-.xpromo svg{flex:none;width:13px;height:13px;fill:none;stroke:#7db4ff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s var(--ease)}
-.xpromo:hover{box-shadow:0 0 0 1px #ffffff26 inset,0 14px 28px -16px #1b2b4acc}
+.xpromo a>span{color:var(--muted);overflow:hidden;text-overflow:ellipsis;line-height:1.4}
+.xpromo svg{flex:none;width:13px;height:13px;fill:none;stroke:var(--blue);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s var(--ease)}
+.xpromo:hover{box-shadow:0 0 0 1px #b9d3f7 inset,0 10px 24px -14px #1772ed55}
 .xpromo:hover svg{transform:translate(2px,-2px)}
 @media (min-width:701px){.xpromo~main .hero{min-height:calc(100svh - 118px)}}
 @media (max-width:700px){
