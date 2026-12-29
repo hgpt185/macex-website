@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [Downloads Folder Missing on Mac? How to Get It Back](https://macex.app/blog/downloads-folder-missing-mac/): Downloads folder missing on your Mac? Open it with Option-Command-L, put it back in the Finder sidebar and Dock, and check where your browser saves files.
 - [How to Find All Photos on Your Mac, Not Just in Photos](https://macex.app/blog/find-all-photos-on-mac/): Find all photos on your Mac, including pictures outside Photos: Finder Kind searches, Spotlight kind:images, Smart Folders and a one-click Images view.
 - [How to Copy Text From an Image on Mac (Free and Fast)](https://macex.app/blog/copy-text-from-image-mac/): Copy text from an image on your Mac with Live Text in Preview or Photos, no app needed. Plus PDFs, screenshots, fixes, and copying from 20 images at once.
 - [How to Show File Extensions on Mac (and Keep Them On)](https://macex.app/blog/show-file-extensions-mac/): Show file extensions on your Mac for every file with one Finder setting, or for one file in Get Info. Plus why some stay hidden and how to rename safely.

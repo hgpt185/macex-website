@@ -1,0 +1,89 @@
+{
+  "slug": "downloads-folder-missing-mac",
+  "title": "Downloads Folder Missing on Mac? How to Get It Back",
+  "description": "Downloads folder missing on your Mac? Open it with Option-Command-L, put it back in the Finder sidebar and Dock, and check where your browser saves files.",
+  "date": "2026-12-29",
+  "category": "Finder tips",
+  "art": "folders",
+  "intro": "Your Downloads folder almost certainly still exists. What usually vanishes is a shortcut to it: the Downloads item in the Finder sidebar, or the Downloads stack next to the Trash in the Dock. Press Option-Command-L in Finder and the folder opens straight away. Then tick Downloads in Finder > Settings > Sidebar, and drag the folder back to the right end of the Dock. If the folder opens but today's file isn't in it, your browser is saving somewhere else, and that takes one more minute to fix. Steps checked against Apple and Google help pages on 29 December 2026.",
+  "takeaways": [
+    "Option-Command-L, or Go > Downloads in Finder, opens the real Downloads folder even when every shortcut to it is gone.",
+    "To bring it back to the sidebar, choose Finder > Settings, click Sidebar and tick Downloads. If the whole sidebar is gone, press Control-Command-S.",
+    "To bring it back to the Dock, open your home folder with Shift-Command-H and drag Downloads to the right side of the Dock, beside the Trash.",
+    "If new files never show up in Downloads, check the download location in Safari > Settings > General or in Chrome's Downloads settings.",
+    "MacEx keeps Downloads one click away in its sidebar, lists your newest downloads in the menu bar and groups downloads by the website they came from."
+  ],
+  "sections": [
+    {
+      "heading": "Open Downloads right now",
+      "paragraphs": [
+        "Click an empty spot on the desktop or open any Finder window, so Finder is the app in front. Then press Option-Command-L. That is the shortcut for Go > Downloads in the menu bar, and it opens your Downloads folder no matter what happened to the sidebar or the Dock.",
+        "If that works, nothing was lost. You only need to put the shortcuts back, which the next two sections cover. If Finder says the folder can't be found, skip ahead to the part about a folder that really is gone."
+      ]
+    },
+    {
+      "heading": "Put Downloads back in the Finder sidebar",
+      "paragraphs": [
+        "The sidebar items under Favorites are switches, and it is easy to turn one off by accident. Dragging Downloads out of the sidebar is enough to hide it.",
+        "Choose Finder > Settings, click Sidebar at the top of the window, and tick Downloads. It reappears at once. While you are there, check that Recents, Desktop and Documents are ticked too if you use them.",
+        "If the entire left column is missing, the sidebar itself is hidden. Choose View > Show Sidebar or press Control-Command-S. If Show Sidebar is dimmed, choose View > Show Toolbar first, then try again.",
+        "One odd case: Downloads is ticked in Settings but still doesn't appear. Hover over the word Favorites in the sidebar and click the small arrow, because the whole section may just be collapsed."
+      ]
+    },
+    {
+      "heading": "Put Downloads back in the Dock",
+      "paragraphs": [
+        "The Dock item has a different cause. It disappears when someone drags it off the Dock, and it can also go missing after setting up a new Mac or restoring from a backup.",
+        "To add it back, press Shift-Command-H in Finder to open your home folder, the one with your user name. Drag the Downloads folder to the right end of the Dock, past the thin divider line, next to the Trash. Folders only stick on that side.",
+        "Then Control-click the new Downloads icon to set it up the way you like. Sort by Date Added puts the newest file on top, which is what most people want. Display as Folder shows a plain folder icon instead of a pile of file previews, and View content as Fan, Grid or List changes how the stack opens."
+      ]
+    },
+    {
+      "heading": "The folder opens, but your file isn't there",
+      "paragraphs": [
+        "This is the other common version of the problem. You downloaded Invoice-final-v2.pdf a minute ago, Downloads is right there, and the file isn't in it.",
+        "Check your browser first. In Safari, choose Safari > Settings, click General and look at File download location. If it points to the Desktop or some other folder, either look there or switch it back to Downloads. In Chrome, open Settings, go to Downloads and check Location. Other browsers keep the same setting in their own settings window.",
+        "If your browser is set to ask where to save each download, the file went wherever you clicked Save in that dialog. Open the browser's downloads list, then click the magnifying glass or the Show in Finder option next to the file to jump to it.",
+        "A file that is still downloading can look missing too. Safari gives unfinished downloads a .download extension, and they won't open until the download completes. Also sort Downloads by Date Added rather than Name, or a file called Zebra-notes.pdf can hide at the bottom of a long list."
+      ]
+    },
+    {
+      "heading": "If the Downloads folder really is gone",
+      "paragraphs": [
+        "This is rare, because macOS treats Downloads as a standard folder, but it can happen if the folder was dragged to the Trash or moved somewhere by mistake.",
+        "Open the Trash and look for a folder called Downloads. If it is there, select it and choose File > Put Back, and it returns to your home folder. If you emptied the Trash, Time Machine can restore it: open your home folder, choose Browse Time Machine Backups from the Time Machine menu in the menu bar and go back to a date when the folder was there.",
+        "If you think it was moved rather than deleted, search for it. Press Command-F in Finder, choose This Mac and type Downloads, then look for a folder with that name in an unexpected place."
+      ]
+    },
+    {
+      "heading": "Keep your downloads one click away with MacEx",
+      "paragraphs": [
+        "Finder only gives you a folder. MacEx, a Mac file manager built around a library of your files, gives you several faster ways to reach what you just downloaded, and none of them depend on a sidebar tick box.",
+        "Downloads sits under Locations in the MacEx sidebar, and Recents lists your newest files first. The first time MacEx opens Downloads, macOS asks for permission. Click Allow and it is in your library from then on.",
+        "Press Shift-Command-J to see your downloads grouped by the website they came from. If you know the contract came from Gmail, click Gmail and it is there. You can also type a search such as pdfs from gmail or large videos in Downloads, and MacEx turns it into filters you can edit.",
+        "Turn on Latest downloads in the menu bar and your ten newest downloads are always one click away. Drag one straight into an email or a chat without opening any folder. The Get Latest Download action in the Shortcuts app does the same for your own automations, and Shift-Command-Space brings MacEx forward with search ready from any app.",
+        "When Downloads is a mess, click Tidy Downloads. MacEx shows where each loose file will go, such as Images, Documents, Archives or Installers inside Downloads, before anything moves, and Command-Z puts it all back.",
+        "MacEx costs $9.99 as a one-time purchase, with no account or subscription, and runs on macOS 14 or later on Apple silicon and Intel Macs. If you check Downloads many times a day, it is the quicker way to live with that folder."
+      ]
+    },
+    {
+      "heading": "Short answers",
+      "paragraphs": [
+        "Can I delete the Downloads folder? You shouldn't. Browsers and apps expect it, and deleting it causes exactly the problems above. Empty it instead.",
+        "Why did Downloads disappear after a macOS update? Usually a sidebar or Dock setting changed, not the folder. Option-Command-L will show you it is still there, then you can re-tick it in Finder > Settings > Sidebar.",
+        "Does removing Downloads from the Dock or sidebar delete my files? No. Both are shortcuts. Removing them leaves the folder and every file in it where they were.",
+        "Is Downloads synced to iCloud? Not by default. iCloud Drive's Desktop & Documents option covers those two folders only, so files in Downloads stay on this Mac."
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "If the sidebar of a Finder window is hidden or missing items (Apple)", "url": "https://support.apple.com/en-ie/127254" },
+    { "title": "Customize the Finder sidebar on Mac (Apple)", "url": "https://support.apple.com/guide/mac-help/customize-the-finder-sidebar-on-mac-mchl83c9e8b8/mac" },
+    { "title": "Change General settings in Safari on Mac (Apple)", "url": "https://support.apple.com/guide/safari/ibrw1072/mac" },
+    { "title": "Download a file in Chrome (Google)", "url": "https://support.google.com/chrome/answer/95759" }
+  ],
+  "related_pages": [
+    { "title": "Clean up your Downloads folder on Mac", "url": "https://macex.app/guides/clean-up-downloads-folder-mac/", "note": "Sort loose downloads into folders, clear old installers and keep the folder tidy." },
+    { "title": "File management in MacEx", "url": "https://macex.app/features/file-management/", "note": "Split View, batch rename, zip and undo for everyday folder work." }
+  ]
+}
