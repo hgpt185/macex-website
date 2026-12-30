@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [How to Sort Files in Finder on Mac (and Make It Stick)](https://macex.app/blog/sort-files-in-finder-mac/): Sort files in Finder on Mac by name, date or size, learn Sort By versus Group By, set Use as Defaults for every folder and fix an order that won't stay.
 - [File Management Statistics, Checked at the Source](https://macex.app/blog/file-management-statistics/): File management statistics worth quoting: how many files people keep, how many are duplicates, how Mac users differ, who backs up, and what apps really cost.
 - [Downloads Folder Missing on Mac? How to Get It Back](https://macex.app/blog/downloads-folder-missing-mac/): Downloads folder missing on your Mac? Open it with Option-Command-L, put it back in the Finder sidebar and Dock, and check where your browser saves files.
 - [How to Find All Photos on Your Mac, Not Just in Photos](https://macex.app/blog/find-all-photos-on-mac/): Find all photos on your Mac, including pictures outside Photos: Finder Kind searches, Spotlight kind:images, Smart Folders and a one-click Images view.

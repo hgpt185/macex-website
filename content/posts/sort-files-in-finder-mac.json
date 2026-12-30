@@ -1,0 +1,96 @@
+{
+  "slug": "sort-files-in-finder-mac",
+  "title": "How to Sort Files in Finder on Mac (and Make It Stick)",
+  "description": "Sort files in Finder on Mac by name, date or size, learn Sort By versus Group By, set Use as Defaults for every folder and fix an order that won't stay.",
+  "date": "2026-12-30",
+  "category": "Finder tips",
+  "art": "folders",
+  "intro": "You open Downloads, want the newest file at the top, and Finder shows everything in some order nobody chose. The quick fix: press Command-2 for List view, then click the column you want to sort by, such as Date Added. Click it again to flip the order. In Icon or Gallery view, choose View > Show View Options (Command-J) and pick an option from Sort By. The rest of this guide explains why Finder sometimes ignores that choice and how to make it stick, checked against Apple's Mac User Guide on 30 December 2026.",
+  "takeaways": [
+    "In List view, click a column heading to sort by it and click it again to reverse the order.",
+    "In any view, View > Show View Options (Command-J) has a Sort By menu. Group By is a separate setting that splits the window into sections.",
+    "Finder remembers the sort for each folder. Use as Defaults in View Options sets it for folders that don't have their own settings yet.",
+    "For Downloads, sort by Date Added: it shows when the file arrived on your Mac, not when someone else made it.",
+    "MacEx sorts by any column in its list view and shows folder sizes and item counts, so sorting a folder by size actually works."
+  ],
+  "sections": [
+    {
+      "heading": "The two-click answer",
+      "paragraphs": [
+        "List view is the easiest place to sort. Open the folder, press Command-2 or choose View > as List, and you get columns such as Name, Date Modified, Size and Kind. Click a column heading and the files sort by it. Click the same heading again and the order flips, so newest-first becomes oldest-first.",
+        "Missing the column you need? Control-click any column heading and tick it. Date Added, Date Created and Date Last Opened are all in that list, and so is Tags.",
+        "In Icon, Gallery or Column view there are no headings to click. Choose View > Show View Options, or press Command-J, and choose from the Sort By pop-up menu. Name, Kind, Date Last Opened, Date Added, Date Modified, Date Created, Size and Tags are the usual choices."
+      ]
+    },
+    {
+      "heading": "Sort By, Group By and Clean Up By are not the same thing",
+      "paragraphs": [
+        "This is where most of the confusion comes from. Sort By puts files in a single order. Group By splits the window into sections, such as Today, Previous 7 Days and Earlier, or Images, PDF Documents and Folders. You set it with the Group button in the toolbar or in View Options.",
+        "When grouping is on, the sort applies inside each group. So if you group by Kind and sort by Date Modified, your newest PDF can sit below an old folder, because folders are in a different group. If the order looks wrong, check the Group button first. Choosing None there gives you one plain list again.",
+        "Clean Up By only exists in Icon view. It lines icons up in order once, then lets you drag them around again. Sort By keeps them in order as files come and go. For a folder that changes every day, like Downloads, Sort By is the one you want."
+      ]
+    },
+    {
+      "heading": "Make your sort order stick",
+      "paragraphs": [
+        "Finder saves view settings per folder. That's why Desktop can sort by name while Downloads sorts by date, and why a folder you set up last month still remembers its order. Apple's guide says the settings apply until you change them.",
+        "To set a default, open a folder, choose the view and Sort By you like, open View Options with Command-J and click Use as Defaults at the bottom. New folders and folders you never customised follow it. A folder that already has its own settings keeps them, so you may need to fix a few old favourites one by one.",
+        "If you want folders listed first when you sort by name, choose Finder > Settings, click Advanced and select In windows when sorting by name under Keep folders on top. It only applies to sorting by name; sort by date and folders mix in with files again."
+      ]
+    },
+    {
+      "heading": "Sorting Downloads: pick Date Added, not Date Modified",
+      "paragraphs": [
+        "A file you download often keeps the dates it had before it reached you. Invoice-final-v2.pdf might say it was modified in March even though you saved it ten minutes ago. Sort Downloads by Date Modified and that invoice ends up halfway down the list.",
+        "Date Added records when the file landed in the folder. Sort by it, newest first, and whatever you just downloaded is always at the top. Do the same for a folder where you drop screenshots or scans and you'll stop scrolling to find them."
+      ]
+    },
+    {
+      "heading": "When Finder keeps changing the order",
+      "paragraphs": [
+        "Grouping is on. If the window has section headings, a group is active and your sort only works inside each section. Set Group to None.",
+        "You are looking at search results or Recents. These are saved searches, not real folders, so they have their own view settings. Set the sort there separately.",
+        "The folder has its own settings. Use as Defaults won't override it. Open that folder, set the sort, and it will remember it.",
+        "Icons were cleaned up, not sorted. In Icon view, View > Clean Up By is a one-off. Use Sort By in View Options instead.",
+        "Sizes for folders are blank. In List view Finder shows a dash for folder sizes until you open View Options and select Calculate all sizes. Our guide to showing folder sizes in Finder covers that switch."
+      ]
+    },
+    {
+      "heading": "Sort and find files faster in MacEx",
+      "paragraphs": [
+        "MacEx is a Mac file manager built around a library of your files, and its folder browser handles the sorting jobs Finder makes fiddly. Press Command-2 for the list view, which can sort by any column, and click the arrows button in the toolbar to change the sort order. Command-1 switches back to the thumbnail grid.",
+        "The list view shows each folder's size and item count straight away, so sorting a folder by size shows which project folder is eating 20 GB without a separate setting. You get a path bar, Go to Folder with Shift-Command-G, and a hidden-files switch in the same window.",
+        "Often you sort only because you are hunting for one file. In MacEx you can skip that and type what you remember, such as pdfs from last week over 5 mb. MacEx turns it into kind, date, size and source filters you can edit, and Recents in the sidebar lists your newest files first. Save a search to the sidebar and a date like last week is worked out again each time you open it.",
+        "When the sorted list shows files that belong somewhere else, press Command-Backslash for Split View and move them with F6, or copy with F5. Name clashes ask Keep Both or Skip, nothing gets replaced, and Command-Z undoes the move.",
+        "MacEx costs $9.99 as a one-time purchase, with no account or subscription, and runs on macOS 14 or later on Apple silicon and Intel Macs. If you sort folders every day to find your files, it is the faster way to work."
+      ]
+    },
+    {
+      "heading": "Quick questions",
+      "paragraphs": [
+        "How do I sort files by date on a Mac? In List view, click the Date Modified or Date Added column. In other views, press Command-J and choose a date from Sort By.",
+        "How do I sort oldest first in Finder? In List view, click the date column a second time to reverse the order. List view is the easiest place to get oldest-first.",
+        "Why can't I see a Date Added column? List view shows only a few columns at first. Control-click any column heading and tick Date Added.",
+        "Can Finder sort the same way in every folder? Set Use as Defaults in View Options, then reset any folders that already have their own settings."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sort and arrange items in the Finder on Mac, Apple Support",
+      "url": "https://support.apple.com/guide/mac-help/sort-and-arrange-items-in-the-finder-on-mac-mchlp1745/mac"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File management in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "Split View, batch rename, zip and undo for everyday folder work."
+    },
+    {
+      "title": "MacEx vs Finder",
+      "url": "https://macex.app/compare/finder/",
+      "note": "Where Finder is enough and where a file library helps."
+    }
+  ]
+}

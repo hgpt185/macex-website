@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://macex.app/blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>How to Sort Files in Finder on Mac (and Make It Stick)</title>
+      <link>https://macex.app/blog/sort-files-in-finder-mac/</link>
+      <guid>https://macex.app/blog/sort-files-in-finder-mac/</guid>
+      <description>Sort files in Finder on Mac by name, date or size, learn Sort By versus Group By, set Use as Defaults for every folder and fix an order that won't stay.</description>
+      <category>Finder tips</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>File Management Statistics, Checked at the Source</title>
       <link>https://macex.app/blog/file-management-statistics/</link>
       <guid>https://macex.app/blog/file-management-statistics/</guid>
