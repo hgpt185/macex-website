@@ -1,0 +1,131 @@
+{
+  "slug": "keep-both-or-replace-mac",
+  "title": "Keep Both or Replace on Mac? Same-Name Files Explained",
+  "description": "Finder says an item with the same name already exists? Learn what Keep Both, Replace, Skip, Stop and Merge do on a Mac, which to pick and how to undo it.",
+  "date": "2026-12-31",
+  "category": "Finder tips",
+  "art": "names",
+  "intro": "You drag Invoice.pdf into a folder and Finder stops you: an item named Invoice.pdf already exists in this location. Short answer: pick Keep Both if you are not sure. It keeps the file that was already there and gives the new one a number, so you end up with Invoice.pdf and Invoice 2.pdf and lose nothing. Pick Replace only when you know the new file is the one you want, because the old one is gone after that. Stop cancels the whole copy. This guide covers every button you might see, why the choices change, and how to get a file back after the wrong click. Checked on 31 December 2026.",
+  "takeaways": [
+    "Keep Both is the safe choice: both files stay, and Finder adds a number to the name of the one you are bringing in.",
+    "Replace removes the file already in the folder and puts the new one in its place. The old one does not land in the Trash.",
+    "Skip leaves the existing file alone and moves on to the next item. Stop cancels the copy or move from that point.",
+    "Holding Option while the dialog is open can swap Stop for Skip, and Apply to All gives the same answer for every clash in the batch.",
+    "MacEx never replaces an existing file: a name clash always asks Keep Both or Skip, and Command-Z undoes the move."
+  ],
+  "sections": [
+    {
+      "heading": "The buttons at a glance",
+      "paragraphs": [
+        "Finder shows this dialog when the folder you copy or move into already holds an item with exactly the same name. Which buttons you get depends on what is clashing, but each one always means the same thing.",
+        "Keep Both: both files stay, and the incoming one gets a number. Nothing is lost.",
+        "Replace: the file already in the folder is removed and the new one takes its place. Risky.",
+        "Skip: the existing file stays, that one item isn't copied, and the rest of the batch carries on.",
+        "Stop: the copy or move ends here. Whatever already went across stays where it is.",
+        "Merge: only for two same-named folders, and only when you Option-drag. It combines their contents."
+      ]
+    },
+    {
+      "heading": "Keep Both: the one to pick when in doubt",
+      "paragraphs": [
+        "Keep Both leaves the existing file untouched and renames the incoming one by adding a number to the end. Drop Report.pdf into a folder that already has one and the new copy arrives as Report 2.pdf. Your old file keeps its name, so links and shortcuts that point to it still work.",
+        "The cost is a bit of tidying later. You now have two files that look alike, and you need to open both and decide which to keep. That is a small price compared with losing a week of edits to a file you thought was older.",
+        "One catch: the number goes on the new file, not on the newer file. If the copy you are bringing in is the latest version, it becomes the one called Report 2.pdf. Rename it straight away so nobody opens the old one by mistake."
+      ]
+    },
+    {
+      "heading": "Replace: only when you are sure",
+      "paragraphs": [
+        "Replace throws away the item that was already in the folder and puts the new one in its place. It does not go to the Trash. Command-Z right after a copy sometimes reverses it, but don't count on that: Time Machine or another backup is the real safety net.",
+        "Replace is fine when the file you are bringing in is clearly newer, for example when you edited Budget-2027.xlsx on a USB stick and are putting it back on your Mac. Before clicking, check the dates. Click Stop, select both files and press Command-I to open Get Info, or switch to List view (Command-2) and look at Date Modified and Size.",
+        "Be extra careful when the clash is between two folders. Replacing a folder replaces everything inside it, not just the files with matching names. A Photos folder with 300 pictures replaced by a Photos folder with 12 leaves you with 12."
+      ]
+    },
+    {
+      "heading": "Skip and Stop: leave things as they are",
+      "paragraphs": [
+        "Skip keeps the existing file and does not copy that one item, then carries on with the rest of the batch. It is useful when you are copying a big folder again and only want the files that are new.",
+        "Stop cancels the operation from that point on. Anything already copied stays copied, and nothing else moves. If you are not sure what is happening, Stop is a perfectly good answer. You can look at both folders and start again.",
+        "The dialog often shows Stop by default. Hold the Option key while it is open and Stop may change to Skip. Some Mac users also see Skip in place of Keep Both, and Option swaps that back. The buttons have shifted a little between macOS releases, so if one you expect is missing, try holding Option before you decide."
+      ]
+    },
+    {
+      "heading": "Apply to All, for big batches",
+      "paragraphs": [
+        "Copy 200 photos into a folder that already holds 150 of them and Finder would ask 150 times. Tick Apply to All before you click, and your choice is used for every remaining clash in that copy.",
+        "Pair it with Keep Both or Skip, not with Replace, unless you have already checked that every incoming file is newer. Replace plus Apply to All is the fastest way to lose a lot of work in one click."
+      ]
+    },
+    {
+      "heading": "Where Merge comes in",
+      "paragraphs": [
+        "When the clash is between two folders with the same name, Option-dragging one onto the other can show a Merge button. Merge combines the contents of both folders instead of replacing one with the other.",
+        "Apple's Mac guide says Merge only appears when one folder contains items that are not in the other. If both folders hold different versions of a file with the same name, you only get Stop or Replace. Our guide to merging folders without losing files explains the manual way round that."
+      ]
+    },
+    {
+      "heading": "Picked the wrong button? Get the file back",
+      "paragraphs": [
+        "Press Command-Z straight away. Finder can often undo the last move or copy, which brings a moved file back to where it came from. Do it before you do anything else in Finder.",
+        "If you chose Replace and undo does nothing, don't look in the Trash: the replaced item won't be there. Open the folder in Finder, then choose Browse Time Machine Backups from the Time Machine menu in the menu bar, go back to a time before the copy, select the old file and click Restore. No backup? Check whether the file still exists somewhere else, such as an email attachment, a USB stick or the place you originally downloaded it from.",
+        "If you chose Keep Both, nothing was lost. Search the folder for the file name and you will find both, one with a 2 on the end."
+      ]
+    },
+    {
+      "heading": "Stop the prompt from coming back",
+      "paragraphs": [
+        "Name clashes mostly happen because files share generic names: Scan.pdf, Document.docx, IMG_0001.jpg, Untitled.png. Adding a date or a short description when you save, such as 2026-12-31 Scan electricity bill.pdf, means two different files rarely collide. Our guide to a Mac file naming system has a simple pattern you can copy.",
+        "The other big cause is copying the same folder twice, such as a hand-made Friday backup to an external drive. Skip with Apply to All, or simply Time Machine, saves you answering the same question every week."
+      ]
+    },
+    {
+      "heading": "MacEx: name clashes that can't cost you a file",
+      "paragraphs": [
+        "MacEx is a Mac file manager built around a library of your files, and it treats same-name clashes the cautious way by design. When a file with the same name already exists, it asks Keep Both or Skip. There is no Replace button, so the file already in the folder is never overwritten.",
+        "Moving lots of files is where that matters most. Press Command-Backslash to open Split View with two folders side by side, select the files and press F6 to move them or F5 to copy them to the other pane. If a clash comes up, pick Keep Both or Skip, and if you moved the wrong batch, Command-Z undoes moves, renames and Trash.",
+        "To clean up the Report 2.pdf copies that Keep Both leaves behind, press Shift-Command-D to open Duplicates. MacEx groups exact copies after a byte-for-byte check, so you can tell a true duplicate from two different files that just share a name. You choose which one to keep, removed files go to the Trash, and Trash history can put back the last 500 files MacEx moved there.",
+        "Batch rename helps you stop clashes before they start. Use a template with {name}, {n} and {date} to turn a pile of Scan.pdf files into dated, numbered names, preview every new name first, and see clashes flagged before anything changes.",
+        "MacEx costs $9.99 as a one-time purchase, with no account or subscription, and runs on macOS 14 or later on Apple silicon and Intel Macs. If you move files between folders every day, it is the safer way to do it."
+      ]
+    },
+    {
+      "heading": "Quick questions",
+      "paragraphs": [
+        "Does Keep Both make a duplicate? It keeps two files. If they are identical, that is a duplicate you can delete later. If they are different versions, you have kept both versions, which is the point.",
+        "Why is there no Keep Both button? It depends on what you are copying and which macOS release you use. Try holding Option while the dialog is open. If it still isn't there, click Stop, rename one of the files and copy again.",
+        "Does Replace send the old file to the Trash? No. The old item is removed, not moved to the Trash. Use a backup to get it back.",
+        "Can I make Finder always choose Keep Both? Finder has no setting for a default answer. Apply to All covers one batch at a time."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Organise files in folders on Mac (merging folders), Apple Support",
+      "url": "https://support.apple.com/en-in/guide/mac-help/mh26885/27/mac/27"
+    },
+    {
+      "title": "If you can't move or copy an item on Mac, Apple Support",
+      "url": "https://support.apple.com/guide/mac-help/if-you-cant-move-or-copy-an-item-on-mac-mchlp1770/mac"
+    },
+    {
+      "title": "Back up your files with Time Machine on Mac, Apple Support",
+      "url": "https://support.apple.com/en-in/guide/mac-help/mh35860/27/mac/27"
+    },
+    {
+      "title": "Use Keep Both to merge same-name files into a single folder, OSXDaily",
+      "url": "https://osxdaily.com/2015/08/10/use-keep-both-merge-same-name-files-into-folder-mac-os-x/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File management in MacEx",
+      "url": "https://macex.app/features/file-management/",
+      "note": "Split View, Keep Both or Skip on name clashes, batch rename and undo."
+    },
+    {
+      "title": "Find duplicate files on Mac",
+      "url": "https://macex.app/guides/find-duplicate-files-mac/",
+      "note": "Clear out the extra copies Keep Both leaves behind."
+    }
+  ]
+}

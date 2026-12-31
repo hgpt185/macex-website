@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [Keep Both or Replace on Mac? Same-Name Files Explained](https://macex.app/blog/keep-both-or-replace-mac/): Finder says an item with the same name already exists? Learn what Keep Both, Replace, Skip, Stop and Merge do on a Mac, which to pick and how to undo it.
 - [How to Sort Files in Finder on Mac (and Make It Stick)](https://macex.app/blog/sort-files-in-finder-mac/): Sort files in Finder on Mac by name, date or size, learn Sort By versus Group By, set Use as Defaults for every folder and fix an order that won't stay.
 - [File Management Statistics, Checked at the Source](https://macex.app/blog/file-management-statistics/): File management statistics worth quoting: how many files people keep, how many are duplicates, how Mac users differ, who backs up, and what apps really cost.
 - [Downloads Folder Missing on Mac? How to Get It Back](https://macex.app/blog/downloads-folder-missing-mac/): Downloads folder missing on your Mac? Open it with Option-Command-L, put it back in the Finder sidebar and Dock, and check where your browser saves files.
