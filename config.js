@@ -22,19 +22,18 @@ window.MACEX = {
   siteUrl: 'https://macex.app/',
 
   // Sale. Until endsAt, every page shows the sale bar and the pricing card shows the sale badge
-  // and countdown. After endsAt they hide by themselves and the card says "Launch price" again.
+  // and countdown. After endsAt they hide by themselves.
   // The countdown runs to this fixed time for every visitor; it never resets.
   sale: { name: 'Black Friday', endsAt: '2026-12-01T07:59:59Z' }, // Monday 30 November 2026, 11:59 pm Pacific
 
-  // Launch offer shown above the pricing card, and the owners line in the hero. The offer runs
-  // until 31 December 2026 and hides by itself after endsAt (end of that day, Pacific time).
-  // Real figures only in owners. index.html repeats them in plain HTML; config.js repaints them.
+  // The owners line in the hero. The $9.99 launch offer ended on 31 December 2026 (Pacific time);
+  // MacEx has been $19.99 since. Real figures only in owners. index.html repeats them in plain HTML; config.js repaints them.
   launchOffer: { endsAt: '2027-01-01T07:59:59Z', owners: '550+' },
 
   // Licenses shown on the pricing card. Add more rows (with their own checkoutUrl)
   // to show the 1 Mac / 3 Macs / 5 Macs switcher.
   plans: [
-    { macs: 1, price: 9.99, was: 19.99, checkoutUrl: 'https://checkout.dodopayments.com/buy/pdt_0NreSA2ieB6DWf67OiCsZ?quantity=1&redirect_url=https%3A%2F%2Fmacex.app%2Fthanks%2F' }
+    { macs: 1, price: 19.99, checkoutUrl: 'https://checkout.dodopayments.com/buy/pdt_0NreSA2ieB6DWf67OiCsZ?quantity=1&redirect_url=https%3A%2F%2Fmacex.app%2Fthanks%2F' }
   ]
 };
 

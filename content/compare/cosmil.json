@@ -8,7 +8,7 @@
   "published": "2026-12-04",
   "updated": "2026-12-04",
   "checked": "Cosmil facts checked on cosmil.app that day.",
-  "answer": "<b>Cosmil</b> is a fast, native multi-pane file manager: as many panes as fit in one window, tabs and saved workspaces, stacked search filters, real cut and paste, and direct SFTP, FTP, FTPS, SMB and WebDAV connections, for [[$16.99]] once with a 10-day trial. <b>MacEx</b> costs <b>$9.99 once</b> and is built around finding and clearing out files: describe a file to find it, search the words inside screenshots, see where every download came from, rename files in bulk, and free up space with a review step. Pick Cosmil for layouts and servers, MacEx for search, renaming and cleanup.",
+  "answer": "<b>Cosmil</b> is a fast, native multi-pane file manager: as many panes as fit in one window, tabs and saved workspaces, stacked search filters, real cut and paste, and direct SFTP, FTP, FTPS, SMB and WebDAV connections, for [[$16.99]] once with a 10-day trial. <b>MacEx</b> costs <b>$19.99 once</b> and is built around finding and clearing out files: describe a file to find it, search the words inside screenshots, see where every download came from, rename files in bulk, and free up space with a review step. Pick Cosmil for layouts and servers, MacEx for search, renaming and cleanup.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -26,7 +26,7 @@
           ],
           [
             "Price",
-            "$9.99 once (launch price)",
+            "$19.99 once",
             "[[$16.99]] once for one Mac"
           ],
           [
@@ -300,7 +300,7 @@
         "<p><b>Finding a file you can’t place.</b> MacEx gathers your folders into one library sorted by kind and reads plain sentences such as <code>pdfs from gmail last month</code> or <code>zips bigger than 1gb older than 6 months</code>. Text Search finds the words inside screenshots and scanned PDFs. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
         "<p><b>Renaming in bulk.</b> Cosmil’s own FAQ says bulk rename isn’t there yet. MacEx renames up to 10,000 files in one undoable step, with every new name previewed and clashes flagged. <a href=\"/features/file-management/\">Batch rename in MacEx</a>.</p>",
         "<p><b>Clearing space safely.</b> MacEx lists old installers, forgotten downloads, big old videos, unused apps and exact duplicates, and you review each before it goes to the normal Trash. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>",
-        "<p><b>Price.</b> $9.99 once, against [[$16.99]].</p>"
+        "<p><b>Price.</b> $19.99 once, against [[$16.99]].</p>"
       ]
     },
     {
@@ -315,12 +315,12 @@
         "rows": [
           [
             "Year one",
-            "$9.99",
+            "$19.99",
             "[[$16.99]]"
           ],
           [
             "Three years of updates",
-            "$9.99",
+            "$19.99",
             "[[$16.99]] for version 2; version 3 not priced"
           ],
           [
@@ -336,7 +336,7 @@
         ]
       },
       "html": [
-        "<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.99.</p>"
+        "<p class=\"note\">MacEx’s $19.99 includes all future updates.</p>"
       ]
     },
     {
@@ -352,7 +352,7 @@
     "heading": "Verdict: MacEx or Cosmil?",
     "items": [
       "<b>Choose Cosmil</b> if you want many panes, tabs, saved workspaces and every common server protocol, and like trying before you buy.",
-      "<b>Choose MacEx</b> if you lose track of files, rename files in bulk or run low on space, and want to pay less: $9.99 once.",
+      "<b>Choose MacEx</b> if you lose track of files, rename files in bulk or run low on space, and want every future update included for $19.99 once.",
       "<b>Use both</b> if you love Cosmil’s layouts and want MacEx’s search, batch rename and cleanup."
     ]
   },

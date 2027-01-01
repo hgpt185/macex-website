@@ -67,7 +67,7 @@
         "Select files on one side and press F5 to copy them to the other pane, or F6 to move them. On a MacBook keyboard where the top row controls brightness and sound, hold Fn with F5 or F6.",
         "No guessing about copies versus moves: the key you press decides, whatever disk the folders are on. If a file with the same name is already there, MacEx asks you to Keep Both or Skip. It never replaces an existing file, and Command-Z undoes the copy, move, rename or Trash you just did.",
         "The panes are full folder views. Press Command-2 for a list with name, date, size and kind, and MacEx shows the size and item count of each folder too, which helps when you're deciding what to move to a fuller drive. Split View also works on SMB network shares you connect to in MacEx, such as a NAS drive, so filing things onto the NAS works the same way as between two local folders.",
-        "MacEx is a one-time purchase of $9.99, with no subscription or account. It runs on macOS 14 Sonoma or later, on Apple silicon and Intel Macs. If moving files between two folders is part of your week, it's the setup I'd recommend over juggling Finder windows."
+        "MacEx is a one-time purchase of $19.99, with no subscription or account. It runs on macOS 14 Sonoma or later, on Apple silicon and Intel Macs. If moving files between two folders is part of your week, it's the setup I'd recommend over juggling Finder windows."
       ]
     },
     {

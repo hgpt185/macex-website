@@ -62,7 +62,7 @@
         "The list view shows each folder's size and item count straight away, so sorting a folder by size shows which project folder is eating 20 GB without a separate setting. You get a path bar, Go to Folder with Shift-Command-G, and a hidden-files switch in the same window.",
         "Often you sort only because you are hunting for one file. In MacEx you can skip that and type what you remember, such as pdfs from last week over 5 mb. MacEx turns it into kind, date, size and source filters you can edit, and Recents in the sidebar lists your newest files first. Save a search to the sidebar and a date like last week is worked out again each time you open it.",
         "When the sorted list shows files that belong somewhere else, press Command-Backslash for Split View and move them with F6, or copy with F5. Name clashes ask Keep Both or Skip, nothing gets replaced, and Command-Z undoes the move.",
-        "MacEx costs $9.99 as a one-time purchase, with no account or subscription, and runs on macOS 14 or later on Apple silicon and Intel Macs. If you sort folders every day to find your files, it is the faster way to work."
+        "MacEx costs $19.99 as a one-time purchase, with no account or subscription, and runs on macOS 14 or later on Apple silicon and Intel Macs. If you sort folders every day to find your files, it is the faster way to work."
       ]
     },
     {

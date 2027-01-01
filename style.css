@@ -1097,3 +1097,12 @@ body.fs-lock{overflow:hidden}
 /* the docs menu is a fixed drawer that starts right under a header at the top of the window */
 @media (max-width:900px){body:has(.docs-side.open) .xpromo{display:none}}
 @media (prefers-reduced-motion:reduce){.xpromo,.xpromo svg{transition:none}}
+
+/* header button: "Get MacEx · $19.99" stays on one line; on narrow phones the menu button is just its icon */
+.nav-cta .button,.docs-bar .button{white-space:nowrap}
+@media (min-width:701px) and (max-width:860px){.nav{gap:16px}.nav-links{gap:20px}.nav-links>a{white-space:nowrap}}
+@media (max-width:410px){
+  .nav-toggle span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .nav-toggle{padding:10px}
+}
+@media (max-width:350px){.nav{gap:8px}.nav .brand{font-size:18px;gap:6px}.nav .brand img{width:26px;height:26px}.nav-cta .button{padding:10px 11px}}

@@ -31,7 +31,7 @@
         "MacEx is a file manager for Mac that starts with your files already sorted. It gathers what is in Desktop, Documents, Downloads, Pictures, Music and Movies, and shows it as Images, Videos, Music, Documents, Archives and Apps. Nothing moves to make that happen, so you can see what you have before you decide where it goes.",
         "1. Click Tidy Downloads in the sidebar. MacEx lists each loose file and the folder it will go to, such as Images, Documents, Archives or Installers. Check the list and confirm. 2. Press Command-\\ for Split View. Open the messy folder on one side and the destination on the other. 3. Select files and press F6 to move them across, or F5 to copy them. 4. Select files with unhelpful names, right-click and choose Rename Items. You see every new name before anything changes. 5. Press Shift-Command-K for Free Up Space, and review old installers, forgotten downloads, large files and duplicates.",
         "You can experiment safely. Command-Z undoes moves and renames, a file is never replaced by another with the same name, and anything you remove goes to the Trash.",
-        "MacEx costs $9.99 once, with no subscription and no account. It runs on macOS 14 or later, on Apple silicon and Intel, and works alongside Finder. If you have hundreds of loose files, it is the way we recommend."
+        "MacEx costs $19.99 once, with no subscription and no account. It runs on macOS 14 or later, on Apple silicon and Intel, and works alongside Finder. If you have hundreds of loose files, it is the way we recommend."
       ]
     },
     {
@@ -95,7 +95,7 @@
       "paragraphs": [
         "What is the best way to organize files on a Mac? Use a few broad folders, plus search and tags for everything else. Sort Downloads and the desktop first, because most of the mess is there.",
         "Can a Mac organize files automatically? Partly. Stacks groups desktop files, and Smart Folders collect matching files. MacEx adds Tidy Downloads, which sorts the folder for you, and optional rules for old installers and screenshots.",
-        "Is there an app that organizes files on a Mac? Yes. MacEx sorts Downloads by type, renames files in bulk, finds duplicates and lets you undo moves. It costs $9.99 once.",
+        "Is there an app that organizes files on a Mac? Yes. MacEx sorts Downloads by type, renames files in bulk, finds duplicates and lets you undo moves. It costs $19.99 once.",
         "Will moving files break anything? Moving your own documents, photos and downloads is normally fine. Some apps may ask you to find a file again if you move it while a project depends on it, as video editors often do. Don’t move anything inside Library or an app.",
         "Should I sort files by type or by project? By project for work you are doing now, because you open those files together. By type for Downloads, where the files have little in common.",
         "How do I sort files by name or date? In Finder, choose View > Sort By. In MacEx, click the arrows button in the toolbar."

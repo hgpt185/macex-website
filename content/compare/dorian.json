@@ -8,7 +8,7 @@
   "published": "2026-12-04",
   "updated": "2026-12-04",
   "checked": "Dorian facts checked on dorianexplorer.com that day.",
-  "answer": "<b>Dorian</b> is a newer file explorer for Mac and Windows: tabs, side-by-side and grid layouts, a fast name search with filters, previews for many file types, batch rename, cloud folder status, tags and custom folder icons. It is free while in beta, with an optional [[€19.99]] licence that includes all future updates. <b>MacEx</b> costs <b>$9.99 once</b> and is built around finding and clearing out files: describe a file to find it, search the words inside screenshots, see where every download came from, connect to SFTP and SMB, and free up space with a review step. Pick Dorian for tabs, layouts and previews, MacEx for search, servers and cleanup.",
+  "answer": "<b>Dorian</b> is a newer file explorer for Mac and Windows: tabs, side-by-side and grid layouts, a fast name search with filters, previews for many file types, batch rename, cloud folder status, tags and custom folder icons. It is free while in beta, with an optional [[€19.99]] licence that includes all future updates. <b>MacEx</b> costs <b>$19.99 once</b> and is built around finding and clearing out files: describe a file to find it, search the words inside screenshots, see where every download came from, connect to SFTP and SMB, and free up space with a review step. Pick Dorian for tabs, layouts and previews, MacEx for search, servers and cleanup.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -31,7 +31,7 @@
           ],
           [
             "Price",
-            "$9.99 once (launch price)",
+            "$19.99 once",
             "Free in beta; optional licence [[€19.99]] personal, [[€39.99]] commercial"
           ],
           [
@@ -305,7 +305,7 @@
         "<p><b>Finding a file you can’t place.</b> MacEx gathers your folders into one library sorted by kind and reads plain sentences such as <code>pdfs from gmail last month</code> or <code>zips bigger than 1gb older than 6 months</code>. Text Search finds the words inside screenshots and scanned PDFs. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
         "<p><b>Clearing space safely.</b> MacEx lists old installers, forgotten downloads, big old videos, unused apps and exact duplicates, and you review each before it goes to the normal Trash. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>",
         "<p><b>Servers.</b> SFTP servers and SMB shares open in the same window as your files. Dorian doesn’t list either. <a href=\"/features/remote-access/\">SFTP and SMB in MacEx</a>.</p>",
-        "<p><b>A released app at a fixed price.</b> MacEx costs $9.99 once. Dorian is still in beta, and its developer says the licence price rises to [[€29.99]] and then [[€39.99]] after release.</p>"
+        "<p><b>A released app at a fixed price.</b> MacEx costs $19.99 once. Dorian is still in beta, and its developer says the licence price rises to [[€29.99]] and then [[€39.99]] after release.</p>"
       ]
     },
     {
@@ -320,12 +320,12 @@
         "rows": [
           [
             "Year one",
-            "$9.99",
+            "$19.99",
             "Free, or [[€19.99]] for the optional licence"
           ],
           [
             "Three years of updates",
-            "$9.99",
+            "$19.99",
             "[[€19.99]] if bought during beta; [[€39.99]] after the planned rises"
           ],
           [
@@ -341,7 +341,7 @@
         ]
       },
       "html": [
-        "<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.99. Dorian prices are in euros, including VAT.</p>"
+        "<p class=\"note\">MacEx’s $19.99 includes all future updates. Dorian prices are in euros, including VAT.</p>"
       ]
     },
     {
@@ -357,7 +357,7 @@
     "heading": "Verdict: MacEx or Dorian?",
     "items": [
       "<b>Choose Dorian</b> if you want tabs, grid layouts and rich previews, use Windows too, and are happy with a beta.",
-      "<b>Choose MacEx</b> if you lose track of files, run low on space or work with SFTP and SMB, and want a released app for $9.99 once.",
+      "<b>Choose MacEx</b> if you lose track of files, run low on space or work with SFTP and SMB, and want a released app for $19.99 once.",
       "<b>Use both</b> if you like Dorian’s tabs and want MacEx’s search, servers and cleanup."
     ]
   },

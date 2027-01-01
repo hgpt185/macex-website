@@ -8,7 +8,7 @@
   "published": "2026-11-20",
   "updated": "2026-11-20",
   "checked": "Path Finder facts checked on cocoatech.io that day.",
-  "answer": "<b>Path Finder</b> is a power-user toolbox: dual pane, Drop Stack, a built-in Terminal, folder sync, Size Browser and movable modules, sold as a subscription ([[$29.95]] a year) or a licence with a set period of updates. <b>MacEx</b> is simpler and cheaper: describe a file to find it, search the words inside screenshots, see where downloads came from, and free up space with a review step, plus two panes and batch rename. It costs <b>$9.99 once</b> with updates included. Pick Path Finder for depth, MacEx for finding and cleaning up.",
+  "answer": "<b>Path Finder</b> is a power-user toolbox: dual pane, Drop Stack, a built-in Terminal, folder sync, Size Browser and movable modules, sold as a subscription ([[$29.95]] a year) or a licence with a set period of updates. <b>MacEx</b> is simpler and cheaper: describe a file to find it, search the words inside screenshots, see where downloads came from, and free up space with a review step, plus two panes and batch rename. It costs <b>$19.99 once</b> with updates included. Pick Path Finder for depth, MacEx for finding and cleaning up.",
   "sections": [
     {
       "id": "at-a-glance",
@@ -18,7 +18,7 @@
         "rows": [
           ["Made by", "MacEx", "Cocoatech"],
           ["Built for", "Finding, organizing and cleaning up files, plus everyday two-pane work", "Power users who want every file tool in one window"],
-          ["Price", "$9.99 once (launch price)", "[[$29.95]] a year, [[$2.95]] a month, or a licence from [[$32.95]] with one year of updates"],
+          ["Price", "$19.99 once", "[[$29.95]] a year, [[$2.95]] a month, or a licence from [[$32.95]] with one year of updates"],
           ["Updates", "Included", "While subscribed, or for the period your licence covers"],
           ["Free trial", "No; a live demo runs in the browser", "30 days, every feature"],
           ["macOS", "14 Sonoma or later", "[[macOS 13]] Ventura or later"],
@@ -68,7 +68,7 @@
       "id": "where-macex-wins",
       "heading": "Where MacEx is the better choice",
       "html": [
-        "<p><b>No subscription.</b> MacEx is $9.99 once with updates included. Path Finder costs [[$29.95]] a year, or about [[$89]] for three years either way you buy it (see below).</p>",
+        "<p><b>No subscription.</b> MacEx is $19.99 once with updates included. Path Finder costs [[$29.95]] a year, or about [[$89]] for three years either way you buy it (see below).</p>",
         "<p><b>Finding files you can’t place.</b> MacEx sorts every file in your folders into one library by kind, and reads a sentence like <code>screenshots from last week</code> as filters. Text Search finds words inside screenshots and scanned PDFs. <a href=\"/features/file-search/\">How MacEx search works</a>.</p>",
         "<p><b>Clearing space safely.</b> Path Finder shows you where the space went; MacEx also tells you what is likely safe to clear, checks duplicates byte for byte, moves only what you select to the Trash, and can put any of the last 500 files back. <a href=\"/features/storage-management/\">What Free Up Space checks</a>.</p>",
         "<p><b>Less to learn.</b> One window, a sidebar and a search box. Press <kbd>⌘</kbd><kbd>/</kbd> to see every shortcut.</p>"
@@ -81,12 +81,12 @@
       "table": {
         "columns": ["MacEx", "Path Finder"],
         "rows": [
-          ["Year one", "$9.99", "[[$29.95]] (yearly subscription) or [[$32.95]] (licence, one year of updates)"],
-          ["Three years of updates", "$9.99", "[[$89.85]] (three yearly renewals) or [[$88.90]] (a two-year licence, then a one-year licence)"],
+          ["Year one", "$19.99", "[[$29.95]] (yearly subscription) or [[$32.95]] (licence, one year of updates)"],
+          ["Three years of updates", "$19.99", "[[$89.85]] (three yearly renewals) or [[$88.90]] (a two-year licence, then a one-year licence)"],
           ["If you stop paying", "Keep MacEx and its updates", "Subscription: updates stop. Licence: keep the versions your update period covered"]
         ]
       },
-      "html": ["<p class=\"note\">MacEx’s $9.99 is a launch price; the regular price is $19.99. Path Finder also sells a five-year licence for [[$122.95]].</p>"]
+      "html": ["<p class=\"note\">MacEx’s $19.99 includes all future updates. Path Finder also sells a five-year licence for [[$122.95]].</p>"]
     },
     {
       "id": "switching",
@@ -106,7 +106,7 @@
     ]
   },
   "faq": [
-    {"q": "Is there a Path Finder alternative without a subscription?", "a": "Yes. MacEx is a one-time $9.99 purchase with updates included. ForkLift and QSpace are also paid once. Path Finder itself also sells licences with a set period of updates, from [[$32.95]]."},
+    {"q": "Is there a Path Finder alternative without a subscription?", "a": "Yes. MacEx is a one-time $19.99 purchase with updates included. ForkLift and QSpace are also paid once. Path Finder itself also sells licences with a set period of updates, from [[$32.95]]."},
     {"q": "Is Path Finder a subscription?", "a": "You can choose. Cocoatech sells a subscription ([[$29.95]] a year or [[$2.95]] a month) or a licence key with one, two or five years of updates. Both include every feature."},
     {"q": "Does MacEx have a Drop Stack like Path Finder?", "a": "Not as such. MacEx has workspaces: named sidebar pages that collect files from different folders without moving them. You can also select files in search results and copy or move them together."},
     {"q": "Does MacEx have a built-in Terminal?", "a": "No. MacEx has no Terminal, Git integration or folder sync. Path Finder has a Terminal module."},

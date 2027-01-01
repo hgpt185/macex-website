@@ -2,7 +2,7 @@
   "layout": "landing",
   "slug": "total-commander-mac",
   "title": "Total Commander for Mac: Two Panes, F5 and F6 in MacEx",
-  "description": "Looking for Total Commander on a Mac? MacEx gives you two panes, F5 to copy, F6 to move and batch rename in a native Mac app. $9.99 once, no subscription.",
+  "description": "Looking for Total Commander on a Mac? MacEx gives you two panes, F5 to copy, F6 to move and batch rename in a native Mac app. $19.99 once, no subscription.",
   "h1": "Total Commander for Mac? <em class=\"serif\">Meet MacEx.</em>",
   "crumb": "Total Commander for Mac",
   "published": "2026-11-20",
@@ -59,7 +59,7 @@
     {"q": "What happens if a file with that name is already there?", "a": "MacEx asks whether to keep both or skip. It never replaces a file that already exists, and <kbd>⌘</kbd><kbd>Z</kbd> undoes a move."},
     {"q": "What is different from Total Commander?", "a": "MacEx is its own app, so it looks like a Mac app and doesn’t copy every feature. It has no tabs, plugins, FTP or folder sync, and it opens zip archives only. For servers it uses SFTP and SMB. <a href=\"/features/\">See the full feature list</a>."},
     {"q": "Can I try MacEx before I buy it?", "a": "You can use the <a href=\"/#mac-stage\">live demo</a> in your browser, with nothing to install. There is no free trial of the app."},
-    {"q": "How do I get MacEx?", "a": "Pay once, $9.99 at the launch price, then download the app. Your license key arrives in the receipt email. One license covers one Mac, updates are free, and MacEx runs on macOS 14 or later, on Apple silicon and Intel."}
+    {"q": "How do I get MacEx?", "a": "Pay once, $19.99, then download the app. Your license key arrives in the receipt email. One license covers one Mac, updates are free, and MacEx runs on macOS 14 or later, on Apple silicon and Intel."}
   ],
   "related": [
     {"href": "/features/", "title": "Everything MacEx can do", "small": "The full feature list"},

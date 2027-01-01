@@ -85,7 +85,7 @@
         "Moving lots of files is where that matters most. Press Command-Backslash to open Split View with two folders side by side, select the files and press F6 to move them or F5 to copy them to the other pane. If a clash comes up, pick Keep Both or Skip, and if you moved the wrong batch, Command-Z undoes moves, renames and Trash.",
         "To clean up the Report 2.pdf copies that Keep Both leaves behind, press Shift-Command-D to open Duplicates. MacEx groups exact copies after a byte-for-byte check, so you can tell a true duplicate from two different files that just share a name. You choose which one to keep, removed files go to the Trash, and Trash history can put back the last 500 files MacEx moved there.",
         "Batch rename helps you stop clashes before they start. Use a template with {name}, {n} and {date} to turn a pile of Scan.pdf files into dated, numbered names, preview every new name first, and see clashes flagged before anything changes.",
-        "MacEx costs $9.99 as a one-time purchase, with no account or subscription, and runs on macOS 14 or later on Apple silicon and Intel Macs. If you move files between folders every day, it is the safer way to do it."
+        "MacEx costs $19.99 as a one-time purchase, with no account or subscription, and runs on macOS 14 or later on Apple silicon and Intel Macs. If you move files between folders every day, it is the safer way to do it."
       ]
     },
     {

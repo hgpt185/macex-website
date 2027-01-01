@@ -22,7 +22,7 @@ All links and prices live in `config.js`. Pages opt in with data attributes, and
 
 - `checkoutUrl` and each plan's `checkoutUrl` end with `redirect_url=https%3A%2F%2Fmacex.app%2Fthanks%2F` so buyers land on `/thanks/` after paying. Keep that parameter when editing.
 - `downloadUrl` is `https://downloads.macex.app/releases/latest/MacEx.dmg`. The app's release workflow refreshes that file on every release, so the link never needs editing.
-- Dodo product: `pdt_0NreSA2ieB6DWf67OiCsZ`, listed at $19.98 with a built-in 50% discount, so checkout shows $9.99 before tax. Price on the site (`config.js`, the pricing card, and the JSON-LD in `index.html`) must stay in step with Dodo.
+- Dodo product: `pdt_0NreSA2ieB6DWf67OiCsZ`, $19.99 before tax with no discount (since 1 January 2027; before that it was $19.98 with a 50% discount). Price on the site (`config.js`, the pricing card, and the JSON-LD in `index.html`) must stay in step with Dodo.
 - `config.js` also holds `version` and `minimumMacOS`. Pages repeat these in plain HTML for crawlers; `scripts/seo.py check` fails if any page (outside `blog/`) or `llms.txt` states a different price, current version or macOS minimum. Update `version` with every app release, then fix what the check reports.
 - CSS and JS links carry `?v=YYYYMMDD` because Cloudflare serves them with a 4-hour cache. Bump the value on every page when you change `style.css`, `article.css`, `docs/docs.css`, `app.js` or `features/features.js`.
 - `_headers` makes `config.js` revalidate on every visit. Do not remove it: browsers had been caching old checkout links for 4 hours.
