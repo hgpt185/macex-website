@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [How to View Photo Metadata (EXIF) on a Mac](https://macex.app/blog/view-photo-metadata-mac/): See a photo's camera, lens, date and GPS data on your Mac with Get Info, Preview's Inspector, Photos or Terminal, and strip the location before sharing.
 - [Keep Both or Replace on Mac? Same-Name Files Explained](https://macex.app/blog/keep-both-or-replace-mac/): Finder says an item with the same name already exists? Learn what Keep Both, Replace, Skip, Stop and Merge do on a Mac, which to pick and how to undo it.
 - [How to Sort Files in Finder on Mac (and Make It Stick)](https://macex.app/blog/sort-files-in-finder-mac/): Sort files in Finder on Mac by name, date or size, learn Sort By versus Group By, set Use as Defaults for every folder and fix an order that won't stay.
 - [File Management Statistics, Checked at the Source](https://macex.app/blog/file-management-statistics/): File management statistics worth quoting: how many files people keep, how many are duplicates, how Mac users differ, who backs up, and what apps really cost.

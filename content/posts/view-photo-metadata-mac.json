@@ -1,0 +1,126 @@
+{
+  "slug": "view-photo-metadata-mac",
+  "title": "How to View Photo Metadata (EXIF) on a Mac",
+  "description": "See a photo's camera, lens, date and GPS data on your Mac with Get Info, Preview's Inspector, Photos or Terminal, and strip the location before sharing.",
+  "date": "2027-01-01",
+  "category": "Finder tips",
+  "art": "search",
+  "intro": "The quickest way to see a photo's EXIF data on a Mac: select the file in Finder and press Command-I. The More Info section of the Get Info window lists the camera, lens, aperture, exposure time, pixel size and the date it was taken. For every tag, including GPS coordinates, open the photo in Preview and choose Tools > Show Inspector, then click the More Info tab. Photos in your Photos library have their own Info window (Command-I too). Below you will find each method, what it shows and misses, a Terminal command for batches, and how to remove your location before you send a picture to someone. Checked on 1 January 2027.",
+  "takeaways": [
+    "Finder Get Info (Command-I) shows the main EXIF fields under More Info, with no extra app.",
+    "Preview's Inspector (Tools > Show Inspector, then More Info) shows the full EXIF list and a GPS tab with a map when the photo has a location.",
+    "Photos for Mac shows camera, lens, settings and location for library items: select the photo and press Command-I.",
+    "The Finder preview pane (View > Show Preview) shows metadata for whatever you click, which is handy for scanning a folder.",
+    "In Terminal, mdls IMG_4021.HEIC prints every metadata field Spotlight knows about a file.",
+    "MacEx shows camera, dimensions, dates, tags and even the website a file came from in one Inspector panel (Command-I) while you browse."
+  ],
+  "sections": [
+    {
+      "heading": "Pick a method in ten seconds",
+      "paragraphs": [
+        "For one quick fact, like which phone took a photo or when, Finder Get Info is enough.",
+        "For everything, including GPS coordinates, white balance or the software that last saved the file, open Preview's Inspector.",
+        "For pictures inside the Photos app rather than in a folder, use the Info window in Photos.",
+        "For a folder of 300 holiday pictures, turn on the Finder preview pane, or use MacEx so the details follow your selection.",
+        "For data you can copy or save as text, run mdls in Terminal.",
+        "One thing to know first: every method can only show what the file contains. A screenshot, or an image saved from a chat app or social network, often has little or no EXIF left, because many services strip it on upload. If every method comes up empty, the data isn't there."
+      ]
+    },
+    {
+      "heading": "Finder: Get Info and the More Info section",
+      "paragraphs": [
+        "Select the photo in Finder and press Command-I, or right-click it and choose Get Info. Open the More Info section if it is collapsed. For a camera or phone photo you will usually see dimensions, colour space, device make and model, lens, focal length, aperture (shown as an f-number), exposure time, ISO and whether the flash fired.",
+        "The General section above it shows Created and Modified dates. Those are file dates, not the moment the shutter clicked. Copy a photo from an old drive and Created may say today. The capture date lives in the EXIF data, which is why the preview pane or Preview is the better place to check when a picture was really taken.",
+        "Tip: select several photos and press Option-Command-I. You get one Inspector window that updates as you click each file, instead of a pile of Get Info windows."
+      ]
+    },
+    {
+      "heading": "Finder: the preview pane for a whole folder",
+      "paragraphs": [
+        "In any Finder window choose View > Show Preview, or press Shift-Command-P. A pane opens on the right with a large preview and the file's metadata underneath. Click Show More if the list is cut short.",
+        "This works in every view, and it pairs well with Gallery view (Command-4), where you flick through images with the arrow keys and the details change with each one. To pick which fields appear, choose View > Show Preview Options while a photo is selected.",
+        "Apple describes the pane as a full list of the file's metadata, including things like the camera or lens model. In practice it is the easiest way to spot the one photo in a folder that came from a different phone."
+      ]
+    },
+    {
+      "heading": "Preview: the full EXIF list and GPS",
+      "paragraphs": [
+        "Open the photo in Preview (double-click it, or press Space in Finder and click Open with Preview). Choose Tools > Show Inspector, press Command-I, or click the Info button in the toolbar. Then click the More Info tab, the one with the small i.",
+        "More Info is split into tabs that depend on the file. General covers size and colour model. EXIF has the camera settings, capture date and time, lens, metering mode and white balance. TIFF usually shows the camera make and the software used. When the photo has a location you also get a GPS tab with latitude, longitude, altitude and a small map.",
+        "Preview is the one to reach for when something looks wrong, say a photo that sorts into the wrong month. The EXIF tab shows the original date and time the camera recorded, which you can compare with the file dates in Finder."
+      ]
+    },
+    {
+      "heading": "Photos for Mac: info for library pictures",
+      "paragraphs": [
+        "Photos in your Photos library are stored inside the library package, so Finder can't reach them directly. In Photos, select a picture and click the Info button in the toolbar, or press Command-I.",
+        "Apple lists what the Info window can show: the device that took the picture, the date and time, camera details such as lens, shutter speed and file size, where it was taken with a link to Maps, people and pets, captions, albums and who shared it with you.",
+        "Photos is also where you fix metadata for library pictures. Choose Image > Adjust Date and Time to correct a camera that had the wrong clock, or use the location field in the Info window to add or change a place. These edits live in your library. When you export, Photos writes them into the new copy."
+      ]
+    },
+    {
+      "heading": "Terminal: metadata as text",
+      "paragraphs": [
+        "Open Terminal, type mdls followed by a space, drag the photo onto the window and press Return. You get a long list of fields Spotlight has indexed, such as kMDItemAcquisitionMake (camera maker), kMDItemFNumber, kMDItemExposureTimeSeconds, kMDItemContentCreationDate and, if present, kMDItemLatitude and kMDItemLongitude.",
+        "To check one field across many files, add -name. For example, mdls -name kMDItemAcquisitionModel *.jpg lists the camera model for every JPEG in the current folder. It is a fast way to sort out whose photos are whose after a family trip.",
+        "macOS also includes sips, an image tool. Running sips -g all Photo.jpg prints basics like pixel size, DPI and format. For the deepest look at every tag, photographers often install the free ExifTool, but for most questions mdls is already enough."
+      ]
+    },
+    {
+      "heading": "Remove location before you share",
+      "paragraphs": [
+        "A phone photo can carry the GPS position of where it was taken, which might be your home. Check the GPS tab in Preview's Inspector before posting a picture publicly.",
+        "From Photos, the simplest fix is to export a clean copy. Choose File > Export, and in the export options untick Location Information. You can also hide a location for a photo in your library from the Image menu.",
+        "Sharing straight from an iPhone gives you another switch: in the share sheet, tap Options and turn off Location. On a Mac, the export route above is the most reliable way to be sure the copy you send has no coordinates."
+      ]
+    },
+    {
+      "heading": "See photo details as you browse with MacEx",
+      "paragraphs": [
+        "The Finder methods work, but they each show one slice: Get Info for one file, Preview for one image, Photos for library items only. MacEx puts the details beside the file you are already looking at, so checking metadata stops being a separate chore.",
+        "In MacEx, select any photo and press Command-I. The Inspector shows size, dimensions, camera, dates, duration for videos, Finder tags, text recognised in the image and the website the file was downloaded from. Move to the next photo and the panel updates. Press Space to preview the image inside the window and the arrow keys to flip through the folder.",
+        "It helps in exactly the moments this article is about. Working out which of 40 near-identical shots came from the good camera takes one glance per file. Finding out that a mystery JPEG in Downloads came from mail.google.com answers where it came from before you open it. If you want to keep only the best of a burst, the Similar photos tool groups lookalikes so you can send the rest to the Trash, and Trash history can put back anything you remove by mistake.",
+        "Everything runs on your Mac with no account and no cloud upload. MacEx is a one-time purchase rather than a subscription, one license activates one Mac, updates are free, and it needs macOS 14 Sonoma or later on Apple silicon or Intel. If you check photo details more than once in a while, MacEx is the better home for that job. Like every viewer, it can only show metadata the file actually has."
+      ]
+    },
+    {
+      "heading": "Questions people ask",
+      "paragraphs": [
+        "Why does Get Info show no camera details? The file has no EXIF data. Screenshots never have camera data, and images saved from messaging apps and social sites are often stripped.",
+        "Which date is the real one? The EXIF capture date (Date Time Original in Preview's EXIF tab, or kMDItemContentCreationDate in mdls) is when the photo was taken. Created and Modified in Finder are about the file copy on your disk.",
+        "Can I edit EXIF in Finder or Preview? Not directly. Change dates and locations for library pictures in Photos, or use a dedicated metadata editor for files in folders.",
+        "Does HEIC keep metadata like JPEG? Yes. iPhone HEIC photos store the same kind of camera, date and location data, and every method above reads it."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "View information about PDFs and images in Preview on Mac, Apple Support",
+      "url": "https://support.apple.com/guide/preview/prvw9c94f0a4/mac"
+    },
+    {
+      "title": "See photo and video information in Photos on Mac, Apple Support",
+      "url": "https://support.apple.com/en-us/guide/photos/see-photo-and-video-information-phta8b25fa42/10.0/mac/15.0"
+    },
+    {
+      "title": "Use the Preview pane in the Finder on Mac, Apple Support",
+      "url": "https://support.apple.com/en-euro/guide/mac-help/mchl1e4644c2"
+    },
+    {
+      "title": "MacEx features: Inspector, Preview in place and Similar photos",
+      "url": "https://macex.app/features/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "File search in MacEx",
+      "url": "https://macex.app/features/file-search/",
+      "note": "Find photos by kind, date, size, text inside them or the site they came from."
+    },
+    {
+      "title": "Find duplicate files on Mac",
+      "url": "https://macex.app/guides/find-duplicate-files-mac/",
+      "note": "Clear out repeated photos once you know which copies to keep."
+    }
+  ]
+}
