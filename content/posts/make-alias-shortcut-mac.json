@@ -1,0 +1,117 @@
+{
+  "slug": "make-alias-shortcut-mac",
+  "title": "Make an Alias on Mac: Shortcuts to Files and Folders",
+  "description": "Make a shortcut to a file or folder on your Mac: Control-Command-A, Make Alias, Option-Command drag, sidebar and Dock, plus how to fix a broken alias.",
+  "date": "2027-01-02",
+  "category": "Finder tips",
+  "art": "folders",
+  "intro": "On a Mac, a shortcut to a file or folder is called an alias. Select the item in Finder and press Control-Command-A, or right-click it and choose Make Alias. A new icon with a small curved arrow appears next to the original, with \"alias\" added to its name. Drag that alias to the Desktop or any folder you like, and double-clicking it opens the original. Below: the quickest ways to make one, where to put it, how an alias differs from a copy or a symbolic link, and what to do when it says the original can't be found. Checked on 2 January 2027.",
+  "takeaways": [
+    "Control-Command-A, File > Make Alias and right-click > Make Alias all create an alias next to the original.",
+    "Hold Option and Command while you drag an item to create the alias straight in the place you drop it, such as the Desktop.",
+    "Items you add to the Finder sidebar or the Dock are aliases too. Removing them there never deletes the original.",
+    "Deleting an alias leaves the original alone. Deleting the original leaves a broken alias behind.",
+    "Select an alias and press Command-R to jump to the original. A broken one can be relinked with Fix Alias or with Select New Original in Get Info.",
+    "MacEx workspaces gather files from many folders into one sidebar page, without moving them or making a pile of alias files."
+  ],
+  "sections": [
+    {
+      "heading": "Three ways to make an alias in Finder",
+      "paragraphs": [
+        "Keyboard: select the file or folder and press Control-Command-A. This is the one worth remembering.",
+        "Menu: select it and choose File > Make Alias from the menu bar.",
+        "Right-click: Control-click (or two-finger click) the item and choose Make Alias.",
+        "All three put the alias in the same folder as the original, named something like \"Invoices 2026 alias\". You can rename it to anything, and the link keeps working. Drag it wherever you want the shortcut to live.",
+        "If you already know where the shortcut should go, skip the extra step: hold Option and Command, then drag the original to the Desktop or another folder. The pointer shows a small curved arrow. Let go and the alias appears there, while the original stays exactly where it was. Check for that arrow before you release, because a plain drag moves the file and an Option drag copies it."
+      ]
+    },
+    {
+      "heading": "Where to put a shortcut so you actually use it",
+      "paragraphs": [
+        "The Desktop is the classic spot and the easiest to see. It also fills up fast, and a Desktop covered in aliases is just clutter in a new shape. Keep it to the two or three things you open every day.",
+        "The Finder sidebar is better for folders. Drag a folder into the Favorites section, or select it and press Control-Command-T. Now it is one click away in every Finder window and in most Open and Save dialogs, which a Desktop alias is not.",
+        "The Dock suits a folder you want as a pop-up list, such as a \"To print\" folder. Drag it to the right side of the Dock, next to the Trash, or press Control-Shift-Command-T with the item selected.",
+        "Both the sidebar and the Dock store aliases, not the items themselves. Drag an item out of the sidebar, or choose Options > Remove from Dock, and only the shortcut goes. To find the real folder later, Control-click it in the sidebar and choose Show in Enclosing Folder, or Control-click it in the Dock and choose Options > Show in Finder.",
+        "One mix-up to clear up: the Shortcuts app on your Mac builds automations, like resizing a batch of images. It is not where file shortcuts come from. For a link to a file or folder, you want an alias."
+      ]
+    },
+    {
+      "heading": "Alias, copy or symbolic link: which one do you need?",
+      "paragraphs": [
+        "A copy is a second, separate file. Edit Budget.xlsx in one place and the other copy stays old. That is how people end up with Budget.xlsx, Budget copy.xlsx and Budget-final-v2.xlsx, and no idea which one is current. If you just want quick access, a copy is the wrong tool.",
+        "An alias is a tiny file that points to the original. Open it and you are working on the real thing. Finder keeps track of the original even if you rename it or move it to another folder on the same disk, so an alias to a project folder keeps working after you reorganise.",
+        "A symbolic link, made in Terminal with a command such as ln -s ~/Documents/Taxes ~/Desktop/Taxes, stores only a path. Move or rename the original and the link breaks. Finder shows it with the same curved arrow, so you can't always tell the two apart at a glance. Symbolic links matter to developers and to apps that need a real path. For everyday shortcuts, use an alias.",
+        "My pick for almost everyone: aliases on the Desktop for a few files, sidebar favorites for folders, and nothing in Terminal."
+      ]
+    },
+    {
+      "heading": "When an alias says the original can't be found",
+      "paragraphs": [
+        "Aliases break when the original is deleted, when it lives on an external drive or network share that isn't connected, or sometimes after files are copied to a new Mac or restored from a backup.",
+        "First, check the easy one. If the original was on a drive, plug it in or reconnect to the server, then try the alias again.",
+        "If Finder shows the message that the original item can't be found, click Fix Alias and pick the file or folder it should point to. You can also select the alias, press Command-I to open Get Info and click Select New Original in the General section.",
+        "To see where a working alias points before you trust it, select it and press Command-R (File > Show Original). Finder opens the folder with the original selected. The Original field in Get Info shows the full location too.",
+        "If the original is gone for good, delete the alias."
+      ]
+    },
+    {
+      "heading": "Do you have to be careful deleting an alias?",
+      "paragraphs": [
+        "No. Dragging an alias to the Trash removes only the pointer. The original file or folder is untouched, whether the alias was on the Desktop, in a folder, in the sidebar or in the Dock.",
+        "The reverse is where people lose things. If you delete the original, the alias still sits there looking normal until you double-click it. Before emptying the Trash, glance at what is in it, and use Command-R on an alias if you are unsure which item is the real one."
+      ]
+    },
+    {
+      "heading": "Skip the alias clutter with MacEx workspaces",
+      "paragraphs": [
+        "Aliases work, but they are one file per shortcut. A project with a contract in Documents, photos in Pictures, a brief in Downloads and a spreadsheet on a network share means four aliases in a folder you have to maintain. MacEx, a Mac file manager built around a file library, handles this with workspaces.",
+        "A workspace is a named page in the MacEx sidebar that collects files and folders from anywhere on your Mac. Nothing moves and nothing is copied: the files stay in their real folders. Choose File > New Workspace, give it a name like \"Kitchen renovation\", then drop files on it or right-click any file and choose Add to Workspace. Click the workspace and everything for that project is there in one list. You can have up to 100 of them.",
+        "The rest of the MacEx sidebar covers the other reasons people make shortcuts. Locations opens real folders such as Desktop and Downloads. Finder tags appear in the sidebar, so every file tagged Red is one click away. Saved searches sit there too: type \"screenshots this week\" or \"invoices from gmail\" into search with Command-F, save it, and the sidebar item stays current each time you open it, which no alias can do.",
+        "MacEx costs $19.99 as a one-time purchase, with no subscription and no account, and runs on macOS 14 or later. If you keep making aliases so you can reach the same files from different places, a workspace is the tidier way to do it, and it is what we recommend."
+      ]
+    },
+    {
+      "heading": "Questions people ask",
+      "paragraphs": [
+        "How do I put a shortcut to a folder on my Mac Desktop? Hold Option and Command and drag the folder onto the Desktop. Or select it, press Control-Command-A and drag the new alias there.",
+        "Is a Mac alias the same as a Windows shortcut? It does the same job: it opens the original item. A Mac alias is usually better at finding the original after it has been moved or renamed on the same disk.",
+        "Can I make an alias of an app? Yes, the same way. Most people put apps in the Dock instead, which is also an alias.",
+        "Why does my alias have the word alias in its name? Finder adds it so you can tell it from the original. Rename it freely: the link does not depend on the name."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Create and remove aliases on Mac, Apple Support",
+      "url": "https://support.apple.com/guide/mac-help/mchlp1046/mac"
+    },
+    {
+      "title": "Mac keyboard shortcuts, Apple Support",
+      "url": "https://support.apple.com/102650"
+    },
+    {
+      "title": "How to fix broken aliases on a Mac, Flavio Copes",
+      "url": "https://flaviocopes.com/apps/tutorials/fix-broken-aliases-mac/"
+    },
+    {
+      "title": "MacEx documentation: Tags and workspaces",
+      "url": "https://macex.app/docs/"
+    },
+    {
+      "title": "MacEx features: Workspaces and Saved searches",
+      "url": "https://macex.app/features/"
+    }
+  ],
+  "related_pages": [
+    {
+      "title": "Automation in MacEx",
+      "url": "https://macex.app/features/automation/",
+      "note": "Workspaces, tags, saved searches and rules that keep project files within reach."
+    },
+    {
+      "title": "MacEx vs Finder",
+      "url": "https://macex.app/compare/finder/",
+      "note": "Where Finder aliases and favorites end and MacEx workspaces take over."
+    }
+  ]
+}

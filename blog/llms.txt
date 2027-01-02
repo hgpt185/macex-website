@@ -2,6 +2,7 @@
 
 > Practical Mac file organization and productivity articles by MacEx.
 
+- [Make an Alias on Mac: Shortcuts to Files and Folders](https://macex.app/blog/make-alias-shortcut-mac/): Make a shortcut to a file or folder on your Mac: Control-Command-A, Make Alias, Option-Command drag, sidebar and Dock, plus how to fix a broken alias.
 - [How to View Photo Metadata (EXIF) on a Mac](https://macex.app/blog/view-photo-metadata-mac/): See a photo's camera, lens, date and GPS data on your Mac with Get Info, Preview's Inspector, Photos or Terminal, and strip the location before sharing.
 - [Keep Both or Replace on Mac? Same-Name Files Explained](https://macex.app/blog/keep-both-or-replace-mac/): Finder says an item with the same name already exists? Learn what Keep Both, Replace, Skip, Stop and Merge do on a Mac, which to pick and how to undo it.
 - [How to Sort Files in Finder on Mac (and Make It Stick)](https://macex.app/blog/sort-files-in-finder-mac/): Sort files in Finder on Mac by name, date or size, learn Sort By versus Group By, set Use as Defaults for every folder and fix an order that won't stay.

@@ -7,6 +7,14 @@
     <language>en</language>
     <atom:link href="https://macex.app/blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Make an Alias on Mac: Shortcuts to Files and Folders</title>
+      <link>https://macex.app/blog/make-alias-shortcut-mac/</link>
+      <guid>https://macex.app/blog/make-alias-shortcut-mac/</guid>
+      <description>Make a shortcut to a file or folder on your Mac: Control-Command-A, Make Alias, Option-Command drag, sidebar and Dock, plus how to fix a broken alias.</description>
+      <category>Finder tips</category>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>How to View Photo Metadata (EXIF) on a Mac</title>
       <link>https://macex.app/blog/view-photo-metadata-mac/</link>
       <guid>https://macex.app/blog/view-photo-metadata-mac/</guid>
